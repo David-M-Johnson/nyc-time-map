@@ -1,0 +1,26 @@
+{
+  "name": "nyc-time-map",
+  "private": true,
+  "description": "An interactive atlas of New York City from 1660 to 2026.",
+  "homepage": "https://nycmap.davidmcqueston.com/",
+  "repository": "github:David-M-Johnson/nyc-time-map",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "check:sources": ".venv/bin/python scripts/check_sources.py",
+    "refresh:buildings": ".venv/bin/python scripts/refresh_inventory.py",
+    "build": "tsc --noEmit && vite build && node scripts/runtime.mjs && node scripts/compress-evidence.mjs && node scripts/overviews.mjs",
+    "preview": "vite preview",
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  },
+  "dependencies": {
+    "@fontsource/eb-garamond": "^5.3.1",
+    "@fontsource/libre-caslon-display": "^5.3.1"
+  }
+}

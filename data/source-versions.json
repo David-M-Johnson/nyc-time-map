@@ -1,0 +1,30 @@
+{
+  "footprints": {
+    "id": "5zhs-2jue",
+    "updated": 1797822010
+  },
+  "demolitions": {
+    "id": "ipkp-snf6",
+    "updated": 1797815534
+  },
+  "landmarks": {
+    "id": "gpmc-yuvp",
+    "updated": 1796316024
+  },
+  "tax lots": {
+    "id": "64uk-42ks",
+    "updated": 1795476446
+  },
+  "parks": {
+    "id": "enfh-gkve",
+    "updated": 1795615736
+  },
+  "mapwarper": {
+    "etag": "\"8ff483f1bda687bce4ab565c96a0463b-2\"",
+    "bytes": 16404204
+  },
+  "building-inspector": {
+    "etag": "\"20698bbb7979697593f21be9bd0d7c92-10\"",
+    "bytes": 75767182
+  }
+}

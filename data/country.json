@@ -1,0 +1,198 @@
+[
+  {
+    "year": 1767,
+    "title": "Plan of the city of New York, surveyed in 1766–67",
+    "cartographer": "Bernard Ratzer",
+    "institution": "New York Public Library",
+    "publication": 1776,
+    "sourceImage": true,
+    "url": "https://digitalcollections.nypl.org/items/510d47da-f071-a3d9-e040-e00a18064a99",
+    "controls": 153,
+    "anchors": [
+      [
+        100,
+        861,
+        516,
+        949
+      ],
+      [
+        162,
+        764,
+        780,
+        438
+      ],
+      [
+        183,
+        732,
+        912,
+        229
+      ],
+      [
+        283,
+        718,
+        1417,
+        236
+      ],
+      [
+        311,
+        654,
+        1572,
+        -95
+      ],
+      [
+        338,
+        577,
+        1698,
+        -524
+      ],
+      [
+        502,
+        763,
+        2500,
+        506
+      ]
+    ],
+    "medianCheckMetres": 65.0,
+    "blockCount": 124,
+    "rights": "Public domain print. NYPL Map Warper ground control data.",
+    "limitations": "The colored areas describe printed blocks and subdivisions. Some may have been planned or partly vacant. The engraving is registered approximately. The median difference at withheld landmarks is 65 m. Some fine marks could not be separated. This edition was printed in 1776 from a 1766–67 survey. Dashes mark uncertain streets in the DeLancey plan. Segments also mapped in 1782 become solid then. The other proposals disappear with the 1784 resurvey. These dates describe the evidence available for the overlay. The engraving underneath still shows the original plan.",
+    "related": [
+      [
+        "Out Ward grid west of the Bowery, National Register nomination",
+        "https://twobridges.org/wp-content/uploads/chinatown-little-italyhd-nrn-final.pdf#page=58"
+      ],
+      [
+        "King’s Highway and the 1774 naming of Chatham Street",
+        "https://s-media.nyc.gov/agencies/lpc/arch_reports/1513.pdf#page=12"
+      ],
+      [
+        "Pike and Allen Streets archaeological study, chapter 4 and figure 4",
+        "https://s-media.nyc.gov/agencies/lpc/arch_reports/1238.pdf#page=15"
+      ],
+      [
+        "1782 British Headquarters map, Grand Street Housing study, figure 5",
+        "https://s-media.nyc.gov/agencies/lpc/arch_reports/1844.pdf#page=41"
+      ],
+      [
+        "Bancker’s 1782–84 resurvey, 143 Allen Street designation report",
+        "https://www.nyc.gov/html/records/pdf/govpub/5373143_allen_st_report_final.pdf#page=3"
+      ]
+    ]
+  },
+  {
+    "year": 1797,
+    "title": "A new and accurate plan of the city of New York",
+    "cartographer": "1797 plan",
+    "institution": "New York Public Library",
+    "publication": 1797,
+    "sourceImage": true,
+    "url": "https://digitalcollections.nypl.org/items/510d47e4-7374-a3d9-e040-e00a18064a99",
+    "controls": 30,
+    "anchors": [
+      [
+        110,
+        832,
+        516,
+        949
+      ],
+      [
+        167,
+        737,
+        780,
+        438
+      ],
+      [
+        191,
+        704,
+        912,
+        229
+      ],
+      [
+        286,
+        700,
+        1417,
+        236
+      ],
+      [
+        312,
+        632,
+        1572,
+        -95
+      ],
+      [
+        338,
+        561,
+        1698,
+        -524
+      ],
+      [
+        519,
+        738,
+        2500,
+        506
+      ]
+    ],
+    "medianCheckMetres": 57.6,
+    "blockCount": 116,
+    "rights": "Public domain print. NYPL Map Warper ground control data.",
+    "limitations": "The colored areas describe printed blocks and subdivisions. Some may have been planned or partly vacant. The engraving is registered approximately. The median difference at withheld landmarks is 58 m. Some fine marks could not be separated."
+  },
+  {
+    "year": 1817,
+    "title": "Plan of the city of New York",
+    "cartographer": "Thomas H. Poppleton",
+    "institution": "New York Public Library",
+    "publication": 1817,
+    "sourceImage": true,
+    "url": "https://digitalcollections.nypl.org/items/510d47df-e996-a3d9-e040-e00a18064a99",
+    "controls": 108,
+    "anchors": [
+      [
+        107,
+        839,
+        516,
+        949
+      ],
+      [
+        163,
+        743,
+        780,
+        438
+      ],
+      [
+        191,
+        703,
+        912,
+        229
+      ],
+      [
+        289,
+        702,
+        1417,
+        236
+      ],
+      [
+        314,
+        634,
+        1572,
+        -95
+      ],
+      [
+        337,
+        558,
+        1698,
+        -524
+      ],
+      [
+        515,
+        737,
+        2500,
+        506
+      ]
+    ],
+    "medianCheckMetres": 42.0,
+    "blockCount": 687,
+    "rights": "Public domain print. NYPL Map Warper ground control data.",
+    "limitations": "The colored areas describe printed blocks and subdivisions. Some may have been planned or partly vacant. The engraving is registered approximately. The median difference at withheld landmarks is 42 m. Some fine marks could not be separated."
+  }
+]

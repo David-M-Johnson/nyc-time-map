@@ -1,0 +1,366 @@
+[
+  {
+    "name": "Brooklyn Bridge",
+    "year": 1883,
+    "source": "https://www.nyc.gov/html/dot/html/infrastructure/brooklyn-bridge.shtml",
+    "segments": [
+      {
+        "county": "061",
+        "id": "1104979499882",
+        "name": "Brooklyn Brg"
+      },
+      {
+        "county": "047",
+        "id": "1105044325433",
+        "name": "Brooklyn Brg",
+        "reverse": true
+      }
+    ]
+  },
+  {
+    "name": "Manhattan Bridge",
+    "year": 1909,
+    "source": "https://www.nyc.gov/html/dot/html/infrastructure/manhattan-bridge.shtml",
+    "segments": [
+      {
+        "county": "061",
+        "id": "110460981792",
+        "name": "Manhattan Brg"
+      },
+      {
+        "county": "047",
+        "id": "1105089333067",
+        "name": "Manhattan Brg"
+      }
+    ]
+  },
+  {
+    "name": "Williamsburg Bridge",
+    "year": 1903,
+    "source": "https://www.nyc.gov/html/dot/html/infrastructure/williamsburg-bridge.shtml",
+    "segments": [
+      {
+        "county": "061",
+        "id": "110460982269",
+        "name": "Williamsburg Brg",
+        "start": 30
+      },
+      {
+        "county": "047",
+        "id": "1104995929007",
+        "name": "Williamsburg Brg"
+      },
+      {
+        "county": "047",
+        "id": "1104995929001",
+        "name": "Williamsburg Brg"
+      }
+    ]
+  },
+  {
+    "name": "Queensboro Bridge",
+    "year": 1909,
+    "source": "https://www.nyc.gov/html/dot/html/infrastructure/queensboro-bridge.shtml",
+    "segments": [
+      {
+        "county": "061",
+        "id": "1104462804124",
+        "name": "Ed Koch Queensboro Brg"
+      },
+      {
+        "county": "081",
+        "id": "1108311215155",
+        "name": "Queensboro Brg"
+      }
+    ]
+  },
+  {
+    "name": "Verrazzano-Narrows Bridge",
+    "year": 1964,
+    "source": "https://www.mta.info/document/138551#page=93",
+    "segments": [
+      {
+        "county": "047",
+        "id": "1107119920572",
+        "name": "Verrazano Brg",
+        "reverse": true
+      },
+      {
+        "county": "085",
+        "id": "1107119920571",
+        "name": "Verrazano Brg"
+      }
+    ]
+  },
+  {
+    "name": "Bronx-Whitestone Bridge",
+    "year": 1939,
+    "source": "https://www.mta.info/document/138551#page=93",
+    "segments": [
+      {
+        "county": "005",
+        "id": "1104697440097",
+        "name": "I- 678",
+        "length": 310,
+        "reverse": true
+      },
+      {
+        "county": "081",
+        "id": "1104697225787",
+        "name": "Bronx-Whitestone Brg",
+        "reverse": true
+      }
+    ]
+  },
+  {
+    "name": "Throgs Neck Bridge",
+    "year": 1961,
+    "source": "https://www.mta.info/document/138551#page=93",
+    "segments": [
+      {
+        "county": "005",
+        "id": "1104695687176",
+        "name": "I- 295",
+        "reverse": true
+      },
+      {
+        "county": "081",
+        "id": "1105089436201",
+        "name": "I- 295",
+        "length": 950
+      }
+    ]
+  },
+  {
+    "name": "Triborough Bridge",
+    "year": 1936,
+    "source": "https://www.mta.info/document/138551#page=93",
+    "segments": [
+      {
+        "county": "005",
+        "id": "110391529582",
+        "name": "Triborough Brg",
+        "reverse": true
+      },
+      {
+        "county": "061",
+        "id": "110460982035",
+        "name": "Triborough Brg"
+      },
+      {
+        "county": "081",
+        "id": "110425923482",
+        "name": "Triborough Brg"
+      }
+    ]
+  },
+  {
+    "name": "Triborough Bridge",
+    "year": 1936,
+    "source": "https://www.mta.info/document/138551#page=93",
+    "segments": [
+      {
+        "county": "061",
+        "id": "1104988993148",
+        "name": "Robert F Kennedy Brg"
+      }
+    ]
+  },
+  {
+    "name": "Henry Hudson Bridge",
+    "year": 1936,
+    "source": "https://www.mta.info/document/138551#page=93",
+    "segments": [
+      {
+        "county": "061",
+        "id": "1108296486343",
+        "name": "State Rte 9a"
+      }
+    ]
+  },
+  {
+    "name": "Marine Parkway Bridge",
+    "year": 1937,
+    "source": "https://www.mta.info/document/138551#page=93",
+    "segments": [
+      {
+        "county": "047",
+        "id": "1104991615330",
+        "name": "Flatbush Ave"
+      },
+      {
+        "county": "081",
+        "id": "110425923801",
+        "name": "Marine Pkwy Brg",
+        "reverse": true
+      }
+    ]
+  },
+  {
+    "name": "Cross Bay Bridge",
+    "year": 1939,
+    "source": "https://www.mta.info/document/138551#page=93",
+    "segments": [
+      {
+        "county": "081",
+        "id": "110425922808",
+        "name": "Cross Bay Brg"
+      }
+    ]
+  },
+  {
+    "name": "Queens Midtown Tunnel",
+    "year": 1940,
+    "source": "https://www.mta.info/document/138551#page=93",
+    "segments": [
+      {
+        "county": "061",
+        "id": "1105281253986",
+        "name": "Queens Midtown Tunl",
+        "reverse": true
+      },
+      {
+        "county": "081",
+        "id": "1108310959106",
+        "name": "Queens Midtown Tunl"
+      }
+    ]
+  },
+  {
+    "name": "Brooklyn–Battery Tunnel",
+    "year": 1950,
+    "source": "https://www.mta.info/document/138551#page=93",
+    "segments": [
+      {
+        "county": "061",
+        "id": "1106081769500",
+        "name": "Brooklyn Battery Tunl",
+        "reverse": true
+      },
+      {
+        "county": "047",
+        "id": "1106081769499",
+        "name": "Brooklyn Battery Tunl"
+      }
+    ]
+  },
+  {
+    "name": "Madison Avenue Bridge",
+    "year": 1884,
+    "source": "https://www.nyc.gov/html/dot/html/infrastructure/bridges-harlem.shtml",
+    "segments": [
+      {
+        "county": "061",
+        "id": "1106087451508",
+        "name": "Madison Avenue Brg",
+        "start": 13
+      },
+      {
+        "county": "005",
+        "id": "1104991694035",
+        "name": "Madison Avenue Brg"
+      }
+    ]
+  },
+  {
+    "name": "145th Street Bridge",
+    "year": 1905,
+    "source": "https://www.nyc.gov/html/dot/html/infrastructure/bridges-harlem.shtml",
+    "segments": [
+      {
+        "county": "061",
+        "id": "110460981447",
+        "name": "145th St Brg"
+      }
+    ]
+  },
+  {
+    "name": "Macombs Dam Bridge",
+    "year": 1895,
+    "source": "https://www.nyc.gov/html/dot/html/infrastructure/bridges-harlem.shtml",
+    "segments": [
+      {
+        "county": "061",
+        "id": "110460982130",
+        "name": "Macombs Dam Brg",
+        "reverse": true
+      },
+      {
+        "county": "005",
+        "id": "110391529833",
+        "name": "Macombs Dam Brg"
+      }
+    ]
+  },
+  {
+    "name": "Third Avenue Bridge",
+    "year": 1898,
+    "source": "https://www.nyc.gov/html/dot/html/infrastructure/bridges-harlem.shtml",
+    "segments": [
+      {
+        "county": "061",
+        "id": "110460979808",
+        "name": "3rd Ave"
+      }
+    ]
+  },
+  {
+    "name": "Roosevelt Island Bridge",
+    "year": 1955,
+    "source": "https://www.nyc.gov/html/dot/html/infrastructure/bridges-misc.shtml",
+    "segments": [
+      {
+        "county": "061",
+        "id": "110460982459",
+        "name": "Roosevelt Island Brg"
+      }
+    ]
+  },
+  {
+    "name": "Willis Avenue Bridge",
+    "year": 1901,
+    "source": "https://www.nyc.gov/html/dot/html/infrastructure/willis-ave-bridge.shtml",
+    "segments": [
+      {
+        "county": "061",
+        "id": "1105013709310",
+        "name": "Willis Avenue Brg"
+      },
+      {
+        "county": "005",
+        "id": "1105013709307",
+        "name": "Willis Avenue Brg"
+      }
+    ]
+  },
+  {
+    "name": "Pulaski Bridge",
+    "year": 1954,
+    "source": "https://www.nyc.gov/html/dot/html/infrastructure/bridges-newtown.shtml",
+    "segments": [
+      {
+        "county": "047",
+        "id": "110422540344",
+        "name": "Pulaski Brg"
+      }
+    ]
+  },
+  {
+    "name": "Kosciuszko Bridge",
+    "year": 1939,
+    "source": "https://www.dot.ny.gov/regional-offices/region11/projects/project-repository/kosciuszko/pdf/chapter_2.pdf#page=3",
+    "segments": [
+      {
+        "county": "047",
+        "id": "1104486218123",
+        "name": "Kosciuszko Brg",
+        "reverse": true
+      },
+      {
+        "county": "081",
+        "id": "1104991826701",
+        "name": "Kosciusko Brg"
+      }
+    ]
+  }
+]

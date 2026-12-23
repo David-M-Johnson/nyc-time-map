@@ -1,0 +1,40 @@
+{
+  "collection": "NYC Open Data (one municipal GIS collection)",
+  "extent_wgs84": [
+    -74.028,
+    40.695,
+    -73.992,
+    40.725
+  ],
+  "coverage": "Lower Manhattan, within the stated rectangle and Manhattan borough boundary",
+  "retrieved": "2026-12-19",
+  "crs": "WGS84 longitude/latitude (EPSG:4326)",
+  "method": "Socrata GeoJSON API; geometries intersected with the Manhattan borough polygon and requested extent.",
+  "sources": [
+    {
+      "id": "land",
+      "title": "Borough Boundaries",
+      "agency": "NYC Department of City Planning",
+      "url": "https://data.cityofnewyork.us/City-Government/Borough-Boundaries/gthc-hcne",
+      "download": "https://data.cityofnewyork.us/resource/gthc-hcne.geojson",
+      "rights": "No explicit license field in dataset metadata; NYC Open Data terms apply. Attribute NYC DCP."
+    },
+    {
+      "id": "buildings",
+      "title": "BUILDING",
+      "agency": "NYC Department of City Planning",
+      "url": "https://data.cityofnewyork.us/Housing-Development/BUILDING/5zhs-2jue",
+      "download": "https://data.cityofnewyork.us/resource/5zhs-2jue.geojson",
+      "rights": "No explicit license field in dataset metadata; NYC Open Data terms apply. Attribute NYC DCP."
+    },
+    {
+      "id": "parks",
+      "title": "Parks Properties",
+      "agency": "NYC Department of Parks and Recreation",
+      "url": "https://data.cityofnewyork.us/Recreation/Parks-Properties/enfh-gkve",
+      "download": "https://data.cityofnewyork.us/resource/enfh-gkve.geojson",
+      "rights": "No explicit license field in dataset metadata; NYC Open Data terms apply. Attribute NYC DPR."
+    }
+  ],
+  "limitations": "Current observation only. Land is borough boundary geometry clipped to extent, not a surveyed shoreline and may include boundary artifacts. Street centerlines are acquired separately in sources.py. No separate pier layer was used. Building layer represents city building footprints and is not complete for all structures."
+}

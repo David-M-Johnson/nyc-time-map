@@ -1,0 +1,5534 @@
+[
+  {
+    "name": "James Weldon Johnson Playground",
+    "completed": "1929-12-26",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "William McCray Playground",
+    "completed": "1934-07-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Stars & Stripes Playground",
+    "completed": "1961-01-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "MacArthur Playground",
+    "completed": "1966-02-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Arverne Playground",
+    "completed": "1952-01-10",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Twenty-Four Sycamores Park",
+    "completed": "1943-02-11",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Albert L. Parham Playground",
+    "completed": "1949-06-15",
+    "shortened": 11,
+    "hiddenIn2025": 11
+  },
+  {
+    "name": "Children's Garden",
+    "completed": "1992-09-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Minetta Playground",
+    "completed": "1953-08-27",
+    "shortened": 11,
+    "hiddenIn2025": 11
+  },
+  {
+    "name": "Captain Jacob Joseph Playground",
+    "completed": "1961-03-23",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Kosciuszko Street Garden",
+    "completed": "1997-04-22",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Strawberry Playground",
+    "completed": "1952-02-06",
+    "shortened": 2,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Hope Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Allerton Playground",
+    "completed": "1955-05-16",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Mazzei Playground",
+    "completed": "1948-08-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Van Nest Park",
+    "completed": "1922-06-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Little Flower Playground",
+    "completed": "1938-01-01",
+    "shortened": 12,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "ABC Playground",
+    "completed": "1934-02-28",
+    "shortened": 6,
+    "hiddenIn2025": 5
+  },
+  {
+    "name": "Bufano Park",
+    "completed": "1938-04-25",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Courtney Callender Playground",
+    "completed": "1936-08-26",
+    "shortened": 4,
+    "hiddenIn2025": 4
+  },
+  {
+    "name": "Mathews-Palmer Playground",
+    "completed": "1937-09-18",
+    "shortened": 6,
+    "hiddenIn2025": 6
+  },
+  {
+    "name": "White Playground",
+    "completed": "1936-10-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Jaime Campiz Playground",
+    "completed": "1949-03-10",
+    "shortened": 4,
+    "hiddenIn2025": 4
+  },
+  {
+    "name": "Story Playground",
+    "completed": "1958-01-08",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Bushwick Playground",
+    "completed": "1907-09-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Two Coves Community Garden",
+    "completed": "2000-02-09",
+    "shortened": 3,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "Lower East Side Ecology Center",
+    "completed": "2002-11-20",
+    "shortened": 6,
+    "hiddenIn2025": 6
+  },
+  {
+    "name": "Kenkeleba House Garden",
+    "completed": "2002-11-20",
+    "shortened": 7,
+    "hiddenIn2025": 7
+  },
+  {
+    "name": "Life Spire Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Mobilization For Change",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Morris-Jumel Ecological Education Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "New 123rd St Block Association Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Peachtree Garden",
+    "completed": "2002-11-20",
+    "shortened": 4,
+    "hiddenIn2025": 4
+  },
+  {
+    "name": "Yu Suen Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "P.S. 76 Garden",
+    "completed": "2004-04-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Los Amigos Garden",
+    "completed": "2004-09-27",
+    "shortened": 2,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "First Street Garden",
+    "completed": "2004-12-22",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "9th St Community Garden Park",
+    "completed": "1999-07-12",
+    "shortened": 13,
+    "hiddenIn2025": 13
+  },
+  {
+    "name": "Brighton Playground",
+    "completed": "1950-03-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "River Garden",
+    "completed": "1979-07-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Old Town Playground",
+    "completed": "1948-01-29",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Arrochar Playground",
+    "completed": "1945-10-24",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Rev. Dr. Maggie Howard Playground",
+    "completed": "1958-04-07",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Midland Field",
+    "completed": "1963-01-21",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Midland Playground",
+    "completed": "1936-04-15",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Big Red Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Martin Luther King Jr. Playground",
+    "completed": "1896-06-22",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Highland Park Childrens Garden",
+    "completed": "1906-07-06",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Sperandeo Brothers Playground",
+    "completed": "1938-03-18",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Miracle Garden",
+    "completed": "1999-07-12",
+    "shortened": 4,
+    "hiddenIn2025": 4
+  },
+  {
+    "name": "Frank White Memorial Garden",
+    "completed": "1999-07-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Old Croton Aqueduct Gatehouse",
+    "completed": "2005-03-04",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Diamante Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "La Plaza Cultural",
+    "completed": "2002-11-20",
+    "shortened": 10,
+    "hiddenIn2025": 10
+  },
+  {
+    "name": "Liz Christy Garden",
+    "completed": "2002-11-20",
+    "shortened": 4,
+    "hiddenIn2025": 4
+  },
+  {
+    "name": "William B. Washington Memorial Garden",
+    "completed": "2004-04-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Generation X",
+    "completed": "2002-11-20",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Family Community Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "117th St Community Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "The Secret Garden",
+    "completed": "2002-11-20",
+    "shortened": 3,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "Corona Taxpayers Association",
+    "completed": "1997-12-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Lafayette Playground",
+    "completed": "1936-08-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Andrews Grove",
+    "completed": "1900-10-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Pueblo Unido Garden",
+    "completed": "2009-03-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "La Cuevita Garden",
+    "completed": "2009-03-04",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "United Block Association Garden",
+    "completed": "2008-11-01",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Pleasant Park Garden",
+    "completed": "2002-11-20",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Sam and Sadie Koenig Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Our Little Green Acre Garden",
+    "completed": "2005-06-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Jackie Robinson Community Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "W 124th Street Community Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Brisas Del Caribe",
+    "completed": "2002-11-20",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "De Colores Cmty Yard and Center",
+    "completed": "2002-11-20",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Humacao Community Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Vamos Sembrar",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Community Garden Association",
+    "completed": "2002-11-20",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Garden Of Love",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Elizabeth Langley Memorial Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "W 104th Street Garden",
+    "completed": "1998-08-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Abyssinian Tot Lot",
+    "completed": "1997-12-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Pleasant Village Community Garden",
+    "completed": "1997-07-24",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Unity Gardens",
+    "completed": "1997-07-15",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Santos White Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Jefferson Market Garden",
+    "completed": "1974-04-25",
+    "shortened": 2,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Parks Council Success Garden",
+    "completed": "1997-07-15",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "132 St Block Association Park",
+    "completed": "1997-07-15",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "6th St and Ave B Community Garden",
+    "completed": "1996-12-31",
+    "shortened": 12,
+    "hiddenIn2025": 11
+  },
+  {
+    "name": "Sunshine Playground",
+    "completed": "1996-09-17",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Fishbridge Garden",
+    "completed": "1996-03-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Dry Dock Playground",
+    "completed": "1968-10-10",
+    "shortened": 17,
+    "hiddenIn2025": 11
+  },
+  {
+    "name": "El Jardin Del Paraiso Park",
+    "completed": "1993-08-20",
+    "shortened": 30,
+    "hiddenIn2025": 30
+  },
+  {
+    "name": "Playground Eighty Nine LXXXIX",
+    "completed": "1967-04-06",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Harlem Rose Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "West 111th St. People's Garden",
+    "completed": "2006-08-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "CEP Community Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Discovery Garden",
+    "completed": "2006-03-24",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Gene Gray Playground",
+    "completed": "1912-01-02",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Private William Gray Playground",
+    "completed": "1992-03-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "McKinley Playground",
+    "completed": "1959-12-17",
+    "shortened": 17,
+    "hiddenIn2025": 17
+  },
+  {
+    "name": "East River Playground",
+    "completed": "1962-03-29",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Renaissance Playground",
+    "completed": "1965-07-22",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Sol Bloom Playground",
+    "completed": "1959-03-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Eugene McCabe Field",
+    "completed": "1963-11-21",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "P.S. 155 Playground",
+    "completed": "1963-11-21",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Bloomingdale Playground",
+    "completed": "1963-11-21",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Samuel Seabury Playground",
+    "completed": "1963-11-21",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Sol Lain Plgd",
+    "completed": "1957-06-18",
+    "shortened": 20,
+    "hiddenIn2025": 19
+  },
+  {
+    "name": "Wright Brothers Playground",
+    "completed": "1960-11-21",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Steinway Playground",
+    "completed": "1962-07-23",
+    "shortened": 4,
+    "hiddenIn2025": 4
+  },
+  {
+    "name": "Matthew P. Sapolin Playground",
+    "completed": "1960-04-28",
+    "shortened": 8,
+    "hiddenIn2025": 7
+  },
+  {
+    "name": "Poor Richard's Playground",
+    "completed": "1955-09-22",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Henry M. Jackson Playground",
+    "completed": "1956-07-26",
+    "shortened": 15,
+    "hiddenIn2025": 15
+  },
+  {
+    "name": "Peter's Field",
+    "completed": "1963-11-21",
+    "shortened": 17,
+    "hiddenIn2025": 17
+  },
+  {
+    "name": "Augustus St. Gaudens Playground",
+    "completed": "1954-02-27",
+    "shortened": 16,
+    "hiddenIn2025": 16
+  },
+  {
+    "name": "Wagner Playground",
+    "completed": "1957-12-13",
+    "shortened": 5,
+    "hiddenIn2025": 5
+  },
+  {
+    "name": "Northern Playground",
+    "completed": "1951-12-03",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Playground Ninety",
+    "completed": "1956-07-26",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Real Good Playground",
+    "completed": "1954-08-30",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Playground Thirty Five XXXV",
+    "completed": "1940-06-27",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Starr Playground",
+    "completed": "1940-06-06",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Nathan Weidenbaum Playground",
+    "completed": "1955-11-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Jacob H. Schiff Playground",
+    "completed": "1963-11-21",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Gutenberg Playground",
+    "completed": "1959-03-11",
+    "shortened": 9,
+    "hiddenIn2025": 9
+  },
+  {
+    "name": "Tecumseh Playground",
+    "completed": "1952-03-06",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "DeSalvio Playground",
+    "completed": "1954-10-28",
+    "shortened": 7,
+    "hiddenIn2025": 7
+  },
+  {
+    "name": "Josephine Caminiti Playground",
+    "completed": "1930-04-16",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Howard Bennett Playground",
+    "completed": "1958-10-03",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Astoria Heights Playground",
+    "completed": "1936-08-20",
+    "shortened": 4,
+    "hiddenIn2025": 4
+  },
+  {
+    "name": "Jes Good Rewards Childeren's Garden",
+    "completed": "2005-04-29",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Hoparkinson R&L Block Association Garden",
+    "completed": "2005-04-29",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Maggie's Magic Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "East Flatbush Children's Playground",
+    "completed": "1997-11-24",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Helen Marshall Playground",
+    "completed": "1951-08-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Langston Hughes Playground",
+    "completed": "1953-10-22",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "St. Nicholas Playground South",
+    "completed": "1953-10-22",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Alice Kornegay Triangle",
+    "completed": "1947-01-16",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Chiarantano Playground",
+    "completed": "1996-01-31",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Playground One Twenty Five CXXV",
+    "completed": "1948-06-24",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Moore Playground",
+    "completed": "1946-09-24",
+    "shortened": 21,
+    "hiddenIn2025": 21
+  },
+  {
+    "name": "Tudor Grove Playground",
+    "completed": "1949-12-31",
+    "shortened": 6,
+    "hiddenIn2025": 6
+  },
+  {
+    "name": "Mary O'Connor Playground",
+    "completed": "1950-12-07",
+    "shortened": 3,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "Anibal Aviles Playground",
+    "completed": "1950-07-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Booker T. Washington Playground",
+    "completed": "1943-03-08",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Marx Brothers Playground",
+    "completed": "1947-05-05",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Peter Minuit Playground",
+    "completed": "1941-09-12",
+    "shortened": 1,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Fresh Meadows Playground",
+    "completed": "1964-03-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Randall Playground",
+    "completed": "1960-02-11",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Waterfront Garden",
+    "completed": "1989-11-03",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Charlie's Place",
+    "completed": "1957-08-28",
+    "shortened": 3,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "Sankofa Park",
+    "completed": "1953-06-25",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "McCaffrey Playground",
+    "completed": "1938-05-20",
+    "shortened": 12,
+    "hiddenIn2025": 11
+  },
+  {
+    "name": "Linden Park",
+    "completed": "1947-04-24",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Sarsfield Playground",
+    "completed": "1940-06-06",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Brizzi Playground",
+    "completed": "1938-03-18",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Washington Skate Park",
+    "completed": "1948-06-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Sgt. William Dougherty Playground",
+    "completed": "1924-04-03",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Grace Playground",
+    "completed": "1936-08-20",
+    "shortened": 6,
+    "hiddenIn2025": 6
+  },
+  {
+    "name": "Blue Playground",
+    "completed": "1949-03-30",
+    "shortened": 5,
+    "hiddenIn2025": 5
+  },
+  {
+    "name": "Spuyten Duyvil Playground",
+    "completed": "1950-07-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Terrace Playground",
+    "completed": "1951-04-26",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Ps 149 Artsy Bloom Community Garden",
+    "completed": "2004-04-08",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "American Heart",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Amboy Neighborhood Center",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "All People's Church of the Apostolic Faith Community Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "700 Decatur St Block Association",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Gethsemane Garden",
+    "completed": "2004-02-11",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Lewis Playground",
+    "completed": "2000-12-08",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Goodwin Gardens",
+    "completed": "1999-09-08",
+    "shortened": 3,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "Sunshine Community Garden",
+    "completed": "1999-07-12",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Earth Spirit Garden",
+    "completed": "1999-07-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Project Roots",
+    "completed": "1999-07-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Brooklyn Bears Carlton Av Garden",
+    "completed": "1999-07-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Umoja Garden",
+    "completed": "1999-07-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "PS 4K PARADISE GARDEN",
+    "completed": "1998-08-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "TLC Sculpture Park Garden",
+    "completed": "1998-07-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Georgia Ave Garden",
+    "completed": "1998-08-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Hull Street Garden",
+    "completed": "1998-06-18",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Summit Street Community Garden",
+    "completed": "1998-05-13",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "The Backyard",
+    "completed": "1998-05-13",
+    "shortened": 4,
+    "hiddenIn2025": 4
+  },
+  {
+    "name": "The Amazing Garden",
+    "completed": "1998-05-13",
+    "shortened": 3,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "Human Compass Garden",
+    "completed": "1998-05-13",
+    "shortened": 3,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "Epiphany Playground",
+    "completed": "1997-12-19",
+    "shortened": 3,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "Gardens Of Union",
+    "completed": "1997-07-15",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Nehemiah Park",
+    "completed": "1997-01-16",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Lt. Federico Narvaez Tot Lot",
+    "completed": "1993-05-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Mother Cabrini Park",
+    "completed": "1993-08-27",
+    "shortened": 10,
+    "hiddenIn2025": 10
+  },
+  {
+    "name": "Umma Park",
+    "completed": "1993-05-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Ten Eyck Plaza",
+    "completed": "1991-07-09",
+    "shortened": 4,
+    "hiddenIn2025": 4
+  },
+  {
+    "name": "Woods Playground",
+    "completed": "1965-05-13",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Houston Playground",
+    "completed": "1966-03-04",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Chester Playground",
+    "completed": "1964-01-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Remsen Playground",
+    "completed": "1956-07-05",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Eleanor Roosevelt Playground",
+    "completed": "1964-06-17",
+    "shortened": 5,
+    "hiddenIn2025": 5
+  },
+  {
+    "name": "De Hostos Playground",
+    "completed": "1965-03-03",
+    "shortened": 6,
+    "hiddenIn2025": 5
+  },
+  {
+    "name": "North Pacific Playground",
+    "completed": "1990-04-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Bergen Beach Playground",
+    "completed": "1963-07-08",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Curtis Playground",
+    "completed": "1967-08-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Stroud Playground",
+    "completed": "1964-01-15",
+    "shortened": 6,
+    "hiddenIn2025": 6
+  },
+  {
+    "name": "Willoughby Playground",
+    "completed": "1963-07-15",
+    "shortened": 7,
+    "hiddenIn2025": 6
+  },
+  {
+    "name": "Carver Playground",
+    "completed": "1963-03-28",
+    "shortened": 1,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Ericsson Playground",
+    "completed": "1963-03-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Green Gems",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Ethan Allen Playground",
+    "completed": "1962-11-21",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "100% Playground",
+    "completed": "1961-10-26",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Garden Playground",
+    "completed": "1962-11-21",
+    "shortened": 4,
+    "hiddenIn2025": 4
+  },
+  {
+    "name": "Century Playground",
+    "completed": "1962-08-01",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Fermi Playground",
+    "completed": "1961-06-09",
+    "shortened": 3,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "Evergreen Playground",
+    "completed": "1961-09-22",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Hickman Playground",
+    "completed": "1961-02-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Fish Playground",
+    "completed": "1960-02-11",
+    "shortened": 4,
+    "hiddenIn2025": 4
+  },
+  {
+    "name": "Hattie Carthan Playground",
+    "completed": "1960-01-28",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Pulaski Playground",
+    "completed": "1960-02-11",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Edmonds Playground",
+    "completed": "1959-03-12",
+    "shortened": 7,
+    "hiddenIn2025": 7
+  },
+  {
+    "name": "Park Slope Playground",
+    "completed": "1958-12-28",
+    "shortened": 3,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "Rainbow Garden",
+    "completed": "2003-11-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Beach Channel Playground",
+    "completed": "1964-03-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Berriman Playground",
+    "completed": "2012-01-24",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "El Shabazz Playground",
+    "completed": "1958-11-21",
+    "shortened": 5,
+    "hiddenIn2025": 5
+  },
+  {
+    "name": "Woodruff Playground",
+    "completed": "1958-02-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Pink Playground",
+    "completed": "1957-03-13",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Yak Playground",
+    "completed": "1953-02-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Tiger Playground",
+    "completed": "1959-03-12",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Playground 286",
+    "completed": "1958-02-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Kennedy King Playground",
+    "completed": "1957-10-24",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Greene Playground",
+    "completed": "1956-03-08",
+    "shortened": 3,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "Oracle Playground",
+    "completed": "1957-02-28",
+    "shortened": 5,
+    "hiddenIn2025": 5
+  },
+  {
+    "name": "Luna Playground",
+    "completed": "1962-08-23",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Oxport Playground",
+    "completed": "1956-03-08",
+    "shortened": 13,
+    "hiddenIn2025": 12
+  },
+  {
+    "name": "Classon Playground",
+    "completed": "1956-06-15",
+    "shortened": 5,
+    "hiddenIn2025": 5
+  },
+  {
+    "name": "Slope Park Playground",
+    "completed": "1952-10-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Patrick O'Rourke Playground",
+    "completed": "1956-02-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Wilson Playground",
+    "completed": "1956-04-04",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Benson Playground",
+    "completed": "1955-02-24",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Grady Playground",
+    "completed": "1942-05-07",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Bayview Playground",
+    "completed": "1955-01-27",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Winthrop Playground",
+    "completed": "1953-12-03",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Star Spangled Playground",
+    "completed": "1952-10-23",
+    "shortened": 9,
+    "hiddenIn2025": 8
+  },
+  {
+    "name": "Rainbow Playground",
+    "completed": "1954-03-25",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Roebling Playground",
+    "completed": "1954-05-27",
+    "shortened": 3,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "Sumner Playground",
+    "completed": "1953-10-08",
+    "shortened": 9,
+    "hiddenIn2025": 8
+  },
+  {
+    "name": "Potomac Playground",
+    "completed": "1952-11-20",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Wingate Park",
+    "completed": "1952-02-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Nostrand Playground",
+    "completed": "1951-04-26",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Sheepshead Playground",
+    "completed": "1948-11-18",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Dutch Kills Playground",
+    "completed": "1946-03-28",
+    "shortened": 5,
+    "hiddenIn2025": 5
+  },
+  {
+    "name": "Queens Valley Playground",
+    "completed": "1942-09-16",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Jennie Jerome Playground",
+    "completed": "1948-09-23",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Rochdale Park",
+    "completed": "1962-09-27",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "United Community Center",
+    "completed": "2005-04-29",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Harry Chapin Playground",
+    "completed": "1946-05-01",
+    "shortened": 4,
+    "hiddenIn2025": 4
+  },
+  {
+    "name": "Dimattina Playground",
+    "completed": "1947-05-14",
+    "shortened": 6,
+    "hiddenIn2025": 6
+  },
+  {
+    "name": "Pierrepont Playground",
+    "completed": "1942-11-25",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Galapo Playground",
+    "completed": "1940-06-06",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Pfc Norton Playground",
+    "completed": "1940-06-06",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Sunners Playground",
+    "completed": "1940-06-06",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Russell Pedersen Playground",
+    "completed": "1938-07-13",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "La Guardia Playground",
+    "completed": "1938-02-01",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Aesop Park",
+    "completed": "2001-09-26",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "John Hancock Playground",
+    "completed": "1947-10-03",
+    "shortened": 9,
+    "hiddenIn2025": 9
+  },
+  {
+    "name": "P.S. 125 Playground",
+    "completed": "1947-03-13",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Jackie Robinson Playground",
+    "completed": "1964-03-16",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Dr. Green Playground",
+    "completed": "1947-03-13",
+    "shortened": 3,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "Joe Holzka Community Garden",
+    "completed": "1999-07-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Berry Playground",
+    "completed": "1936-12-08",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Bedford Playground",
+    "completed": "1956-04-25",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Lt. Lia Playground",
+    "completed": "1969-08-05",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "John Allen Payne Playground",
+    "completed": "1940-06-16",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Greencroft Playground",
+    "completed": "1963-07-08",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Dongan Playground",
+    "completed": "1962-05-16",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Davis Playground",
+    "completed": "1962-10-01",
+    "shortened": 3,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "E.M.T. Christopher J. Prescott Playground",
+    "completed": "1960-09-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Latinos Unidos Garden",
+    "completed": "2004-12-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Markham Playground",
+    "completed": "1947-12-30",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Clawson Playground",
+    "completed": "1955-04-21",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Crispus Attucks Playground",
+    "completed": "1926-01-02",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Atkins Gardeners",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Bailey Playground",
+    "completed": "1950-12-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Vogue Garden",
+    "completed": "2006-12-20",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Millbrook Playground",
+    "completed": "1959-05-07",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Rienzi Playground",
+    "completed": "1941-11-27",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Gun Hill Playground",
+    "completed": "1952-12-29",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Magenta Playground",
+    "completed": "1966-04-21",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Stockton Playground",
+    "completed": "1957-02-14",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Boerum Park",
+    "completed": "1967-11-15",
+    "shortened": 15,
+    "hiddenIn2025": 15
+  },
+  {
+    "name": "61 Franklin Street Garden",
+    "completed": "2014-05-20",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Jesse Owens Playground",
+    "completed": "1944-07-26",
+    "shortened": 4,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Fox Playground",
+    "completed": "1950-04-26",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Vinegar Hill Community Garden",
+    "completed": "2013-06-06",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Albemarle Playground",
+    "completed": "1959-02-13",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Athens Square",
+    "completed": "1971-06-15",
+    "shortened": 4,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Spirit Playground",
+    "completed": "1969-11-14",
+    "shortened": 4,
+    "hiddenIn2025": 4
+  },
+  {
+    "name": "Bay Terrace Playground",
+    "completed": "1958-10-16",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Rosemary's Playground",
+    "completed": "1958-03-06",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Auburndale Playground",
+    "completed": "1958-12-16",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Conch Playground",
+    "completed": "1958-07-07",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Joseph Austin Playground",
+    "completed": "1955-09-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Clintonville Playground",
+    "completed": "1955-05-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Bayside Playground",
+    "completed": "1956-02-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Ampere Playground",
+    "completed": "1955-03-15",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Playground Sixty Two LXII",
+    "completed": "1954-05-25",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Willets Point Playground",
+    "completed": "1954-06-21",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Murray Hill Playground",
+    "completed": "1971-09-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Horace Harding Playground",
+    "completed": "1961-07-07",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "South Rochdale Playground",
+    "completed": "1960-10-21",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "North Rochdale Playground",
+    "completed": "1960-10-21",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Seaside Playground",
+    "completed": "1966-02-04",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Walter Ward Playground",
+    "completed": "1960-10-26",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Hart Playground",
+    "completed": "1965-07-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Harold Schneiderman Playground",
+    "completed": "1958-07-15",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Lanett Playground",
+    "completed": "1960-03-15",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Springfield Park North",
+    "completed": "1959-03-02",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Hollis Playground",
+    "completed": "1959-01-08",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "East Springfield Playground",
+    "completed": "1960-05-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Latimer Playground",
+    "completed": "1960-01-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Oakland Gardens",
+    "completed": "1959-05-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Playground Seventy Five",
+    "completed": "1964-03-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Grassmere Playground",
+    "completed": "1951-06-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Russell Sage Playground",
+    "completed": "1950-07-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Shield Of Faith",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "St John Cantius Parish",
+    "completed": "2003-10-31",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Upon This Rock Comm Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Vernon Tandt Block Association",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Victory Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Madison Community Greenthumb",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Patrick Van Doren Pocket Park",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "St Mark's Block Association",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Stars Of Hope",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Ponderosa Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Sterling Community Group",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "A Better Community Garden",
+    "completed": "2005-04-29",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Vernon Cases Community Garden",
+    "completed": "2005-04-29",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Nehemiah Ten Garden",
+    "completed": "2005-04-29",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Seasons of Vision",
+    "completed": "2007-11-01",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Garden of Plenty",
+    "completed": "2007-11-01",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Locust Manor Playground",
+    "completed": "1954-05-21",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Bellerose Playground",
+    "completed": "1946-10-23",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Vleigh Playground",
+    "completed": "1948-10-21",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Prall Playground",
+    "completed": "1963-12-15",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Bildersee Playground",
+    "completed": "1960-11-03",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Nathan Straus Playground",
+    "completed": "1963-11-21",
+    "shortened": 13,
+    "hiddenIn2025": 13
+  },
+  {
+    "name": "Bellaire Playground",
+    "completed": "1963-07-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Annadale Playground",
+    "completed": "1951-12-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Playground Eighty LXXX",
+    "completed": "1950-11-01",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Tall Oak Playground",
+    "completed": "1948-10-02",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Admiral Playground",
+    "completed": "1951-04-10",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Saul Weprin Playground",
+    "completed": "1940-02-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Louis Pasteur Park",
+    "completed": "1954-01-26",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Marie Curie Playground",
+    "completed": "1952-11-05",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Hillside Playground",
+    "completed": "1948-11-04",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Farm Playground",
+    "completed": "1960-10-26",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Poppenhusen Playground",
+    "completed": "1898-01-01",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "James A. Bland Playground",
+    "completed": "1949-12-18",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Playground Twenty One",
+    "completed": "1949-03-10",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Sunrise Playground",
+    "completed": "1962-02-26",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Prophecy Garden",
+    "completed": "2005-02-01",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "400 Montauk Av Block Assn",
+    "completed": "2003-10-31",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Abib Newborn Garden",
+    "completed": "2007-11-01",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "F.A.R.R. Community Garden",
+    "completed": "2007-11-01",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Howard Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Hands and Heart Garden",
+    "completed": "2007-04-10",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Cleveland Street Vegetable Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Oriental Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Spencer St Block Association",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Victory Garden's Group",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Red Shed Garden",
+    "completed": "2002-11-20",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Red Gate Garden",
+    "completed": "2002-11-20",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Ps 53",
+    "completed": "2004-04-08",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Gregory's Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Manley's Pl",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Madison Street Block Association",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Madison Square Garden Association",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Lincoln Rd Block Association",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Lefferts Pl Block Association",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Jerry and The Senior Gents",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Jerome Gardens",
+    "completed": "2004-04-08",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Sh'ma Yisrael",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Herbal Garden of East NY",
+    "completed": "2002-11-20",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Hancock T and T",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Greene Av United Neighbors Association *",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Good Shepherds Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Escape To Nature",
+    "completed": "2002-11-20",
+    "shortened": 1,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Floral Vineyard",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "First Quincy St Block Association",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Farmers Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Fantasy Garden",
+    "completed": "2003-10-31",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Elton St Block Association",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "East End Community Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Walt L Shemal Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Cooper St Block Buster Bl Association",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Concerned Residents of Montauk Avenue",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Clifton Pl Memorial Park and Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Clara's Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "New Vision Garden",
+    "completed": "2006-08-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Causa Festival Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Ten Eyck Houses Garden",
+    "completed": "2006-08-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Berry Street Garden",
+    "completed": "2002-11-20",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "D'Emic Playground",
+    "completed": "1940-05-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "William Sheridan Playground",
+    "completed": "1934-07-14",
+    "shortened": 8,
+    "hiddenIn2025": 8
+  },
+  {
+    "name": "Lion's Pride Playground",
+    "completed": "1929-11-22",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Lt. Joseph Petrosino Park",
+    "completed": "1929-10-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Martin Luther Playground",
+    "completed": "1924-05-15",
+    "shortened": 5,
+    "hiddenIn2025": 5
+  },
+  {
+    "name": "Ennis Playground",
+    "completed": "1924-04-03",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Kelly Park Playground",
+    "completed": "1937-02-10",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "TRUCE Garden",
+    "completed": "2010-09-22",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Louis C. Moser Playground",
+    "completed": "1953-12-01",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Torsney Playground",
+    "completed": "1951-07-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Paul Raimonda Playground",
+    "completed": "1941-02-21",
+    "shortened": 1,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Westbourne Playground",
+    "completed": "1950-10-22",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Astoria Health Playground",
+    "completed": "1936-11-05",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Benninger Playground",
+    "completed": "1936-08-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Seven Gables Playground",
+    "completed": "1930-01-31",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Veterans Grove",
+    "completed": "1928-11-26",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Garibaldi Playground",
+    "completed": "1937-10-08",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "St. Mary's Park",
+    "completed": "1934-12-04",
+    "shortened": 6,
+    "hiddenIn2025": 6
+  },
+  {
+    "name": "Sternberg Park",
+    "completed": "1919-05-05",
+    "shortened": 28,
+    "hiddenIn2025": 28
+  },
+  {
+    "name": "Dodger Playground",
+    "completed": "1935-05-01",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Admiral Farragut Playground",
+    "completed": "1953-05-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Havemeyer Playground",
+    "completed": "1946-01-31",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Virginia Playground",
+    "completed": "1946-01-31",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Drew Playground",
+    "completed": "1864-11-08",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Model T Senior Citizen's Garden",
+    "completed": "2005-07-05",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Franklin Memorial Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Hines Park",
+    "completed": "1864-11-08",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Lyons Square Playground",
+    "completed": "1925-06-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Pontiac Playground",
+    "completed": "1962-05-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Dawson Playground",
+    "completed": "1950-05-01",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Schomberg Academy Garden",
+    "completed": "2006-08-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Grove Hill Playground",
+    "completed": "1963-07-08",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Lozada Playground",
+    "completed": "1963-11-21",
+    "shortened": 3,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Bradhurst Gardens Association",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "La Finca del Sur Community Garden",
+    "completed": "1944-01-20",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Granja Farm OTF",
+    "completed": "1996-12-31",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Evelina Antonetty Playground",
+    "completed": "1934-05-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Clark Playground",
+    "completed": "1961-11-09",
+    "shortened": 3,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "St. Luke's Park",
+    "completed": "1996-12-31",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Saw Mill Playground",
+    "completed": "1973-10-11",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Edenwald Playground",
+    "completed": "1957-06-27",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Beach 59th St Playground",
+    "completed": "1957-09-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Allied Productions/Le Petit Versailles",
+    "completed": "2002-11-20",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Hamilton Fish Park",
+    "completed": "1897-06-22",
+    "shortened": 128,
+    "hiddenIn2025": 119
+  },
+  {
+    "name": "Frontera Park",
+    "completed": "1955-08-25",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Burns Playground",
+    "completed": "1975-10-08",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Eastchester Playground",
+    "completed": "1948-11-18",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Zimmerman Playground",
+    "completed": "1931-10-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Parkside Playground",
+    "completed": "1948-12-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Matthews Muliner Playground",
+    "completed": "1954-07-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Bill Bojangles Robinson Playground",
+    "completed": "1934-12-13",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "The Pearly Gates",
+    "completed": "1951-07-31",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Beaver Noll Park",
+    "completed": "2014-07-17",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Grand Street Community Garden",
+    "completed": "2014-05-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "College Avenue Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "11 BC Serenity Garden",
+    "completed": "2002-11-20",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Children's Magical Garden",
+    "completed": "2013-07-01",
+    "shortened": 4,
+    "hiddenIn2025": 4
+  },
+  {
+    "name": "Whole Neighborhood Garden",
+    "completed": "2013-07-03",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Keap Fourth Community Garden",
+    "completed": "2013-06-06",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Rainbow Garden of Life and Health",
+    "completed": "2013-06-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Telephone Playground",
+    "completed": "1950-05-26",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "St. Nicholas Miracle Garden",
+    "completed": "2013-04-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Adam Yauch Park",
+    "completed": "1949-05-14",
+    "shortened": 33,
+    "hiddenIn2025": 33
+  },
+  {
+    "name": "The Feeding Tree",
+    "completed": "2013-03-25",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Oko Farms Aquaponics Education Garden",
+    "completed": "2012-11-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "100 Quincy Street Community Garden",
+    "completed": "2012-11-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Oasis Garden",
+    "completed": "2012-10-18",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "East New York Farms Garden",
+    "completed": "2012-04-30",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Little Green Garden",
+    "completed": "2012-05-21",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "El Gallo Garden",
+    "completed": "2012-05-08",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Jordan Magic Garden",
+    "completed": "2006-03-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Jane Street Garden",
+    "completed": "2012-04-30",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Garden",
+    "completed": "2012-03-05",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Neighborhood Community Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "St. Mark's Garden",
+    "completed": "2002-11-20",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Leave it Better Kids' Garden",
+    "completed": "2011-03-31",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "James Forten Playground",
+    "completed": "1940-03-07",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Powell Playground",
+    "completed": "1936-09-02",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Kolbert Playground",
+    "completed": "1936-08-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Rolph Henry Playground",
+    "completed": "1936-02-26",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Ocean Hill Playground",
+    "completed": "1963-12-12",
+    "shortened": 4,
+    "hiddenIn2025": 4
+  },
+  {
+    "name": "Banneker Playground",
+    "completed": "1936-03-31",
+    "shortened": 3,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Sixteen Sycamores Playground",
+    "completed": "1934-06-26",
+    "shortened": 7,
+    "hiddenIn2025": 7
+  },
+  {
+    "name": "Colonel David Marcus Playground",
+    "completed": "1934-05-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Raymond Bush Playground",
+    "completed": "1944-12-27",
+    "shortened": 3,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Admiral Triangle",
+    "completed": "1942-12-30",
+    "shortened": 3,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "Lieutenant John H. Martinson Playground",
+    "completed": "1962-02-26",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Sumpter Community Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Welcome Home Garden",
+    "completed": "2010-08-11",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "811 Family and Friends Garden",
+    "completed": "2010-04-29",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Ramon Aponte Park",
+    "completed": "1990-05-30",
+    "shortened": 4,
+    "hiddenIn2025": 4
+  },
+  {
+    "name": "Clinton Community Garden",
+    "completed": "1984-11-16",
+    "shortened": 8,
+    "hiddenIn2025": 8
+  },
+  {
+    "name": "Thomas J. Cuite Park",
+    "completed": "1960-09-15",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Orient Grove",
+    "completed": "1896-07-31",
+    "shortened": 4,
+    "hiddenIn2025": 4
+  },
+  {
+    "name": "97th Street Block Association",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Locust Manor Civic Association",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "George Eagle Carr Community Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Block Association #81",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "B.C.C.A. Mini-park and Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Corona Health Sanctuary",
+    "completed": "2004-04-26",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Freedom Square Playground",
+    "completed": "1954-11-23",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Maurice A FitzGerald Playground",
+    "completed": "1951-04-03",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Playground One Forty",
+    "completed": "1946-03-06",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Norelli-Hargreaves Playground",
+    "completed": "1946-03-06",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "George Washington Carver Botanical Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Triborough Bridge Playground B",
+    "completed": "1937-05-07",
+    "shortened": 6,
+    "hiddenIn2025": 5
+  },
+  {
+    "name": "Concerned Residents of Barbey Street",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Decatur Playground",
+    "completed": "1942-09-23",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Drumgoole Tot Lot",
+    "completed": "1965-02-23",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Ida Court",
+    "completed": "1965-02-23",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Mohegan Triangle",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Great Kills Veterans Playground",
+    "completed": "1954-03-11",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Lafayette Playground",
+    "completed": "1960-08-30",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Sledge Playground",
+    "completed": "1924-04-03",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Sobel Playground",
+    "completed": "1914-05-06",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Levy Playground",
+    "completed": "1934-06-27",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Bruckner Playground",
+    "completed": "1958-09-25",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Castle Hill Playground",
+    "completed": "1954-03-11",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Caserta Playground",
+    "completed": "1946-01-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Sarah J.S. Tompkins Garnet Playground",
+    "completed": "1937-05-06",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "176th Street Community Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "William Simmons Community Garden Club",
+    "completed": "1936-09-16",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "La Perla Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Campos Garden",
+    "completed": "2002-11-20",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "El Sol Brilliante Jr",
+    "completed": "2002-11-20",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Neighbors Of Vega Baja",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Dias Y Flores",
+    "completed": "2002-11-20",
+    "shortened": 5,
+    "hiddenIn2025": 5
+  },
+  {
+    "name": "Clinton Community Garden (LES)",
+    "completed": "2002-11-20",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Bradhurst Ave Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Earth People",
+    "completed": "2002-11-20",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Edgecombe Park",
+    "completed": "2001-02-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Sugar Hill Garden",
+    "completed": "2001-02-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "The Creative Little Garden",
+    "completed": "1999-07-12",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "5th St Slope Garden",
+    "completed": "1999-07-12",
+    "shortened": 3,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "6BC Botanical Garden",
+    "completed": "1999-07-12",
+    "shortened": 3,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "Green Oasis and Gilbert's Garden",
+    "completed": "1999-07-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Firemen's Memorial Garden",
+    "completed": "1999-07-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "W 87th Street Garden",
+    "completed": "1998-07-27",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Collyer Brothers Park",
+    "completed": "1998-05-11",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Citizens For A Better Community",
+    "completed": "2005-04-29",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Edgemere Urban Renewal Park",
+    "completed": "2004-05-10",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Classon Playground",
+    "completed": "1938-05-06",
+    "shortened": 7,
+    "hiddenIn2025": 7
+  },
+  {
+    "name": "Lefferts Playground",
+    "completed": "1943-04-02",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Washington Hall Park",
+    "completed": "1942-02-09",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Elizabeth Stroud Playground",
+    "completed": "1975-02-06",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Hoffman Park",
+    "completed": "1953-06-01",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Carolina Garden",
+    "completed": "2011-04-18",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Vinmont Veteran Park",
+    "completed": "1945-01-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Sobel Court Park",
+    "completed": "1997-09-23",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Playground of the Americas",
+    "completed": "1934-05-09",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Homecrest Playground",
+    "completed": "1940-06-25",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Bath Beach Park",
+    "completed": "1937-06-25",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Linwood Playground",
+    "completed": "1936-04-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Elton Playground",
+    "completed": "1936-04-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Weeksville Playground",
+    "completed": "1989-06-16",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Bryant Hill Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Hunts Point Playground",
+    "completed": "1935-01-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Bowne Playground",
+    "completed": "1950-11-18",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "John V. Lindsay East River Park",
+    "completed": "1939-02-24",
+    "shortened": 60,
+    "hiddenIn2025": 55
+  },
+  {
+    "name": "Jerome-Glenmore Cornerstone Community Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Powell Street Livonia Garden",
+    "completed": "2005-04-29",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Marcus Garvey Tenant's Assoc. Garden",
+    "completed": "2005-04-29",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Shiloh Garden",
+    "completed": "2002-11-20",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Green Valley Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Family Community Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Euclid Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Eastern Parkway Coalition",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Crystal Wells Block Association",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Cedar Tree Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "St Nicholas-powers St Garden",
+    "completed": "1999-07-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "St Nicholas-olive St Garden",
+    "completed": "1999-07-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Bkln Bears Rockwell Pl Garden",
+    "completed": "1999-07-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "E 4th Street Garden",
+    "completed": "1998-06-18",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Hilltop Playground",
+    "completed": "1990-01-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "First Temple Of David",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Evergreen Park",
+    "completed": "1941-01-09",
+    "shortened": 7,
+    "hiddenIn2025": 7
+  },
+  {
+    "name": "Pinocchio Playground",
+    "completed": "1941-09-08",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Andries Playground",
+    "completed": "1947-05-25",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Bridge Playground",
+    "completed": "1957-02-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Van Voorhees Playground",
+    "completed": "1924-05-15",
+    "shortened": 71,
+    "hiddenIn2025": 71
+  },
+  {
+    "name": "Challenge Playground",
+    "completed": "1949-03-24",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Dorothy K. McGowan Memorial Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Noble Playground",
+    "completed": "1938-04-25",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Hammel Playground",
+    "completed": "1955-06-15",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Garden",
+    "completed": "1997-01-16",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Louis Armstrong Playground",
+    "completed": "1965-06-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Willow Lake Playground",
+    "completed": "1951-06-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Colden Playground",
+    "completed": "1951-04-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Emerald Playground",
+    "completed": "1951-11-15",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Pomonok Playground",
+    "completed": "1949-06-30",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Travers Park",
+    "completed": "1948-04-07",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "City Line Park",
+    "completed": "1937-01-13",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "P.S. 29 Ballfield",
+    "completed": "2008-01-01",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Hattie Carthan Community Garden",
+    "completed": "1997-07-23",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Family Group Garden",
+    "completed": "2004-12-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Culinary Kids Garden",
+    "completed": "2014-12-26",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Know Waste Lands",
+    "completed": "2014-07-23",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Brownsville Green",
+    "completed": "2014-07-16",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Synergi Urban Garden UCFP",
+    "completed": "1995-09-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Vincent F. Albano Jr. Playground",
+    "completed": "1966-08-25",
+    "shortened": 8,
+    "hiddenIn2025": 8
+  },
+  {
+    "name": "Brevoort Playground",
+    "completed": "1957-06-27",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Frost Playground",
+    "completed": "1957-06-27",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Lafayette Gardens Playground",
+    "completed": "1959-04-01",
+    "shortened": 5,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Tilyou Playground",
+    "completed": "2020-05-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Harding Park Beautification Project",
+    "completed": "2001-04-10",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Freeman Garden",
+    "completed": "1995-09-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Garden",
+    "completed": "2023-06-06",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Diversity Edible Farm",
+    "completed": "2023-04-25",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Villa Santruce",
+    "completed": "2023-04-25",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Mission Garden",
+    "completed": "2023-04-25",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Garden",
+    "completed": "1979-07-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Givan Square",
+    "completed": "1955-12-03",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Susan Smith McKinney Steward Park",
+    "completed": "1947-07-29",
+    "shortened": 19,
+    "hiddenIn2025": 19
+  },
+  {
+    "name": "Joseph Daniel Wilson Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Laurelton Community Garden of Resilience",
+    "completed": "2019-08-01",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Wayanda Park",
+    "completed": "1911-12-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Linwood Street Garden (Pagan's Garden)",
+    "completed": "2016-01-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Pirate's Cove Garden",
+    "completed": "2016-01-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Brownsville Community Farm",
+    "completed": "2016-01-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Harlem Grown 127th Street Learning Annex",
+    "completed": "2016-03-25",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "La Casita Garden",
+    "completed": "2002-11-20",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Flower Door Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Alley Park",
+    "completed": "1952-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Pat Williams Playground",
+    "completed": "1938-03-31",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Holy Cow Playground",
+    "completed": "1946-10-10",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Space Time Playground",
+    "completed": "1963-07-08",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Castlewood Playground",
+    "completed": "1949-11-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Legacy Park",
+    "completed": "2022-09-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Bed-Stuy Farm",
+    "completed": "2018-08-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Edward P. Bowman Park",
+    "completed": "1999-07-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Edgemere Coalition",
+    "completed": "2018-07-26",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Sage Garden",
+    "completed": "2018-02-09",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Garden",
+    "completed": "2016-12-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Windmill Community Garden",
+    "completed": "2015-10-07",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Moffat Garden",
+    "completed": "2016-05-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Hooper Grove",
+    "completed": "2016-05-17",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Brooklyn's Finest Garden",
+    "completed": "2002-02-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Warwick Street Greenery Glow Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Java Street Community Garden",
+    "completed": "2016-02-29",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Imani II Community Garden",
+    "completed": "2016-02-09",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Saratoga Blake Garden",
+    "completed": "2016-02-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "EL Garden",
+    "completed": "2016-02-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Tranquility Farm (Willoughby Ave. Garden)",
+    "completed": "2016-02-09",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Halsey Garden",
+    "completed": "2016-02-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Halsey Ralph & Howard Community Garden",
+    "completed": "2016-02-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Patchen Community Square Garden",
+    "completed": "2016-02-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Hattie Carthan Herban Farm",
+    "completed": "2016-02-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "East 43rd Street Community Garden",
+    "completed": "2016-02-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Dolly's Park",
+    "completed": "2016-02-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Chestnut Street Garden",
+    "completed": "2016-02-09",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Ashford Street Abundant Garden",
+    "completed": "2016-02-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Black Joy Farm",
+    "completed": "2016-02-10",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Her-King Alagantic Block Association Garden",
+    "completed": "2016-02-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Havemeyer Garden Association",
+    "completed": "2016-02-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Siempre Verde Garden",
+    "completed": "2016-02-09",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Harlem Valley Garden",
+    "completed": "2016-02-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Harlem Grown 134th Street Green House",
+    "completed": "2016-02-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Electric Ladybug Garden",
+    "completed": "2016-02-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Isabahlia Community Garden",
+    "completed": "2016-01-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Positive Seeds of Life Garden",
+    "completed": "2016-01-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Student Farm Project",
+    "completed": "2016-01-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Surfside Multi-Cultural Garden Coalition",
+    "completed": "2016-01-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Saratoga Farm",
+    "completed": "2016-01-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "South Brooklyn Children's Garden",
+    "completed": "2016-01-19",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Centro Cultural Rincon Criollo",
+    "completed": "2016-01-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Chelsea Green",
+    "completed": "2015-12-31",
+    "shortened": 3,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "Audubon Playground",
+    "completed": "1963-11-21",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Neptune Playground",
+    "completed": "1961-02-09",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Stebbins Playground",
+    "completed": "1960-08-23",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "FDNY-EMT Yadira Arroyo Playground",
+    "completed": "1960-08-25",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Mosholu Playground",
+    "completed": "1962-01-18",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Taylor Playground",
+    "completed": "1949-07-08",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Riverbend Playground",
+    "completed": "1954-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Patterson Playground",
+    "completed": "1948-06-17",
+    "shortened": 5,
+    "hiddenIn2025": 5
+  },
+  {
+    "name": "Hilton White Playground",
+    "completed": "1930-07-01",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Naples Playground",
+    "completed": "1953-02-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Briarwood Playground",
+    "completed": "1957-08-27",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Cedar Grove Playground",
+    "completed": "1954-04-30",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Delphin H. Greene Playground",
+    "completed": "1949-06-23",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "The Painter's Playground",
+    "completed": "1949-01-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Equity Playground",
+    "completed": "1941-03-06",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Happy Warrior Playground",
+    "completed": "1955-09-22",
+    "shortened": 1,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Ten Eyck Playground",
+    "completed": "1959-05-20",
+    "shortened": 3,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "Surf Playground",
+    "completed": "1958-02-27",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Bath Playground",
+    "completed": "1963-07-15",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Belmont Playground",
+    "completed": "1955-05-11",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Jerome Playground",
+    "completed": "1950-03-23",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Pena Herrera Playground",
+    "completed": "1957-07-25",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "P.S. 279 Playground",
+    "completed": "1957-03-13",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Luigi's Garden of Love",
+    "completed": "2014-11-26",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Lydia's Magic Garden (El Girasol Magic Garden)",
+    "completed": "2015-02-05",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "\"Uncle\" Vito F. Maranzano Glendale Playground",
+    "completed": "1940-02-01",
+    "shortened": 4,
+    "hiddenIn2025": 4
+  },
+  {
+    "name": "Jamaica Playground",
+    "completed": "1941-09-24",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Al Stabile Playground",
+    "completed": "1938-08-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Bartlett Playground",
+    "completed": "1956-06-15",
+    "shortened": 4,
+    "hiddenIn2025": 4
+  },
+  {
+    "name": "Rocket Playground",
+    "completed": "1960-05-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Wakefield Playground",
+    "completed": "1955-04-27",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Melrose Playground",
+    "completed": "1951-11-26",
+    "shortened": 3,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "Newport Playground",
+    "completed": "1962-04-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "St. Gregory's Playground",
+    "completed": "1997-12-24",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Louis Pl Friends",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Garden Of Life",
+    "completed": "1998-05-11",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Vernon/throop Av Block Association",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Granite St Block Association",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Flynn Playground",
+    "completed": "1945-03-22",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Garden Of Happiness",
+    "completed": "1998-08-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Angie Lee Gonzales Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Preston Community Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Sparrow's Nest Community Garden",
+    "completed": "1997-12-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Peaceful Valley Garden",
+    "completed": "2007-04-10",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Haviland Playground",
+    "completed": "1962-05-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Gonzalo Plasencia Playground",
+    "completed": "1958-01-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Tiffany Playground",
+    "completed": "1957-02-01",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Margrichante Garden",
+    "completed": "1997-07-15",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Nautilus Playground",
+    "completed": "1953-05-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Crack Is Wack Playground",
+    "completed": "1956-01-12",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Wald Playground",
+    "completed": "1948-04-22",
+    "shortened": 8,
+    "hiddenIn2025": 8
+  },
+  {
+    "name": "Playground One",
+    "completed": "1952-06-12",
+    "shortened": 14,
+    "hiddenIn2025": 14
+  },
+  {
+    "name": "Sidney Hillman Playground",
+    "completed": "1948-06-10",
+    "shortened": 9,
+    "hiddenIn2025": 9
+  },
+  {
+    "name": "Cherry Clinton Playground",
+    "completed": "1938-06-16",
+    "shortened": 4,
+    "hiddenIn2025": 4
+  },
+  {
+    "name": "Fred Samuel Playground",
+    "completed": "1937-11-04",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Hot Spot Tot Lot",
+    "completed": "1940-06-27",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Dan Ross Playground",
+    "completed": "1965-12-16",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Heckscher Playground",
+    "completed": "1935-08-09",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Greenpoint Playground",
+    "completed": "1931-03-28",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Mercer Playground",
+    "completed": "2015-11-01",
+    "shortened": 8,
+    "hiddenIn2025": 8
+  },
+  {
+    "name": "Penn Triangle",
+    "completed": "1946-05-14",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Seabury Playground",
+    "completed": "1997-04-04",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Abigail Playground",
+    "completed": "1964-10-08",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Turtle Playground",
+    "completed": "1954-08-30",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "El Flamboyan Garden",
+    "completed": "1995-11-21",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Sedgwick Playground",
+    "completed": "1949-04-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Fountain Of Youth Playground",
+    "completed": "1965-02-02",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "MacLaughlin Playground",
+    "completed": "1968-07-25",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Mosaic Success Garden",
+    "completed": "1996-12-31",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Merriam Playground",
+    "completed": "1945-08-23",
+    "shortened": 4,
+    "hiddenIn2025": 4
+  },
+  {
+    "name": "Fort Independence Playground",
+    "completed": "1915-11-18",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Fordham Landing Playground",
+    "completed": "1950-12-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Morris Mesa",
+    "completed": "1957-03-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Peace Park",
+    "completed": "1957-03-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Plimpton Playground",
+    "completed": "1957-03-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Beanstalk Playground",
+    "completed": "1997-07-15",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Goble Playground",
+    "completed": "1936-10-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Ogden Plimpton Playground",
+    "completed": "1997-10-16",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Mott Playground",
+    "completed": "1936-08-21",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "I-Am-Park",
+    "completed": "1971-05-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "United Community Centers Youth Farm",
+    "completed": "2005-04-29",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Project Eden",
+    "completed": "1999-07-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Taylor-Soundview Block Assoc. Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Miracle Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "El Batey Borincano Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Las Casitas Community Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Redfern Playground",
+    "completed": "1950-11-21",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Gemini Fields",
+    "completed": "1938-03-24",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Bridge Park 3",
+    "completed": "1947-08-13",
+    "shortened": 23,
+    "hiddenIn2025": 23
+  },
+  {
+    "name": "Whitey Ford Field",
+    "completed": "1943-10-18",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "MHBA Living Laboratory",
+    "completed": "2024-06-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "American Playground",
+    "completed": "1955-04-18",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "West 23rd St. Garden",
+    "completed": "2022-11-29",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Al Qui\u00f1ones Playground",
+    "completed": "1958-02-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Nelson Playground",
+    "completed": "1951-05-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Phoenix Community Garden",
+    "completed": "2006-11-29",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Imagination Playground",
+    "completed": "2010-03-09",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Walter Miller III Memorial Garden (La Casa Frela)",
+    "completed": "2016-01-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Sugar Hill Hope Garden",
+    "completed": "2021-02-08",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Kingsborough Houses Bergen Playground",
+    "completed": "2025-04-25",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Kingsborough Houses Pacific Playground",
+    "completed": "2025-04-25",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Bay Beach 84 Garden",
+    "completed": "2018-08-11",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Harold Ickes Playground",
+    "completed": "1952-01-24",
+    "shortened": 7,
+    "hiddenIn2025": 7
+  },
+  {
+    "name": "Horseshoe Playground",
+    "completed": "1897-03-11",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Dunbar Playground",
+    "completed": "1953-08-17",
+    "shortened": 1,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Purple Playground",
+    "completed": "1952-06-18",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Wards Island Park",
+    "completed": "1938-04-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Frederick Johnson Playground",
+    "completed": "1937-06-01",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Southern Fields",
+    "completed": "1943-04-02",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Hempstead Ballfield",
+    "completed": "1938-04-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Alley Athletic Playground",
+    "completed": "1929-06-24",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Queensboro Oval",
+    "completed": "1909-02-02",
+    "shortened": 3,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "McGuire Fields",
+    "completed": "1949-06-16",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Bensonhurst Park",
+    "completed": "1898-01-01",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Quaker Parrot Park at the Dust Bowl",
+    "completed": "1936-06-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Linnaeus Park",
+    "completed": "1957-11-26",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "College Point Park",
+    "completed": "1988-01-08",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "College Point Fields",
+    "completed": "1999-11-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Sutter Ballfields",
+    "completed": "1999-03-31",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Hilton Holiday Gardens",
+    "completed": "1968-10-18",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Monsignor Crawford Field",
+    "completed": "1936-01-08",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Father Macris Park",
+    "completed": "1953-01-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Clove's Tail",
+    "completed": "1954-05-03",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Austin J. McDonald Playground",
+    "completed": "1934-07-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Samuel H. Young Park",
+    "completed": "1969-10-23",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Laguardia Landing Lights",
+    "completed": "1960-07-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "LaGuardia Landing Lights",
+    "completed": "1960-07-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "LaGuardia Landing Lights",
+    "completed": "1960-07-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Dr. Charles R. Drew Park",
+    "completed": "1946-03-06",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Grand Canal Court",
+    "completed": "1955-10-20",
+    "shortened": 3,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "Chappetto Square",
+    "completed": "1937-05-07",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Triborough Bridge Playground E",
+    "completed": "1937-05-07",
+    "shortened": 2,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Triborough Bridge Playground D",
+    "completed": "1937-05-07",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Triborough Bridge Playground C",
+    "completed": "1937-05-07",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Vito Locascio Field",
+    "completed": "1915-03-03",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Jerome Playground South",
+    "completed": "1948-09-23",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Bill Rainey Park",
+    "completed": "1984-05-07",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Notorious LIC Park",
+    "completed": "1957-04-25",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "McLaughlin Park",
+    "completed": "1904-09-27",
+    "shortened": 43,
+    "hiddenIn2025": 40
+  },
+  {
+    "name": "St. Mary's Park",
+    "completed": "1934-12-04",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Pelham Bay Little League",
+    "completed": "1988-05-16",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Harlem River Park",
+    "completed": "1947-01-16",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Co-op City Field",
+    "completed": "1979-12-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Pulaski Park",
+    "completed": "1911-12-18",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "LaGuardia Landing Lights",
+    "completed": "1960-07-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Rory Staunton Field",
+    "completed": "2013-02-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Bayside Fields",
+    "completed": "1957-10-15",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Julio Carballo Fields",
+    "completed": "1993-04-02",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Roberto Clemente Ballfield",
+    "completed": "1986-06-21",
+    "shortened": 4,
+    "hiddenIn2025": 4
+  },
+  {
+    "name": "Floyd Patterson Ballfields",
+    "completed": "1981-06-24",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Rodney Park South",
+    "completed": "1952-02-06",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Dimattina Playground",
+    "completed": "1947-05-14",
+    "shortened": 6,
+    "hiddenIn2025": 6
+  },
+  {
+    "name": "La Guardia Playground",
+    "completed": "1938-02-01",
+    "shortened": 3,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "Martinez Playground",
+    "completed": "1957-10-10",
+    "shortened": 8,
+    "hiddenIn2025": 7
+  },
+  {
+    "name": "Walker Park",
+    "completed": "1931-06-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "West 186th Street Basketball Court",
+    "completed": "1997-12-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "LaGuardia Landing Lights",
+    "completed": "1960-07-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "LaGuardia Landing Lights",
+    "completed": "1960-07-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Baruch Playground",
+    "completed": "1957-06-27",
+    "shortened": 46,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Parade Ground",
+    "completed": "1867-05-08",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Marcy Park South",
+    "completed": "1952-02-06",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Cooney Grauer Field",
+    "completed": "1950-12-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Quarry Ballfields",
+    "completed": "1993-05-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Harlem RBI",
+    "completed": "1969-01-31",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Tribeca Dog Run",
+    "completed": "2005-06-30",
+    "shortened": 2,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Field Of Dreams Court",
+    "completed": "1993-08-27",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Lillian D Wald Playground",
+    "completed": "1931-12-16",
+    "shortened": 18,
+    "hiddenIn2025": 18
+  },
+  {
+    "name": "Castle Hill Little League Field",
+    "completed": "1976-02-05",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "William F. Passannante Ballfield",
+    "completed": "1934-05-09",
+    "shortened": 16,
+    "hiddenIn2025": 16
+  },
+  {
+    "name": "Rodney Park North",
+    "completed": "1952-02-06",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Rodney Park Center",
+    "completed": "1952-02-06",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Broad Channel American Park",
+    "completed": "1994-08-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Calvert Vaux Park",
+    "completed": "1933-11-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Poseidon Playground",
+    "completed": "1953-05-15",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Coney Island Boat Basin",
+    "completed": "1945-06-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Ambrosini Field",
+    "completed": "1981-05-05",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Harris Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Whitestone Playground",
+    "completed": "1951-06-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Garden Of Eden",
+    "completed": "1998-05-11",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "River Avenue Parks",
+    "completed": "1973-12-30",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "110th Street Block Association Garden",
+    "completed": "2009-03-04",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Daly Ave Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Annunciation Playground",
+    "completed": "1888-04-24",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Riverdale Playground",
+    "completed": "1955-06-30",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Columbus Park",
+    "completed": "1894-07-19",
+    "shortened": 37,
+    "hiddenIn2025": 35
+  },
+  {
+    "name": "Chelsea Park",
+    "completed": "1906-10-10",
+    "shortened": 96,
+    "hiddenIn2025": 86
+  },
+  {
+    "name": "Poe Park",
+    "completed": "1896-10-02",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Margaret I. Carman Green - Weeping Beech",
+    "completed": "1925-10-01",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Davidson Ave. Community Gardeners Group",
+    "completed": "2006-01-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Slattery Playground",
+    "completed": "1936-08-24",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Mount Hope Garden",
+    "completed": "1996-09-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Davidson Playground",
+    "completed": "1999-10-06",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Grand Playground",
+    "completed": "1979-07-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Walton Park",
+    "completed": "1997-11-24",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Mabel Hampton Playground",
+    "completed": "1997-12-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Jardin De Las Rosas",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Townsend Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "De Witt Clinton Park",
+    "completed": "1901-05-13",
+    "shortened": 11,
+    "hiddenIn2025": 11
+  },
+  {
+    "name": "Cleopatra Playground",
+    "completed": "1989-12-28",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Half-Nelson Playground",
+    "completed": "1999-05-27",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Galileo Playground",
+    "completed": "1993-12-30",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Mount Hope Playground",
+    "completed": "1989-12-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Downing Street Playground",
+    "completed": "1924-04-03",
+    "shortened": 4,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "Coleman Playground",
+    "completed": "1907-09-20",
+    "shortened": 57,
+    "hiddenIn2025": 57
+  },
+  {
+    "name": "Claremont Neighborhood Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Arcilla Playground",
+    "completed": "1963-01-24",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "La Isla Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Taqwa Community Farm",
+    "completed": "1998-05-11",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Sweetgum Community Garden",
+    "completed": "1999-11-22",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Alexander Hamilton Playground",
+    "completed": "1923-05-10",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Woodycrest Community Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Webster Playground",
+    "completed": "1952-08-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Washington Park",
+    "completed": "1997-01-16",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Thorpe Family Playground",
+    "completed": "1999-10-29",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Belmont Playground",
+    "completed": "1936-08-21",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Volky Garden & Flowers",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Prospect Playground",
+    "completed": "1953-05-14",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Stop & Go Playground",
+    "completed": "1997-04-04",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "El Batey de Do\u00f1a Provi Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Murphy Brothers Playground",
+    "completed": "1903-03-25",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Daniel Boone Playground",
+    "completed": "1948-02-25",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "P.S. 186 Day Treatment Program",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "CS 134 Community Improvement Garden",
+    "completed": "2006-08-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Youth Village",
+    "completed": "1979-07-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Genesis Community Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Morgan Playground",
+    "completed": "1962-05-25",
+    "shortened": 5,
+    "hiddenIn2025": 5
+  },
+  {
+    "name": "Little Claremont Playground",
+    "completed": "1999-07-12",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Jardin De La Familia",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Jackie Robinson Park Playground",
+    "completed": "1981-05-19",
+    "shortened": 3,
+    "hiddenIn2025": 3
+  },
+  {
+    "name": "Behagen Playground",
+    "completed": "1951-02-01",
+    "shortened": 5,
+    "hiddenIn2025": 5
+  },
+  {
+    "name": "Jackson Forest Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Jardin de la Roca",
+    "completed": "2008-11-05",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Edith Garden",
+    "completed": "2005-04-29",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Printers Park",
+    "completed": "1997-07-15",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Longfellow Playground",
+    "completed": "1997-12-19",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Rev J Polite Playground",
+    "completed": "1936-08-21",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Hoe Garden",
+    "completed": "1979-07-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Sophie Irene Loeb",
+    "completed": "1924-10-30",
+    "shortened": 3,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Wishing Well Garden",
+    "completed": "1997-07-15",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Hart to Hart",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Courtlandt Avenue Association Garden",
+    "completed": "2004-12-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Isla Verde Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "St. Ann's Block Association Garden",
+    "completed": "2002-11-20",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Captain Rivera Playground",
+    "completed": "1958-05-22",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Willis Playground",
+    "completed": "1937-06-02",
+    "shortened": 5,
+    "hiddenIn2025": 2
+  },
+  {
+    "name": "Orchard Alley Garden",
+    "completed": "2002-11-20",
+    "shortened": 6,
+    "hiddenIn2025": 6
+  },
+  {
+    "name": "United We Stand Garden",
+    "completed": "1996-12-31",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Padre Plaza",
+    "completed": "1997-07-15",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Brook Park",
+    "completed": "1979-07-17",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "People's Park",
+    "completed": "1930-03-05",
+    "shortened": 1,
+    "hiddenIn2025": 1
+  },
+  {
+    "name": "Robert Moses Playground",
+    "completed": "1937-04-05",
+    "shortened": 6,
+    "hiddenIn2025": 6
+  },
+  {
+    "name": "West 4th Street Courts",
+    "completed": "1934-07-08",
+    "shortened": 16,
+    "hiddenIn2025": 16
+  },
+  {
+    "name": "Agnes Haywood Playground",
+    "completed": "1954-05-05",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Almeda Playground",
+    "completed": "1965-03-25",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "St. Mark's Playground",
+    "completed": "2026-01-15",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Justice Sotomayor Houses Playground",
+    "completed": "2024-08-14",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Garden of Youth",
+    "completed": "2026-05-18",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Rudd Playground",
+    "completed": "1934-05-10",
+    "shortened": 0,
+    "hiddenIn2025": 0
+  },
+  {
+    "name": "Newtown Barge Playground",
+    "completed": "1942-02-13",
+    "shortened": 3,
+    "hiddenIn2025": 2
+  }
+]

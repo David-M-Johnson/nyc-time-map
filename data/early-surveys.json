@@ -1,0 +1,90 @@
+[
+  {
+    "key": 249,
+    "title": "USGS 1:62500-scale Quadrangle for Brooklyn, NY 1889",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_8033200_1889_62500_geo.tif",
+    "bounds": [
+      -74.0,
+      40.5,
+      -73.75,
+      40.75
+    ]
+  },
+  {
+    "key": 250,
+    "title": "USGS 1:62500-scale Quadrangle for Brooklyn, NY 1891",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_8033120_1891_62500_geo.tif",
+    "bounds": [
+      -74.0,
+      40.5,
+      -73.75,
+      40.75
+    ]
+  },
+  {
+    "key": 251,
+    "title": "USGS 1:62500-scale Quadrangle for Brooklyn, NY 1897",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_123121_1897_62500_geo.tif",
+    "bounds": [
+      -74.0,
+      40.5,
+      -73.75,
+      40.75
+    ]
+  },
+  {
+    "key": 266,
+    "title": "USGS 1:62500-scale Quadrangle for Harlem, NJ 1891",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NJ_Harlem_472515_1891_62500_geo.tif",
+    "bounds": [
+      -74.0,
+      40.75,
+      -73.75,
+      41.0
+    ]
+  },
+  {
+    "key": 269,
+    "title": "USGS 1:62500-scale Quadrangle for Harlem, NY 1897",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Harlem_129719_1897_62500_geo.tif",
+    "bounds": [
+      -74.0,
+      40.75,
+      -73.75,
+      41.0
+    ]
+  },
+  {
+    "key": 288,
+    "title": "USGS 1:62500-scale Quadrangle for Hempstead, NY 1897",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Hempstead_129886_1897_62500_geo.tif",
+    "bounds": [
+      -73.75,
+      40.5,
+      -73.5,
+      40.75
+    ]
+  },
+  {
+    "key": 319,
+    "title": "USGS 1:62500-scale Quadrangle for Oyster Bay, NY 1897",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Oyster%20Bay_136363_1897_62500_geo.tif",
+    "bounds": [
+      -73.75,
+      40.75,
+      -73.5,
+      41.0
+    ]
+  },
+  {
+    "key": 336,
+    "title": "USGS 1:62500-scale Quadrangle for Paterson, NJ 1888",
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NJ/NJ_Paterson_255310_1888_62500_geo.tif",
+    "bounds": [
+      -74.25,
+      40.75,
+      -74.0,
+      41.0
+    ]
+  }
+]

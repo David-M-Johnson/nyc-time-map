@@ -1,0 +1,1505 @@
+[
+  {
+    "id": "mm-1660",
+    "year": 1660,
+    "title": "Castello Plan of New Amsterdam",
+    "institution": "New Amsterdam History Center",
+    "cartographer": "Jacques Cortelyou, redrawn by John Wolcott Adams and I. N. Phelps Stokes",
+    "survey": "1660",
+    "publication": 1916,
+    "extent": "Lower Manhattan study window, coverage varies by sheet",
+    "crs": "Unreferenced scan",
+    "url": "https://newamsterdamhistorycenter.org/learn-explore/the-history-of-the-castello-plan/",
+    "downloads": [
+      "https://newamsterdamhistorycenter.org/wp-content/uploads/2023/05/OldmapoftheCastelloPlan.jpg"
+    ],
+    "rights": "Public-domain historic redraft, image courtesy of the New Amsterdam History Center.",
+    "method": "Generalized blocks, canal and shore with a high-pass impression of the redraft. Manual trace and smoothed thin-plate registration to shared street junctions.",
+    "limitations": "The redraft shows the walled town, fort and canal in perspective. Block outlines and shore are approximate. Early landscapes use Viele’s retrospective wetland shading and the natural shoreline, streams and approximate Bowery alignment from Ratzer’s 1766–67 survey. The path is documented earlier. These features show context and do not date individual changes in land cover.",
+    "evidence": "generalized from observed geometry",
+    "dateBasis": "observation, not construction",
+    "sourceImage": true,
+    "position": "approximate",
+    "coverage": "Only the mapped portion is interpreted. Gaps are not evidence of absence.",
+    "extentWgs84": [
+      -74.014893,
+      40.702336,
+      -74.007073,
+      40.709402
+    ],
+    "singleCheckMetres": 15.8,
+    "related": [
+      [
+        "Water Gate at Wall and Pearl",
+        "https://s-media.nyc.gov/agencies/lpc/arch_reports/402.pdf#page=10"
+      ],
+      [
+        "Broad Street canal",
+        "https://www.nyc.gov/assets/designcommission/downloads/pdf/06-21-2021-pres-DOT-p%2Bf-ADNY-Signage.pdf#page=34"
+      ],
+      [
+        "Viele · original watercourses and made land",
+        "https://digitalcollections.nypl.org/items/826b8fe0-084f-0131-f235-58d385a7b928"
+      ],
+      [
+        "Early Bowery route · NYC Landmarks Preservation Commission",
+        "https://s-media.nyc.gov/agencies/lpc/lp/2494.pdf#page=2"
+      ]
+    ],
+    "referenceMap": "Modern borough foundation with dated park acquisitions and designations. Local historic plans take precedence. Dashed grid from the 1811 proposal. NYPL streets, USGS line matches, Census blocks and road files date street sections. Names may be modern. Display clipped to five New York City counties including water using 2010 Census blocks."
+  },
+  {
+    "id": "mm-1695",
+    "year": 1695,
+    "title": "New Yorke 1695",
+    "institution": "Library of Congress, Geography and Map Division",
+    "cartographer": "John Miller, facsimile by George Hayward",
+    "survey": "1695",
+    "publication": "1850s",
+    "extent": "Lower Manhattan study window, coverage varies by sheet",
+    "crs": "Unreferenced scan",
+    "url": "https://www.loc.gov/item/93680196/",
+    "downloads": [
+      "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804m:ct006575/full/pct:25/0/default.jpg"
+    ],
+    "rights": "Public-domain map. Digitization credited to Library of Congress, Geography and Map Division.",
+    "method": "Manual trace and smoothed thin-plate registration to shared street junctions.",
+    "limitations": "A schematic facsimile. Blocks and waterfront are approximate. The drawing stops at the northern limit of the trace. From 1733, Bowling Green is approximated within the open ground in front of the fort.",
+    "evidence": "generalized from observed geometry",
+    "dateBasis": "observation, not construction",
+    "sourceImage": true,
+    "position": "approximate",
+    "coverage": "Only the mapped portion is interpreted. Gaps are not evidence of absence.",
+    "extentWgs84": [
+      -74.014928,
+      40.701911,
+      -74.00548,
+      40.711498
+    ],
+    "singleCheckMetres": 23.9,
+    "related": [
+      [
+        "Removal of the wall",
+        "https://s-media.nyc.gov/agencies/lpc/arch_reports/826.pdf#page=14"
+      ],
+      [
+        "Bowling Green",
+        "https://nycgovparks.org/about/history/bowling-boules-bocce"
+      ]
+    ],
+    "referenceMap": "Modern borough foundation with dated park acquisitions and designations. Local historic plans take precedence. Dashed grid from the 1811 proposal. NYPL streets, USGS line matches, Census blocks and road files date street sections. Names may be modern. Display clipped to five New York City counties including water using 2010 Census blocks."
+  },
+  {
+    "id": "mm-1755",
+    "year": 1755,
+    "title": "A plan of the city of New York from an actual survey",
+    "institution": "Library of Congress, Geography and Map Division",
+    "cartographer": "Francis Maerschalck and Gerardus Duyckinck",
+    "survey": "1755",
+    "publication": 1755,
+    "extent": "Lower Manhattan study window, coverage varies by sheet",
+    "crs": "Unreferenced scan",
+    "url": "https://www.loc.gov/item/73691802/",
+    "downloads": [
+      "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:ar110100/full/3000,/0/default.jpg"
+    ],
+    "rights": "Public-domain map. Digitization credited to Library of Congress, Geography and Map Division.",
+    "method": "Manual trace and smoothed thin-plate registration to shared street junctions.",
+    "limitations": "The engraved plan includes open lots. Shading marks street divisions, not occupancy. Some wharves are generalized.",
+    "evidence": "generalized from observed geometry",
+    "dateBasis": "observation, not construction",
+    "sourceImage": true,
+    "position": "approximate",
+    "coverage": "Only the mapped portion is interpreted. Gaps are not evidence of absence.",
+    "extentWgs84": [
+      -74.01572,
+      40.699162,
+      -73.999699,
+      40.717483
+    ],
+    "singleCheckMetres": 2.7,
+    "referenceMap": "Modern borough foundation with dated park acquisitions and designations. Local historic plans take precedence. Dashed grid from the 1811 proposal. NYPL streets, USGS line matches, Census blocks and road files date street sections. Names may be modern. Display clipped to five New York City counties including water using 2010 Census blocks.",
+    "related": [
+      [
+        "Barber, The country twenty five miles round New York (1776)",
+        "https://digitalcollections.nypl.org/items/510d47da-eecf-a3d9-e040-e00a18064a99"
+      ],
+      [
+        "Plan of the city of New York, surveyed in 1766–67",
+        "https://digitalcollections.nypl.org/items/510d47da-f071-a3d9-e040-e00a18064a99"
+      ],
+      [
+        "A new and accurate plan of the city of New York",
+        "https://digitalcollections.nypl.org/items/510d47e4-7374-a3d9-e040-e00a18064a99"
+      ]
+    ],
+    "intermediate": [
+      {
+        "year": 1767,
+        "title": "Plan of the city of New York, surveyed in 1766–67",
+        "cartographer": "Bernard Ratzer",
+        "institution": "New York Public Library",
+        "publication": 1776,
+        "sourceImage": true,
+        "url": "https://digitalcollections.nypl.org/items/510d47da-f071-a3d9-e040-e00a18064a99",
+        "controls": 153,
+        "anchors": [
+          [
+            100,
+            861,
+            516,
+            949
+          ],
+          [
+            162,
+            764,
+            780,
+            438
+          ],
+          [
+            183,
+            732,
+            912,
+            229
+          ],
+          [
+            283,
+            718,
+            1417,
+            236
+          ],
+          [
+            311,
+            654,
+            1572,
+            -95
+          ],
+          [
+            338,
+            577,
+            1698,
+            -524
+          ],
+          [
+            502,
+            763,
+            2500,
+            506
+          ]
+        ],
+        "medianCheckMetres": 65.0,
+        "blockCount": 124,
+        "rights": "Public domain print. NYPL Map Warper ground control data.",
+        "limitations": "The colored areas describe printed blocks and subdivisions. Some may have been planned or partly vacant. The engraving is registered approximately. The median difference at withheld landmarks is 65 m. Some fine marks could not be separated. This edition was printed in 1776 from a 1766–67 survey. Dashes mark uncertain streets in the DeLancey plan. Segments also mapped in 1782 become solid then. The other proposals disappear with the 1784 resurvey. These dates describe the evidence available for the overlay. The engraving underneath still shows the original plan. The East River extension follows the second panel across the binding. Its Brooklyn roads are approximate and the Manhattan controls do not measure error on the lower panel. Barber supplies regional context from 1776 through 1827. Its place positions can be kilometres off. Military annotations, field lines and printed symbols are preserved as engraving only.",
+        "related": [
+          [
+            "Out Ward grid west of the Bowery, National Register nomination",
+            "https://twobridges.org/wp-content/uploads/chinatown-little-italyhd-nrn-final.pdf#page=58"
+          ],
+          [
+            "King’s Highway and the 1774 naming of Chatham Street",
+            "https://s-media.nyc.gov/agencies/lpc/arch_reports/1513.pdf#page=12"
+          ],
+          [
+            "Pike and Allen Streets archaeological study, chapter 4 and figure 4",
+            "https://s-media.nyc.gov/agencies/lpc/arch_reports/1238.pdf#page=15"
+          ],
+          [
+            "1782 British Headquarters map, Grand Street Housing study, figure 5",
+            "https://s-media.nyc.gov/agencies/lpc/arch_reports/1844.pdf#page=41"
+          ],
+          [
+            "Bancker’s 1782–84 resurvey, 143 Allen Street designation report",
+            "https://www.nyc.gov/html/records/pdf/govpub/5373143_allen_st_report_final.pdf#page=3"
+          ]
+        ]
+      },
+      {
+        "year": 1797,
+        "title": "A new and accurate plan of the city of New York",
+        "cartographer": "1797 plan",
+        "institution": "New York Public Library",
+        "publication": 1797,
+        "sourceImage": true,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-7374-a3d9-e040-e00a18064a99",
+        "controls": 30,
+        "anchors": [
+          [
+            110,
+            832,
+            516,
+            949
+          ],
+          [
+            167,
+            737,
+            780,
+            438
+          ],
+          [
+            191,
+            704,
+            912,
+            229
+          ],
+          [
+            286,
+            700,
+            1417,
+            236
+          ],
+          [
+            312,
+            632,
+            1572,
+            -95
+          ],
+          [
+            338,
+            561,
+            1698,
+            -524
+          ],
+          [
+            519,
+            738,
+            2500,
+            506
+          ]
+        ],
+        "medianCheckMetres": 57.6,
+        "blockCount": 116,
+        "rights": "Public domain print. NYPL Map Warper ground control data.",
+        "limitations": "The colored areas describe printed blocks and subdivisions. Some may have been planned or partly vacant. The engraving is registered approximately. The median difference at withheld landmarks is 58 m. Some fine marks could not be separated. Earlier engraving beyond this plan follows Ratzer."
+      }
+    ]
+  },
+  {
+    "id": "mm-1803",
+    "year": 1803,
+    "title": "Plan of the City of New York",
+    "institution": "Library of Congress, Geography and Map Division",
+    "cartographer": "Casimir Goerck and Joseph Mangin, engraved by George Hayward",
+    "survey": "plan dated November 1803",
+    "publication": 1856,
+    "extent": "Lower Manhattan study window, coverage varies by sheet",
+    "crs": "Unreferenced scan",
+    "url": "https://www.loc.gov/item/2020587094/",
+    "downloads": [
+      "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:wd000149/1186,1768,2588,3063/full/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:wd000149/144,222,1130,2120/full/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:wd000152/full/3000,/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:wd000573/full/3000,/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:wd000155/full/3000,/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:wd000156/full/3000,/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:wd000157/full/3000,/0/default.jpg"
+    ],
+    "rights": "Public-domain map. Digitization credited to Library of Congress, Geography and Map Division.",
+    "method": "Manual traces of shaded blocks, slips, open spaces and keyed symbols with registered linework from the 1856 facsimile. Manual trace and smoothed thin-plate registration to shared street junctions.",
+    "limitations": "The plan includes proposed streets and landfill. Pale linework shows the engraving. Tint follows shaded blocks and does not establish occupancy. Dark symbols refer to the printed key. Collect Pond disappears around 1812. Outside the 1803 crop we retain engraving from the 1797 plan and Ratzer survey. These areas were not resurveyed by the atlas.",
+    "evidence": "generalized from observed geometry",
+    "dateBasis": "observation, not construction",
+    "sourceImage": true,
+    "position": "approximate",
+    "coverage": "Only the mapped portion is interpreted. Gaps are not evidence of absence.",
+    "extentWgs84": [
+      -74.015327,
+      40.701527,
+      -73.993221,
+      40.72236
+    ],
+    "singleCheckMetres": 8.2,
+    "withheldJunctionsMetres": {
+      "Broadway at Liberty": 8.2,
+      "Broadway at Barclay": 18.1,
+      "Broadway at Park Place (Robinson)": 14.0,
+      "Broadway at Murray": 15.4,
+      "Broadway at Reade": 17.1,
+      "Church at Duane": 35.0,
+      "Hudson at North Moore": 43.1,
+      "Wall at Water": 7.5
+    },
+    "related": [
+      [
+        "Printed key to landmarks",
+        "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:wd000149/144,222,1130,2120/full/0/default.jpg"
+      ],
+      [
+        "Goerck and Mangin’s proposed streets",
+        "https://thegreatestgrid.mcny.org/greatest-grid//18th-century-city/7"
+      ],
+      [
+        "Filling Collect Pond",
+        "https://s-media.nyc.gov/agencies/lpc/arch_reports/1555.pdf#page=42"
+      ],
+      [
+        "Commissioners’ Plan",
+        "https://www.loc.gov/item/2005625335/"
+      ],
+      [
+        "1811 map and registration",
+        "https://thegreatestgrid.mcny.org/interactive-1811-plan"
+      ],
+      [
+        "Changes to planned squares",
+        "https://thegreatestgrid.mcny.org/greatest-grid/square-parks-and-new-avenues/219"
+      ],
+      [
+        "Central Park designation",
+        "https://www.centralparknyc.org/articles/central-park-history"
+      ],
+      [
+        "Central Park extension",
+        "https://daviscenter.centralparknyc.org/about"
+      ],
+      [
+        "William Hooker, 1826",
+        "https://www.loc.gov/item/2020587091/"
+      ],
+      [
+        "David H. Burr, 1832",
+        "https://www.loc.gov/item/75692381/"
+      ],
+      [
+        "J. H. Colton, 1836",
+        "https://www.loc.gov/item/2007627512/"
+      ],
+      [
+        "Humphrey Phelps, 1844",
+        "https://www.loc.gov/item/2020587093/"
+      ],
+      [
+        "H. Wilson, 1850",
+        "https://www.loc.gov/item/2020587060/"
+      ],
+      [
+        "Plan of the city of New York",
+        "https://digitalcollections.nypl.org/items/510d47df-e996-a3d9-e040-e00a18064a99"
+      ],
+      [
+        "J. H. Eddy, A map of the country thirty miles round the city of New York (1828 edition, via Geographicus). Regional context only. Median error across 45 held-out landmarks was 658 m.",
+        "https://commons.wikimedia.org/wiki/File:1828_Eddy_Map_of_New_York_City_and_30_Miles_Around_-_Geographicus_-_NewYorkCity-eddy-1828.jpg"
+      ]
+    ],
+    "referenceMap": "Modern borough foundation with dated park acquisitions and designations. Local historic plans take precedence. Dashed grid from the 1811 proposal. NYPL streets, USGS line matches, Census blocks and road files date street sections. Names may be modern. Display clipped to five New York City counties including water using 2010 Census blocks.",
+    "intermediate": [
+      {
+        "year": 1817,
+        "title": "Plan of the city of New York",
+        "cartographer": "Thomas H. Poppleton",
+        "institution": "New York Public Library",
+        "publication": 1817,
+        "sourceImage": true,
+        "url": "https://digitalcollections.nypl.org/items/510d47df-e996-a3d9-e040-e00a18064a99",
+        "controls": 108,
+        "anchors": [
+          [
+            107,
+            839,
+            516,
+            949
+          ],
+          [
+            163,
+            743,
+            780,
+            438
+          ],
+          [
+            191,
+            703,
+            912,
+            229
+          ],
+          [
+            289,
+            702,
+            1417,
+            236
+          ],
+          [
+            314,
+            634,
+            1572,
+            -95
+          ],
+          [
+            337,
+            558,
+            1698,
+            -524
+          ],
+          [
+            515,
+            737,
+            2500,
+            506
+          ]
+        ],
+        "medianCheckMetres": 42.0,
+        "blockCount": 687,
+        "rights": "Public domain print. NYPL Map Warper ground control data.",
+        "limitations": "The colored areas describe printed blocks and subdivisions. Some may have been planned or partly vacant. The engraving is registered approximately. The median difference at withheld landmarks is 42 m. Some fine marks could not be separated."
+      },
+      {
+        "year": 1826,
+        "title": "Hooker’s pocket plan",
+        "cartographer": "William Hooker",
+        "url": "https://www.loc.gov/item/2020587091/",
+        "download": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:wd000152/full/3000,/0/default.jpg",
+        "blockCount": 713,
+        "institution": "Library of Congress",
+        "sourceImage": true,
+        "limitations": "The tinted districts follow mapped blocks. The outlines use later NYPL street tracings within those districts and are approximate. The registered scan is limited to the study area. Shading cannot establish the construction date of any building.",
+        "rights": "Public domain map. NYPL street tracings under MIT license."
+      },
+      {
+        "year": 1832,
+        "title": "City of New-York",
+        "cartographer": "David H. Burr",
+        "url": "https://www.loc.gov/item/75692381/",
+        "download": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:wd000573/full/3000,/0/default.jpg",
+        "blockCount": 946,
+        "institution": "Library of Congress",
+        "sourceImage": true,
+        "limitations": "The tinted districts follow mapped blocks. The outlines use later NYPL street tracings within those districts and are approximate. The registered scan is limited to the study area. Shading cannot establish the construction date of any building.",
+        "rights": "Public domain map. NYPL street tracings under MIT license."
+      },
+      {
+        "year": 1836,
+        "title": "Topographical map",
+        "cartographer": "J. H. Colton",
+        "url": "https://www.loc.gov/item/2007627512/",
+        "download": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:wd000155/full/3000,/0/default.jpg",
+        "blockCount": 1130,
+        "institution": "Library of Congress",
+        "sourceImage": true,
+        "limitations": "The tinted districts follow mapped blocks. The outlines use later NYPL street tracings within those districts and are approximate. The registered scan is limited to the study area. Shading cannot establish the construction date of any building.",
+        "rights": "Public domain map. NYPL street tracings under MIT license."
+      },
+      {
+        "year": 1844,
+        "title": "New York and Brooklyn",
+        "cartographer": "Humphrey Phelps",
+        "url": "https://www.loc.gov/item/2020587093/",
+        "download": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:wd000156/full/3000,/0/default.jpg",
+        "blockCount": 1194,
+        "institution": "Library of Congress",
+        "sourceImage": true,
+        "limitations": "The tinted districts follow mapped blocks. The outlines use later NYPL street tracings within those districts and are approximate. The registered scan is limited to the study area. Shading cannot establish the construction date of any building.",
+        "rights": "Public domain map. NYPL street tracings under MIT license."
+      },
+      {
+        "year": 1850,
+        "title": "City and environs",
+        "cartographer": "H. Wilson",
+        "url": "https://www.loc.gov/item/2020587060/",
+        "download": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:wd000157/full/3000,/0/default.jpg",
+        "blockCount": 1435,
+        "institution": "Library of Congress",
+        "sourceImage": true,
+        "limitations": "The tinted districts follow mapped blocks. The outlines use later NYPL street tracings within those districts and are approximate. The registered scan is limited to the study area. Shading cannot establish the construction date of any building.",
+        "rights": "Public domain map. NYPL street tracings under MIT license."
+      }
+    ]
+  },
+  {
+    "id": "mm-1854",
+    "year": 1854,
+    "title": "Maps of the City of New York",
+    "institution": "New York Public Library and Library of Congress",
+    "cartographer": "William Perris, H. Wilson and NYPL Map Division",
+    "survey": null,
+    "publication": "1851–1857",
+    "extent": "NYPL footprint and street coverage in Manhattan and Brooklyn, detailed Lower Manhattan waterfront",
+    "crs": "EPSG:4326 and unreferenced scan",
+    "url": "https://github.com/nypl-spacetime/etl-perris-atlas-footprints",
+    "downloads": [
+      "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:wd000158/320,2320,2130,2150/full/0/default.jpg",
+      "https://spacetime-nypl-org.s3.amazonaws.com/datasets/perris-atlas-footprints/perris-atlas-footprints.geojson",
+      "https://codeload.github.com/nypl-spacetime/nyc-historical-streets/zip/refs/heads/master",
+      "https://spacetime-nypl-org.s3.amazonaws.com/datasets/building-inspector/building-inspector.geojson",
+      "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:ct000245/full/3000,/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:la002330/full/4800,/0/default.jpg",
+      "https://tile.loc.gov/image-services/iiif/service:gmd:gmd380:g3804:g3804n:la000508/full/3000,/0/default.jpg",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_8033200_1889_62500_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_8033120_1891_62500_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_123121_1897_62500_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NJ_Harlem_472515_1891_62500_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Harlem_129719_1897_62500_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Hempstead_129886_1897_62500_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Oyster%20Bay_136363_1897_62500_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NJ/NJ_Paterson_255310_1888_62500_geo.tif"
+    ],
+    "rights": "NYPL Perris footprints CC0. NYC Historical Streets MIT © 2017 The New York Public Library. Wilson map public domain, Library of Congress. Building Inspector data from NYPL, CC0.",
+    "method": "NYPL footprint polygons, buffered street centerlines and manually registered Wilson piers. South and West Street termini guide the shore. West wharf axes are generalized perpendicular to the bulkhead. For earlier regional streets, compare seventeen cross-sections along each route with USGS prints from 1888–97 and later mapped roads. Retain original NYPL geometry where available. Assign a volume year when one indexed sheet covers at least 90% of the footprint and no alternate year covers 10%. Keep the NYPL collection year otherwise.",
+    "limitations": "Perris volumes I and II appeared in 1852 and III and IV in 1853. The atlas uses the collection date of 1854 for later or uncertain matches. Dates indicate survey coverage. The original view joins registered Perris plates with Wilson’s earlier plans. The fit of plate 74 is too uncertain to display. Later Building Inspector sheets cover parts of Manhattan and Brooklyn. Multiple outlines can describe one site. The 1860 regional map, circa 1865 Morrisania plan and 1868 Kings County plan identify early corridors and grids. Individual streets within them are estimates based on later survey alignments. Blank areas can indicate gaps in coverage. Colored areas traced from the 1855, 1880, 1885, 1886, 1887 and 1907 property atlases can represent groups of buildings. Atlas coverage is partial.",
+    "evidence": "Historical polygon observations with record IDs and any linked successors in evidence tiles",
+    "dateBasis": "observation, not construction",
+    "sourceImage": true,
+    "position": "approximate",
+    "coverage": "Only the mapped portion is interpreted. Gaps are not evidence of absence.",
+    "related": [
+      [
+        "Wilson’s new map, 1851",
+        "https://www.loc.gov/item/2020587061/"
+      ],
+      [
+        "NYPL historical street data",
+        "https://github.com/nypl-spacetime/nyc-historical-streets"
+      ],
+      [
+        "NYPL license",
+        "/licenses/NYPL.txt"
+      ],
+      [
+        "NYPL Building Inspector",
+        "https://github.com/nypl-spacetime/etl-building-inspector"
+      ],
+      [
+        "Prospect Park history",
+        "https://www.prospectpark.org/wp-content/uploads/filer_public/4e/cf/4ecfa943-b39a-44a0-9b3c-3eb69493fc49/alliance_backgrounder_for_press.pdf"
+      ],
+      [
+        "Sixth and Seventh Avenue extensions",
+        "https://media.villagepreservation.org/wp-content/uploads/2020/03/15123045/Greenwich-Village-Historic-District-Extension-II-Designation-Report.pdf#page=19"
+      ],
+      [
+        "New York City and environs, 1860",
+        "https://www.loc.gov/item/98687126/"
+      ],
+      [
+        "Map of the town of Morrisania, c. 1865",
+        "https://www.loc.gov/item/2004625898/"
+      ],
+      [
+        "Map of Kings County, 1868",
+        "https://www.loc.gov/resource/g3804n.la000508/"
+      ],
+      [
+        "Colton waterfront, 1886",
+        "https://www.loc.gov/item/2024587484/"
+      ],
+      [
+        "USGS Brooklyn, NY 1889 (GeoTIFF)",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_8033200_1889_62500_geo.tif"
+      ],
+      [
+        "USGS Brooklyn, NY 1891 (GeoTIFF)",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_8033120_1891_62500_geo.tif"
+      ],
+      [
+        "USGS Brooklyn, NY 1897 (GeoTIFF)",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_123121_1897_62500_geo.tif"
+      ],
+      [
+        "USGS Harlem, NJ 1891 (GeoTIFF)",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NJ_Harlem_472515_1891_62500_geo.tif"
+      ],
+      [
+        "USGS Harlem, NY 1897 (GeoTIFF)",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Harlem_129719_1897_62500_geo.tif"
+      ],
+      [
+        "USGS Hempstead, NY 1897 (GeoTIFF)",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Hempstead_129886_1897_62500_geo.tif"
+      ],
+      [
+        "USGS Oyster Bay, NY 1897 (GeoTIFF)",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Oyster%20Bay_136363_1897_62500_geo.tif"
+      ],
+      [
+        "USGS Paterson, NJ 1888 (GeoTIFF)",
+        "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NJ/NJ_Paterson_255310_1888_62500_geo.tif"
+      ],
+      [
+        "Perris volume I, 1852",
+        "https://old-digitalcollections.nypl.org/items/510d47e0-c7fc-a3d9-e040-e00a18064a99"
+      ],
+      [
+        "Perris volume keys, 1852–53",
+        "https://commons.wikimedia.org/wiki/Category:Perris_maps_of_Manhattan_published_1852%E2%80%931853"
+      ],
+      [
+        "Perris volume IV, 1853",
+        "https://s-media.nyc.gov/agencies/lpc/arch_reports/488.pdf#page=42"
+      ],
+      [
+        "NYPL sheet boundaries",
+        "https://spacetime-nypl-org.s3.amazonaws.com/datasets/group-maps/maps-by-decade.all.json"
+      ],
+      [
+        "NYPL property atlases · individual sheets and registration",
+        "/atlas-sheets.json"
+      ]
+    ],
+    "extentWgs84": [
+      -74.03,
+      40.672,
+      -73.95,
+      40.781
+    ],
+    "singleCheckMetres": 23.4,
+    "streetSurveys": [
+      {
+        "key": 249,
+        "title": "USGS 1:62500-scale Quadrangle for Brooklyn, NY 1889",
+        "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_8033200_1889_62500_geo.tif",
+        "bounds": [
+          -74.0,
+          40.5,
+          -73.75,
+          40.75
+        ]
+      },
+      {
+        "key": 250,
+        "title": "USGS 1:62500-scale Quadrangle for Brooklyn, NY 1891",
+        "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_8033120_1891_62500_geo.tif",
+        "bounds": [
+          -74.0,
+          40.5,
+          -73.75,
+          40.75
+        ]
+      },
+      {
+        "key": 251,
+        "title": "USGS 1:62500-scale Quadrangle for Brooklyn, NY 1897",
+        "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_123121_1897_62500_geo.tif",
+        "bounds": [
+          -74.0,
+          40.5,
+          -73.75,
+          40.75
+        ]
+      },
+      {
+        "key": 266,
+        "title": "USGS 1:62500-scale Quadrangle for Harlem, NJ 1891",
+        "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NJ_Harlem_472515_1891_62500_geo.tif",
+        "bounds": [
+          -74.0,
+          40.75,
+          -73.75,
+          41.0
+        ]
+      },
+      {
+        "key": 269,
+        "title": "USGS 1:62500-scale Quadrangle for Harlem, NY 1897",
+        "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Harlem_129719_1897_62500_geo.tif",
+        "bounds": [
+          -74.0,
+          40.75,
+          -73.75,
+          41.0
+        ]
+      },
+      {
+        "key": 288,
+        "title": "USGS 1:62500-scale Quadrangle for Hempstead, NY 1897",
+        "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Hempstead_129886_1897_62500_geo.tif",
+        "bounds": [
+          -73.75,
+          40.5,
+          -73.5,
+          40.75
+        ]
+      },
+      {
+        "key": 319,
+        "title": "USGS 1:62500-scale Quadrangle for Oyster Bay, NY 1897",
+        "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Oyster%20Bay_136363_1897_62500_geo.tif",
+        "bounds": [
+          -73.75,
+          40.75,
+          -73.5,
+          41.0
+        ]
+      },
+      {
+        "key": 336,
+        "title": "USGS 1:62500-scale Quadrangle for Paterson, NJ 1888",
+        "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NJ/NJ_Paterson_255310_1888_62500_geo.tif",
+        "bounds": [
+          -74.25,
+          40.75,
+          -74.0,
+          41.0
+        ]
+      }
+    ],
+    "referenceMap": "Modern borough foundation with dated park acquisitions and designations. Local historic plans take precedence. Dashed grid from the 1811 proposal. NYPL streets, USGS line matches, Census blocks and road files date street sections. Names may be modern. Display clipped to five New York City counties including water using 2010 Census blocks.",
+    "perrisSheets": {
+      "7277": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7e6-a3d9-e040-e00a18064a99"
+      },
+      "7284": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7f0-a3d9-e040-e00a18064a99"
+      },
+      "11722": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56c3-a3d9-e040-e00a18064a99"
+      },
+      "11707": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56b4-a3d9-e040-e00a18064a99"
+      },
+      "7304": {
+        "year": 1852,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7cb-a3d9-e040-e00a18064a99"
+      },
+      "7303": {
+        "year": 1852,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7ca-a3d9-e040-e00a18064a99"
+      },
+      "7283": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7ef-a3d9-e040-e00a18064a99"
+      },
+      "7330": {
+        "year": 1852,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7d6-a3d9-e040-e00a18064a99"
+      },
+      "7280": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7ea-a3d9-e040-e00a18064a99"
+      },
+      "7276": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7e4-a3d9-e040-e00a18064a99"
+      },
+      "11727": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56c8-a3d9-e040-e00a18064a99"
+      },
+      "11723": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56c4-a3d9-e040-e00a18064a99"
+      },
+      "11715": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56bc-a3d9-e040-e00a18064a99"
+      },
+      "11713": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56ba-a3d9-e040-e00a18064a99"
+      },
+      "11694": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e3-ff5d-a3d9-e040-e00a18064a99"
+      },
+      "7301": {
+        "year": 1852,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7c8-a3d9-e040-e00a18064a99"
+      },
+      "7327": {
+        "year": 1852,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7c7-a3d9-e040-e00a18064a99"
+      },
+      "7317": {
+        "year": 1852,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7db-a3d9-e040-e00a18064a99"
+      },
+      "7299": {
+        "year": 1852,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7c5-a3d9-e040-e00a18064a99"
+      },
+      "11719": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56c0-a3d9-e040-e00a18064a99"
+      },
+      "7302": {
+        "year": 1852,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7c9-a3d9-e040-e00a18064a99"
+      },
+      "7273": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7e0-a3d9-e040-e00a18064a99"
+      },
+      "7314": {
+        "year": 1852,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7d8-a3d9-e040-e00a18064a99"
+      },
+      "7279": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7e9-a3d9-e040-e00a18064a99"
+      },
+      "7291": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7fa-a3d9-e040-e00a18064a99"
+      },
+      "11704": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56b1-a3d9-e040-e00a18064a99"
+      },
+      "11706": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56b3-a3d9-e040-e00a18064a99"
+      },
+      "11709": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56b6-a3d9-e040-e00a18064a99"
+      },
+      "11703": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56b0-a3d9-e040-e00a18064a99"
+      },
+      "11699": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e3-ff62-a3d9-e040-e00a18064a99"
+      },
+      "7292": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7fb-a3d9-e040-e00a18064a99"
+      },
+      "7325": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7f6-a3d9-e040-e00a18064a99"
+      },
+      "7271": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7de-a3d9-e040-e00a18064a99"
+      },
+      "7300": {
+        "year": 1852,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7c6-a3d9-e040-e00a18064a99"
+      },
+      "11705": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56b2-a3d9-e040-e00a18064a99"
+      },
+      "11734": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56cf-a3d9-e040-e00a18064a99"
+      },
+      "11728": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56c9-a3d9-e040-e00a18064a99"
+      },
+      "11718": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56bf-a3d9-e040-e00a18064a99"
+      },
+      "11717": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56be-a3d9-e040-e00a18064a99"
+      },
+      "11737": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56d2-a3d9-e040-e00a18064a99"
+      },
+      "11710": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56b7-a3d9-e040-e00a18064a99"
+      },
+      "11732": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56cd-a3d9-e040-e00a18064a99"
+      },
+      "11724": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56c5-a3d9-e040-e00a18064a99"
+      },
+      "11714": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56bb-a3d9-e040-e00a18064a99"
+      },
+      "11721": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56c2-a3d9-e040-e00a18064a99"
+      },
+      "11708": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56b5-a3d9-e040-e00a18064a99"
+      },
+      "7320": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7e7-a3d9-e040-e00a18064a99"
+      },
+      "7312": {
+        "year": 1852,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7d5-a3d9-e040-e00a18064a99"
+      },
+      "7311": {
+        "year": 1852,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7d4-a3d9-e040-e00a18064a99"
+      },
+      "7313": {
+        "year": 1852,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7d7-a3d9-e040-e00a18064a99"
+      },
+      "7316": {
+        "year": 1852,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7da-a3d9-e040-e00a18064a99"
+      },
+      "7296": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7e1-a3d9-e040-e00a18064a99"
+      },
+      "7286": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7f3-a3d9-e040-e00a18064a99"
+      },
+      "7287": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7f4-a3d9-e040-e00a18064a99"
+      },
+      "7285": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7f1-a3d9-e040-e00a18064a99"
+      },
+      "7322": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7ed-a3d9-e040-e00a18064a99"
+      },
+      "11733": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56ce-a3d9-e040-e00a18064a99"
+      },
+      "11712": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56b9-a3d9-e040-e00a18064a99"
+      },
+      "11720": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56c1-a3d9-e040-e00a18064a99"
+      },
+      "7315": {
+        "year": 1852,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7d9-a3d9-e040-e00a18064a99"
+      },
+      "7307": {
+        "year": 1852,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7cf-a3d9-e040-e00a18064a99"
+      },
+      "7290": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7f9-a3d9-e040-e00a18064a99"
+      },
+      "7274": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7e2-a3d9-e040-e00a18064a99"
+      },
+      "7329": {
+        "year": 1852,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7d0-a3d9-e040-e00a18064a99"
+      },
+      "7288": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7f7-a3d9-e040-e00a18064a99"
+      },
+      "11695": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e3-ff5e-a3d9-e040-e00a18064a99"
+      },
+      "7324": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7f5-a3d9-e040-e00a18064a99"
+      },
+      "7323": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7f2-a3d9-e040-e00a18064a99"
+      },
+      "7278": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7e8-a3d9-e040-e00a18064a99"
+      },
+      "11711": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56b8-a3d9-e040-e00a18064a99"
+      },
+      "7272": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7df-a3d9-e040-e00a18064a99"
+      },
+      "7282": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7ee-a3d9-e040-e00a18064a99"
+      },
+      "11696": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e3-ff5f-a3d9-e040-e00a18064a99"
+      },
+      "7319": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7dd-a3d9-e040-e00a18064a99"
+      },
+      "7297": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7e5-a3d9-e040-e00a18064a99"
+      },
+      "11729": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56ca-a3d9-e040-e00a18064a99"
+      },
+      "11701": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56ae-a3d9-e040-e00a18064a99"
+      },
+      "11702": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56af-a3d9-e040-e00a18064a99"
+      },
+      "11698": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e3-ff61-a3d9-e040-e00a18064a99"
+      },
+      "11700": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56ad-a3d9-e040-e00a18064a99"
+      },
+      "11697": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e3-ff60-a3d9-e040-e00a18064a99"
+      },
+      "11726": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56c7-a3d9-e040-e00a18064a99"
+      },
+      "11725": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56c6-a3d9-e040-e00a18064a99"
+      },
+      "7321": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7eb-a3d9-e040-e00a18064a99"
+      },
+      "11736": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56d1-a3d9-e040-e00a18064a99"
+      },
+      "7309": {
+        "year": 1852,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7d2-a3d9-e040-e00a18064a99"
+      },
+      "7298": {
+        "year": 1852,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7c4-a3d9-e040-e00a18064a99"
+      },
+      "11735": {
+        "year": 1854,
+        "url": "https://digitalcollections.nypl.org/items/510d47e4-56d0-a3d9-e040-e00a18064a99"
+      },
+      "7289": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7f8-a3d9-e040-e00a18064a99"
+      },
+      "7275": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7e3-a3d9-e040-e00a18064a99"
+      },
+      "7318": {
+        "year": 1853,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7dc-a3d9-e040-e00a18064a99"
+      },
+      "7306": {
+        "year": 1852,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7ce-a3d9-e040-e00a18064a99"
+      },
+      "7305": {
+        "year": 1852,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7cc-a3d9-e040-e00a18064a99"
+      },
+      "7310": {
+        "year": 1852,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7d3-a3d9-e040-e00a18064a99"
+      },
+      "7308": {
+        "year": 1852,
+        "url": "https://digitalcollections.nypl.org/items/510d47e0-c7d1-a3d9-e040-e00a18064a99"
+      }
+    }
+  },
+  {
+    "id": "mm-1898",
+    "year": 1898,
+    "title": "New York and vicinity",
+    "institution": "USGS Historical Topographic Map Collection",
+    "cartographer": "U.S. Geological Survey",
+    "survey": 1898,
+    "publication": 1898,
+    "extent": "Five boroughs, partial at sheet edges",
+    "crs": "Source GeoTIFF projections to EPSG:4326",
+    "url": "https://ngmdb.usgs.gov/topoview/",
+    "downloads": [
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_139309_1898_62500_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Harlem_139657_1898_62500_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Hempstead_139676_1898_62500_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Oyster%20Bay_148121_1898_62500_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NJ/NJ_Paterson_255300_1898_62500_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NJ_Staten%20Island_255388_1898_62500_geo.tif"
+    ],
+    "rights": "USGS, public domain in the United States.",
+    "method": "Display streets matched across surveys at all scales. The original view joins USGS quadrangles by date. The 1907 property atlas takes precedence where it covers a quadrangle. Later sheets enter in their individual survey years.",
+    "limitations": "Six sheets. Small parts of the shoreline fall beyond coverage. Lower Manhattan retains Colton’s 1886 shore, parks and wharves, with earlier wharves beyond that sheet. Earlier road sources are listed under 1854. Ink includes text and map symbols. Sheet seams and alignment errors remain visible. Colored areas traced from the 1855, 1880, 1885, 1886, 1887 and 1907 property atlases can represent groups of buildings. Atlas coverage is partial.",
+    "evidence": "generalized from observed geometry",
+    "dateBasis": "observation, not construction",
+    "sourceImage": true,
+    "position": "approximate",
+    "coverage": "Only the mapped portion is interpreted. Gaps are not evidence of absence.",
+    "extentWgs84": [
+      -74.272,
+      40.48,
+      -73.701,
+      40.934
+    ],
+    "related": [
+      [
+        "Sheet dates and downloads",
+        "/sheets.json"
+      ],
+      [
+        "Colton’s 1886 reference plan",
+        "https://www.loc.gov/item/2024587484/"
+      ],
+      [
+        "NYPL tracing data",
+        "https://github.com/nypl-spacetime/etl-building-inspector"
+      ],
+      [
+        "Harlem River Speedway",
+        "https://blog.mcny.org/2012/02/28/how-harlem-river-speedway-became-harlem-river-drive/"
+      ],
+      [
+        "Grand Concourse opening",
+        "https://s-media.nyc.gov/agencies/lpc/lp/1796.pdf#page=2"
+      ],
+      [
+        "NYPL property atlases · individual sheets and registration",
+        "/atlas-sheets.json"
+      ]
+    ],
+    "referenceMap": "Modern borough foundation with dated park acquisitions and designations. Local historic plans take precedence. Dashed grid from the 1811 proposal. NYPL streets, USGS line matches, Census blocks and road files date street sections. Names may be modern. Display clipped to five New York City counties including water using 2010 Census blocks."
+  },
+  {
+    "id": "mm-1947",
+    "year": 1947,
+    "title": "New York and vicinity",
+    "institution": "USGS Historical Topographic Map Collection",
+    "cartographer": "U.S. Geological Survey",
+    "survey": 1947,
+    "publication": 1947,
+    "extent": "Five boroughs, partial at sheet edges",
+    "crs": "Source GeoTIFF projections to EPSG:4326",
+    "url": "https://ngmdb.usgs.gov/topoview/",
+    "downloads": [
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Arthur%20Kill_136694_1947_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_123124_1947_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Central%20Park_122894_1947_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Coney%20Island_137694_1947_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NJ/NJ_Elizabeth_254344_1947_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Far%20Rockaway_138136_1947_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Flushing_138247_1947_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Jamaica_129963_1947_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NJ/NJ_Jersey%20City_254499_1947_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Lawrence_130229_1947_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Lynbrook_130380_1947_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Mt%20Vernon_130724_1947_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Sea%20Cliff_136120_1947_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_The%20Narrows_139982_1947_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NJ_Yonkers_255024_1947_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NJ/NJ_Weehawken_254971_1935_24000_geo.tif"
+    ],
+    "rights": "USGS, public domain in the United States.",
+    "method": "Display streets matched across surveys at all scales. The original view joins USGS quadrangles by date. The 1907 property atlas takes precedence where it covers a quadrangle. Later sheets enter in their individual survey years.",
+    "limitations": "Fifteen 1947 sheets plus Weehawken from 1935. Ink includes text and map symbols. Sheet seams and alignment errors remain visible.",
+    "evidence": "generalized from observed geometry",
+    "dateBasis": "observation, not construction",
+    "sourceImage": true,
+    "position": "approximate",
+    "coverage": "Only the mapped portion is interpreted. Gaps are not evidence of absence.",
+    "extentWgs84": [
+      -74.272,
+      40.48,
+      -73.701,
+      40.934
+    ],
+    "related": [
+      [
+        "Sheet dates and downloads",
+        "/sheets.json"
+      ]
+    ],
+    "referenceMap": "Modern borough foundation with dated park acquisitions and designations. Local historic plans take precedence. Dashed grid from the 1811 proposal. NYPL streets, USGS line matches, Census blocks and road files date street sections. Names may be modern. Display clipped to five New York City counties including water using 2010 Census blocks."
+  },
+  {
+    "id": "mm-1967",
+    "year": 1967,
+    "title": "New York and vicinity",
+    "institution": "USGS Historical Topographic Map Collection",
+    "cartographer": "U.S. Geological Survey",
+    "survey": "1966–1969",
+    "publication": 1967,
+    "extent": "Five boroughs, partial at sheet edges",
+    "crs": "Source GeoTIFF projections to EPSG:4326",
+    "url": "https://ngmdb.usgs.gov/topoview/",
+    "downloads": [
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Arthur%20Kill_136698_1966_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_123129_1967_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Central%20Park_122897_1966_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Coney%20Island_137696_1966_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NJ/NJ_Elizabeth_254350_1967_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Far%20Rockaway_138139_1969_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Flushing_137330_1966_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Jamaica_137279_1966_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NJ/NJ_Jersey%20City_254502_1967_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Lawrence_130231_1966_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Lynbrook_191791_1969_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Mount%20Vernon_130720_1966_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Sea%20Cliff_136117_1968_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_The%20Narrows_139987_1966_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NJ_Yonkers_255027_1966_24000_geo.tif",
+      "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NJ/NJ_Weehawken_254973_1967_24000_geo.tif"
+    ],
+    "rights": "USGS, public domain in the United States.",
+    "method": "Display streets matched across surveys at all scales. The original view joins USGS quadrangles by date. The 1907 property atlas takes precedence where it covers a quadrangle. Later sheets enter in their individual survey years.",
+    "limitations": "Sixteen sheets surveyed or issued between 1966 and 1969. Ink includes text and map symbols. Sheet seams and alignment errors remain visible.",
+    "evidence": "generalized from observed geometry",
+    "dateBasis": "observation, not construction",
+    "sourceImage": true,
+    "position": "approximate",
+    "coverage": "Only the mapped portion is interpreted. Gaps are not evidence of absence.",
+    "extentWgs84": [
+      -74.272,
+      40.48,
+      -73.701,
+      40.934
+    ],
+    "related": [
+      [
+        "Sheet dates and downloads",
+        "/sheets.json"
+      ]
+    ],
+    "referenceMap": "Modern borough foundation with dated park acquisitions and designations. Local historic plans take precedence. Dashed grid from the 1811 proposal. NYPL streets, USGS line matches, Census blocks and road files date street sections. Names may be modern. Display clipped to five New York City counties including water using 2010 Census blocks."
+  },
+  {
+    "id": "mm-2000",
+    "year": 2000,
+    "title": "Five-county census blocks",
+    "institution": "U.S. Census Bureau, TIGER/Line",
+    "cartographer": "U.S. Census Bureau",
+    "survey": "2000 census geography",
+    "publication": 2010,
+    "extent": "Five boroughs, partial at sheet edges",
+    "crs": "EPSG:4269, treated as WGS84 at atlas precision",
+    "url": "https://www2.census.gov/geo/tiger/TIGER2010/TABBLOCK/2000/",
+    "downloads": [
+      "https://www2.census.gov/geo/tiger/TIGER2010/TABBLOCK/2000/tl_2010_36061_tabblock00.zip",
+      "https://www2.census.gov/geo/tiger/TIGER2010/TABBLOCK/2000/tl_2010_36047_tabblock00.zip",
+      "https://www2.census.gov/geo/tiger/TIGER2010/TABBLOCK/2000/tl_2010_36081_tabblock00.zip",
+      "https://www2.census.gov/geo/tiger/TIGER2010/TABBLOCK/2000/tl_2010_36005_tabblock00.zip",
+      "https://www2.census.gov/geo/tiger/TIGER2010/TABBLOCK/2000/tl_2010_36085_tabblock00.zip"
+    ],
+    "rights": "U.S. Census Bureau, U.S. government public data.",
+    "method": "Rasterize all land-bearing blocks and outline statistical boundaries.",
+    "limitations": "Statistical blocks for 2000 on 2010 TIGER geography. Gaps include nonstreet boundaries. Water edges can match across years and do not date construction.",
+    "evidence": "generalized from observed geometry",
+    "dateBasis": "observation, not construction",
+    "sourceImage": false,
+    "position": "source GIS",
+    "coverage": "Only the mapped portion is interpreted. Gaps are not evidence of absence.",
+    "extentWgs84": [
+      -74.272,
+      40.48,
+      -73.701,
+      40.934
+    ],
+    "referenceMap": "Modern borough foundation with dated park acquisitions and designations. Local historic plans take precedence. Dashed grid from the 1811 proposal. NYPL streets, USGS line matches, Census blocks and road files date street sections. Names may be modern. Display clipped to five New York City counties including water using 2010 Census blocks."
+  },
+  {
+    "id": "mm-2010",
+    "year": 2010,
+    "title": "Five-county census blocks",
+    "institution": "U.S. Census Bureau, TIGER/Line",
+    "cartographer": "U.S. Census Bureau",
+    "survey": "2010 census geography",
+    "publication": 2010,
+    "extent": "Five boroughs, partial at sheet edges",
+    "crs": "EPSG:4269, treated as WGS84 at atlas precision",
+    "url": "https://www2.census.gov/geo/tiger/TIGER2010/TABBLOCK/2010/",
+    "downloads": [
+      "https://www2.census.gov/geo/tiger/TIGER2010/TABBLOCK/2010/tl_2010_36061_tabblock10.zip",
+      "https://www2.census.gov/geo/tiger/TIGER2010/TABBLOCK/2010/tl_2010_36047_tabblock10.zip",
+      "https://www2.census.gov/geo/tiger/TIGER2010/TABBLOCK/2010/tl_2010_36081_tabblock10.zip",
+      "https://www2.census.gov/geo/tiger/TIGER2010/TABBLOCK/2010/tl_2010_36005_tabblock10.zip",
+      "https://www2.census.gov/geo/tiger/TIGER2010/TABBLOCK/2010/tl_2010_36085_tabblock10.zip"
+    ],
+    "rights": "U.S. Census Bureau, U.S. government public data.",
+    "method": "Rasterize all land-bearing blocks and outline statistical boundaries.",
+    "limitations": "Statistical blocks for 2010 on 2010 TIGER geography. Gaps include nonstreet boundaries. Water edges can match across years and do not date construction.",
+    "evidence": "generalized from observed geometry",
+    "dateBasis": "observation, not construction",
+    "sourceImage": false,
+    "position": "source GIS",
+    "coverage": "Only the mapped portion is interpreted. Gaps are not evidence of absence.",
+    "extentWgs84": [
+      -74.272,
+      40.48,
+      -73.701,
+      40.934
+    ],
+    "referenceMap": "Modern borough foundation with dated park acquisitions and designations. Local historic plans take precedence. Dashed grid from the 1811 proposal. NYPL streets, USGS line matches, Census blocks and road files date street sections. Names may be modern. Display clipped to five New York City counties including water using 2010 Census blocks."
+  },
+  {
+    "id": "mm-2026",
+    "year": 2026,
+    "title": "Municipal land, buildings, streets and parks",
+    "institution": "NYC Open Data",
+    "cartographer": "NYC DCP, OTI and NYC Parks",
+    "survey": null,
+    "publication": "2026 snapshot",
+    "extent": "Five boroughs, partial at sheet edges",
+    "crs": "EPSG:4326",
+    "url": "https://data.cityofnewyork.us/d/5zhs-2jue",
+    "downloads": [
+      "https://data.cityofnewyork.us/d/5zhs-2jue",
+      "https://data.cityofnewyork.us/d/ipkp-snf6",
+      "https://data.cityofnewyork.us/d/gthc-hcne",
+      "https://data.cityofnewyork.us/d/enfh-gkve",
+      "https://www2.census.gov/geo/tiger/TIGER2025/ROADS/tl_2025_36061_roads.zip",
+      "https://www2.census.gov/geo/tiger/TIGER2025/ROADS/tl_2025_36047_roads.zip",
+      "https://www2.census.gov/geo/tiger/TIGER2025/ROADS/tl_2025_36081_roads.zip",
+      "https://www2.census.gov/geo/tiger/TIGER2025/ROADS/tl_2025_36005_roads.zip",
+      "https://www2.census.gov/geo/tiger/TIGER2025/ROADS/tl_2025_36085_roads.zip"
+    ],
+    "rights": "City of New York, NYC Open Data terms. No City endorsement implied.",
+    "method": "NYC borough and park polygons with Census road centerlines and NYC footprint polygons.",
+    "limitations": "A December 2026 snapshot of datasets updated at different times. Borough polygons approximate the shore. Individual piers can be absent.",
+    "evidence": "generalized from observed geometry",
+    "dateBasis": "observation, not construction",
+    "sourceImage": false,
+    "position": "source GIS",
+    "coverage": "Only the mapped portion is interpreted. Gaps are not evidence of absence.",
+    "related": [
+      [
+        "Historical building footprints",
+        "https://data.cityofnewyork.us/d/ipkp-snf6"
+      ],
+      [
+        "Street centerlines",
+        "https://www2.census.gov/geo/tiger/TIGER2025/ROADS/"
+      ],
+      [
+        "NYC borough boundaries",
+        "https://data.cityofnewyork.us/d/gthc-hcne"
+      ],
+      [
+        "NYC Parks",
+        "https://data.cityofnewyork.us/d/enfh-gkve"
+      ],
+      [
+        "NYC terms",
+        "https://www.nyc.gov/home/terms-of-use.page"
+      ],
+      [
+        "2010 Census road lines",
+        "https://www2.census.gov/geo/tiger/TIGER2010/ROADS/"
+      ],
+      [
+        "NYC construction date accuracy",
+        "https://github.com/CityOfNewYork/nyc-geo-metadata/blob/master/Metadata/Metadata_BuildingFootprints.md"
+      ],
+      [
+        "Individual landmarks and historic districts",
+        "https://data.cityofnewyork.us/d/gpmc-yuvp"
+      ],
+      [
+        "Current tax lots and land use",
+        "https://data.cityofnewyork.us/d/64uk-42ks"
+      ],
+      [
+        "Property classifications",
+        "https://www.nyc.gov/assets/finance/jump/hlpbldgcode.html"
+      ],
+      [
+        "Dated crossing routes and sources",
+        "/reference/crossings.json"
+      ],
+      [
+        "NYC Parks inspection dates",
+        "https://data.cityofnewyork.us/d/yg3y-7juh"
+      ],
+      [
+        "Central Park roads, 1863 annual report",
+        "https://www.nyc.gov/html/records/pdf/govpub/4085annual_report_manhattan_central_park_1863.pdf#page=80"
+      ],
+      [
+        "Metropolitan Museum wing plan",
+        "https://www.nyc.gov/assets/lpc/downloads/pdf/presentation-materials/20241217/1000-Fifth-Avenue.pdf#page=8"
+      ],
+      [
+        "Census street files, 2011–15, 2020 and 2023",
+        "https://www2.census.gov/geo/tiger/"
+      ],
+      [
+        "NYCHA public housing development boundaries",
+        "https://data.cityofnewyork.us/d/phvi-damg"
+      ],
+      [
+        "NYCHA Development Data Book",
+        "https://data.cityofnewyork.us/d/evjd-dqpz"
+      ]
+    ],
+    "extentWgs84": [
+      -74.272,
+      40.48,
+      -73.701,
+      40.934
+    ],
+    "referenceMap": "Modern borough foundation with dated park acquisitions and designations. Local historic plans take precedence. Dashed grid from the 1811 proposal. NYPL streets, USGS line matches, Census blocks and road files date street sections. Names may be modern. Display clipped to five New York City counties including water using 2010 Census blocks.",
+    "inventoryVersions": {
+      "footprints": {
+        "id": "5zhs-2jue",
+        "updated": 1797822010
+      },
+      "demolitions": {
+        "id": "ipkp-snf6",
+        "updated": 1797815534
+      },
+      "landmarks": {
+        "id": "gpmc-yuvp",
+        "updated": 1796316024
+      },
+      "tax lots": {
+        "id": "64uk-42ks",
+        "updated": 1795476446
+      },
+      "parks": {
+        "id": "enfh-gkve",
+        "updated": 1795615736
+      },
+      "mapwarper": {
+        "etag": "\"8ff483f1bda687bce4ab565c96a0463b-2\"",
+        "bytes": 16404204
+      },
+      "building-inspector": {
+        "etag": "\"20698bbb7979697593f21be9bd0d7c92-10\"",
+        "bytes": 75767182
+      }
+    },
+    "buildingHistory": {
+      "descriptions": "NYPL Perris attributes by record, map labels inside a unique footprint on the same sheet, and context from matching 1852–54 Perris outlines. Current building IDs join to unique LPC records and MapPLUTO lots. A lot can have several buildings.",
+      "crossings": "Modern TIGER/Line centerlines shown from documented opening years. Dates represent crossings, including some predecessor spans. Original maps retain their own content.",
+      "observed": "NYPL Perris and Building Inspector survey dates",
+      "dateSampling": "Use the recorded construction year, including rounded estimates. Confirmed site dates and unambiguous LPC completion records take precedence. For missing dates we also check single-building lots and use a city edit as a latest observation. Unresolved dates enter at inventory time.",
+      "sourceKeys": {
+        "1": "NYPL",
+        "2": "5zhs-2jue",
+        "3": "ipkp-snf6",
+        "4": "NYPL property atlas tint, /atlas-sheets.json",
+        "5": "Metropolitan Museum of Art architectural phases, LPC wing diagram"
+      },
+      "endpoints": "Later NYPL tracing with IoU ≥ 0.55, later municipal building covering ≥ 80% with separated dates, or matching municipal demolition. Seventh Avenue South and Sixth Avenue cuts retire intersecting outlines at completion. Absence alone never ends a record.",
+      "displaySelection": "Map visibility is separate from the evidence intervals. Outlines compete above 3% of the smaller area, with a threshold bounded between 0.28 and 1.85 square atlas units. Narrow shared-wall slivers of up to 8% are exempt if they have no interior after a 0.35-unit inset. A property-map group cannot displace an individual observation. Later observations and dated street crossings can displace an outline. A dated current building keeps priority over a contested tracing once it appears. Today uses the current city inventory. Suppression alone gives no demolition date. For new NYCHA construction, earlier historical outlines with more than half their area inside a development stop displaying by its completion year. This is a display estimate, not an individual demolition date. Rehabilitation projects are excluded.",
+      "register": "/evidence/index.json",
+      "possibleStreetConflicts": "/reference/street-review.json",
+      "geometry": "Simple exterior repairs at delivery precision require area agreement within 2% or 0.01 square atlas units. Unresolved outlines are withheld. These checks do not certify the historic location.",
+      "snapshot": "2026-12-20"
+    }
+  }
+]

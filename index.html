@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#67cdd4" />
+    <title>New York City, 1660–2026</title>
+    <meta
+      name="description"
+      content="Explore New York City from 1660 to 2026 through historic surveys, street plans and city records."
+    />
+    <meta property="og:title" content="New York City, 1660–2026" />
+    <meta
+      property="og:description"
+      content="Follow the changing shoreline and streets of New York City across five boroughs."
+    />
+    <link rel="canonical" href="https://nycmap.davidmcqueston.com/" />
+    <meta property="og:url" content="https://nycmap.davidmcqueston.com/" />
+    <meta property="og:image" content="https://nycmap.davidmcqueston.com/preview.jpg" />
+    <meta property="og:type" content="website" />
+    <link rel="shortcut icon" href="/favicon.ico?v=2" />
+    <link rel="icon" href="/daytime.png?v=2" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/daytime.png?v=2" />
+    <link rel="preload" href="/sources.json" as="fetch" crossorigin />
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+  <body>
+    <main aria-label="Interactive atlas">
+      <div
+        id="map"
+        tabindex="0"
+        role="region"
+        aria-label="New York City map. Scroll to zoom at the cursor. Scroll the timeline on the right to change the year. Drag to pan. Pinch or use the plus and minus keys to zoom."
+      >
+        <canvas id="reference" aria-hidden="true"></canvas>
+        <canvas id="atlas" aria-hidden="true"></canvas>
+        <canvas id="evidence" aria-hidden="true"></canvas>
+        <canvas id="labels" aria-hidden="true"></canvas>
+      </div>
+      <header>
+        <h1>
+          <button
+            id="reset"
+            title="Reset map position and zoom"
+            aria-label="Reset map position and zoom"
+          >
+            <span id="year" aria-live="polite"></span>
+          </button>
+        </h1>
+        <div class="views" role="group" aria-label="Map view">
+          <button id="reconstruction" aria-pressed="true">Atlas</button>
+          <a id="original" target="_blank" rel="noopener">Historical Maps</a>
+        </div>
+        <select id="collection" hidden aria-label="Historical map source">
+          <option value="local">Local maps</option>
+          <option value="regional">Regional map</option>
+          <option value="district">District maps</option>
+        </select>
+        <button id="sheets" hidden aria-pressed="false">Show original sheets</button>
+        <select id="survey" hidden aria-label="Map source">
+          <option value="aerial">NYC aerial photography</option>
+          <option value="satellite">Landsat satellite</option>
+          <option value="topo">USGS topographic maps</option>
+        </select>
+      </header>
+      <nav aria-label="Atlas information">
+        <button id="sources" aria-haspopup="dialog">Sources</button>
+        <button id="about" aria-haspopup="dialog">About</button>
+        <a href="https://davidmcqueston.com/" target="_blank" rel="noopener"
+          title="David McQueston Johnson">DMJ</a>
+      </nav>
+      <div id="caption"></div>
+      <div id="scale" role="img" aria-label="Map scale">
+        <div class="measure"><span>0</span><span id="distance"></span></div>
+      </div>
+      <div id="notice" role="status">Loading map…</div>
+      <button id="retry" hidden>Try again</button>
+    </main>
+    <footer aria-label="Timeline" title="Scroll here to change the year"></footer>
+    <template id="about-copy">
+      <p>
+        I got the idea for this site during a lecture by a Cornell Tech postdoc on finding
+        correspondences between maps using computer vision. I figured, given the capabilities of
+        current models (I used GPT 6.3) and the sheer number of historical maps of NYC, that it
+        could be a fun project.
+      </p>
+      <p>
+        Here, you can explore the city through its history, from a small Dutch settlement to
+        arguably the most famous city in the world.
+      </p>
+      <ol>
+        <li>Scroll through the timeline on the right to change the year.</li>
+        <li>Click on a building to learn more about its history (if that info is available).</li>
+        <li>
+          Select <strong>Historical Maps</strong> to explore original maps and, from 2000 onward, aerial and satellite imagery.
+        </li>
+      </ol>
+      <p>If you notice any inaccuracies, please let me know!</p>
+      <p>
+        By
+        <a href="https://mcqueston.com/" target="_blank" rel="noopener">David McQueston Johnson</a>
+      </p>
+    </template>
+    <template id="sources-copy">
+      <p>
+        The site combines historical maps, property records, building inventories and modern
+        geographic data.
+      </p>
+      <p>
+        Many of the historical maps come from the
+        <a href="https://digitalcollections.nypl.org/" target="_blank" rel="noopener"
+          >New York Public Library</a
+        > and the
+        <a href="https://www.loc.gov/maps/" target="_blank" rel="noopener">Library of Congress</a>.
+        The earliest map used is the
+        <a
+          href="https://newamsterdamhistorycenter.org/learn-explore/the-history-of-the-castello-plan/"
+          target="_blank"
+          rel="noopener"
+          >Castello Plan of 1660</a
+        >, widely considered the earliest detailed map of the settlement.
+      </p>
+      <p>
+        For building histories, I used the NYPL’s nineteenth-century fire insurance atlases,
+        including the
+        <a href="https://github.com/nypl-spacetime/etl-perris-atlas-footprints" target="_blank" rel="noopener"
+          >Perris maps</a
+        >. I supplemented those with
+        <a href="https://data.cityofnewyork.us/d/5zhs-2jue" target="_blank" rel="noopener"
+          >NYC building footprints</a
+        >, <a href="https://data.cityofnewyork.us/d/64uk-42ks" target="_blank" rel="noopener"
+          >property records</a
+        > and data from the
+        <a href="https://data.cityofnewyork.us/d/gpmc-yuvp" target="_blank" rel="noopener"
+          >NYC Landmarks Preservation Commission</a
+        >.
+      </p>
+      <p>
+        For parks, streets and blocks, I used data from
+        <a href="https://data.cityofnewyork.us/d/enfh-gkve" target="_blank" rel="noopener">NYC Parks</a>,
+        <a href="https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html" target="_blank" rel="noopener"
+          >the U.S. Census Bureau</a
+        > and <a href="https://ngmdb.usgs.gov/topoview/" target="_blank" rel="noopener"
+          >the U.S. Geological Survey</a
+        >.
+      </p>
+      <p>
+        From 2000 onward, <strong>Historical Maps</strong> uses aerial photographs and satellite images.
+      </p>
+      <p>A few other notes</p>
+      <ul>
+        <li>
+          Historical maps vary considerably in accuracy, detail and coverage.
+          I sometimes had to piece together maps from different years. Streets and buildings
+          don’t always line up between maps, and sometimes between the Atlas and the historical maps.
+        </li>
+        <li>
+          Some of the dates are definitely wrong (as you can find out yourself). A building that
+          first appears on a map in 1854, for example, may have been built decades earlier. I’ve had
+          to estimate some dates.
+        </li>
+        <li>
+          I use dashes for proposed streets, like those in the
+          <a href="https://www.loc.gov/item/2005625335/" target="_blank" rel="noopener"
+            >Commissioners’ Plan of 1811</a
+          >. Thank you to Jacob Brodgon for this idea. (Dashed lines also mark tunnels.)
+        </li>
+      </ul>
+      <p>
+        The rest of the sources section is AI-generated ... so feel free to risk reading on, if you want.
+      </p>
+      <p>
+        <a href="https://nycmap.davidmcqueston.com/sources.json" target="_blank" rel="noopener"
+          >Atlas sources and data (JSON)</a
+        >
+      </p>
+    </template>
+    <dialog aria-labelledby="heading">
+      <div class="sheet">
+        <div class="sheet-title">
+          <button class="close" aria-label="Close">
+          <svg viewBox="0 0 24 24"><path d="M4 4L20 20M4 20L20 4" /></svg>
+        </button>
+          <h2 id="heading"></h2>
+        </div>
+        <div id="body"></div>
+      </div>
+    </dialog>
+    <noscript>Enable JavaScript to explore the atlas.</noscript>
+  </body>
+</html>

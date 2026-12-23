@@ -1,0 +1,104 @@
+{
+  "areaRings": {
+    "boroughs": 118,
+    "cityClip": 3,
+    "currentLand": 108,
+    "outer": 59,
+    "parks": 4139,
+    "pond": 1,
+    "sheetCoverage": 163,
+    "shores": 26,
+    "surrounding": 107,
+    "wetland": 106
+  },
+  "byKind": {
+    "1": 158171,
+    "2": 1082504,
+    "3": 26445,
+    "4": 47891,
+    "5": 19
+  },
+  "crossings": 22,
+  "flaggedRecords": 212,
+  "geometry": {
+    "repaired": 504,
+    "withheld": 39
+  },
+  "groupObservationsShown": 37111,
+  "localPlanBlocks": {
+    "1660": 20,
+    "1695": 30,
+    "1755": 86,
+    "1767": 124,
+    "1797": 116,
+    "1803": 219,
+    "1817": 687,
+    "1826": 713,
+    "1832": 946,
+    "1836": 1130,
+    "1844": 1194,
+    "1850": 1435,
+    "1854": 597
+  },
+  "neverDrawnByKind": {
+    "1": 11184,
+    "2": 101,
+    "3": 5264,
+    "4": 10780
+  },
+  "overviewSections": 14574,
+  "propertySheets": 162,
+  "registrationChecksMetres": {
+    "1767": 65.0,
+    "1797": 57.6,
+    "1817": 42.0
+  },
+  "review": [
+    1857,
+    1885,
+    1886,
+    1891,
+    1907,
+    1910,
+    1920,
+    1925,
+    1930,
+    1931,
+    1935,
+    1940,
+    1945,
+    1947,
+    1950,
+    1955,
+    1960,
+    1967,
+    2000,
+    2010,
+    2026
+  ],
+  "roadIntersectionFlags": 255,
+  "rows": 1315030,
+  "scope": "Structural and chronology checks. Registration uncertainty and gaps in survey coverage remain. A group can be several buildings.",
+  "sheets": {
+    "bronx": {
+      "1887": 7
+    },
+    "brooklyn": {
+      "1855": 33,
+      "1880": 21,
+      "1886": 34
+    },
+    "manhattan": {
+      "1885": 35
+    },
+    "queens": {
+      "1907": 24
+    },
+    "richmond": {
+      "1907": 8
+    }
+  },
+  "streetMatches": 645,
+  "streetSections": 41595,
+  "yearsChecked": 367
+}

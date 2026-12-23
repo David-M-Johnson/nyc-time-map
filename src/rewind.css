@@ -1,0 +1,85 @@
+#rewind {
+  position: fixed;
+  inset: 0;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  color: var(--ivory);
+  overflow: hidden;
+  isolation: isolate;
+  touch-action: none;
+}
+#rewind .chart {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse, #0c484bd4, #062f35ed),
+    url('/originals/1660.webp') center / cover,
+    #175b5d;
+  animation: chart-drift 3.3s ease-out both;
+}
+@keyframes chart-drift {
+  from {
+    transform: scale(1.55) rotate(10deg);
+  }
+  to {
+    transform: scale(1.03);
+  }
+}
+.dial {
+  width: min(92vw, 74dvh, 650px);
+  aspect-ratio: 1;
+  position: relative;
+  display: grid;
+  place-items: center;
+  container-type: inline-size;
+}
+.dial svg {
+  position: absolute;
+  width: 100%;
+  overflow: visible;
+  fill: none;
+  stroke: currentColor;
+}
+.dial text {
+  fill: currentColor;
+  stroke: none;
+  text-anchor: middle;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+.dial .bearings {
+  opacity: 0.32;
+}
+.dial .rose {
+  stroke: #f6c788;
+}
+.dial .counter {
+  position: relative;
+  font:
+    400 21cqw/0.96 'Libre Caslon Display',
+    serif;
+  letter-spacing: -0.045em;
+  padding-right: 0.045em;
+}
+#rewind button {
+  position: absolute;
+  bottom: max(3dvh, env(safe-area-inset-bottom));
+  padding: 10px 18px;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  font-size: 17px;
+}
+#rewind.landing :is(.chart, svg, button) {
+  transition: opacity 180ms ease;
+  opacity: 0;
+}
+#rewind.landing svg {
+  transform: scale(1.36);
+  transition:
+    transform 175ms ease-in,
+    opacity 180ms ease-in;
+}
+body:has(#rewind) #year {
+  visibility: hidden;
+}

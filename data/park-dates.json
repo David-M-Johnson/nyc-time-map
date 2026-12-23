@@ -1,0 +1,14438 @@
+{
+ "columns": [
+  "id",
+  "name",
+  "acquired",
+  "firstInspection",
+  "shown"
+ ],
+ "parks": [
+  [
+   "B001",
+   "American Playground",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "B002",
+   "Amersfort Park",
+   1905,
+   1999,
+   1905
+  ],
+  [
+   "B003",
+   "Bartel-Pritchard Square",
+   1869,
+   2000,
+   1869
+  ],
+  [
+   "B006",
+   "Beattie Square",
+   1884,
+   1999,
+   1884
+  ],
+  [
+   "B007",
+   "Bensonhurst Park",
+   1898,
+   2000,
+   1898
+  ],
+  [
+   "B008",
+   "Betsy Head Park",
+   1915,
+   2001,
+   1915
+  ],
+  [
+   "B010",
+   "Brooklyn Botanic Garden",
+   1864,
+   null,
+   1864
+  ],
+  [
+   "B012",
+   "Brower Park",
+   1892,
+   2004,
+   1892
+  ],
+  [
+   "B016",
+   "Maria Hernandez Park",
+   1890,
+   2001,
+   1890
+  ],
+  [
+   "B017",
+   "Bushwick Playground",
+   1907,
+   1999,
+   1907
+  ],
+  [
+   "B018",
+   "Canarsie Park",
+   1898,
+   2000,
+   1898
+  ],
+  [
+   "B019",
+   "Carroll Park",
+   1853,
+   1999,
+   1853
+  ],
+  [
+   "B021",
+   "Commodore Barry Park",
+   1836,
+   1999,
+   1836
+  ],
+  [
+   "B022",
+   "Sarah J.S. Tompkins Garnet Playground",
+   1937,
+   2000,
+   1937
+  ],
+  [
+   "B023",
+   "Lafayette Playground",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "B024",
+   "Orient Grove",
+   1896,
+   1999,
+   1896
+  ],
+  [
+   "B025",
+   "Cooper Park",
+   1895,
+   2001,
+   1895
+  ],
+  [
+   "B026",
+   "Cuyler Gore Park",
+   1845,
+   1999,
+   1845
+  ],
+  [
+   "B027",
+   "Veterans Triangle",
+   1928,
+   1999,
+   1928
+  ],
+  [
+   "B028",
+   "Dyker Beach Park",
+   1895,
+   null,
+   1895
+  ],
+  [
+   "B029",
+   "Eastern Parkway",
+   1898,
+   null,
+   1898
+  ],
+  [
+   "B030",
+   "Eastern Parkway Extension",
+   1898,
+   null,
+   1898
+  ],
+  [
+   "B031",
+   "Fidelity Triangle",
+   1916,
+   1999,
+   1916
+  ],
+  [
+   "B032",
+   "Fort Greene Park",
+   1847,
+   null,
+   1847
+  ],
+  [
+   "B033",
+   "Fort Hamilton Triangle",
+   1916,
+   1999,
+   1916
+  ],
+  [
+   "B035",
+   "John Paul Jones Park",
+   1898,
+   1999,
+   1898
+  ],
+  [
+   "B036",
+   "Fort Stirling Park",
+   1867,
+   1999,
+   1867
+  ],
+  [
+   "B037",
+   "Freedom Triangle",
+   1916,
+   1999,
+   1916
+  ],
+  [
+   "B038",
+   "Fulton Park",
+   1904,
+   1999,
+   1904
+  ],
+  [
+   "B040",
+   "Grand Army Plaza",
+   1864,
+   null,
+   1864
+  ],
+  [
+   "B041",
+   "Grant Gore",
+   1914,
+   1999,
+   1914
+  ],
+  [
+   "B042",
+   "Gravesend Park",
+   1917,
+   1999,
+   1917
+  ],
+  [
+   "B043",
+   "Greenpoint Playground",
+   1931,
+   1999,
+   1931
+  ],
+  [
+   "B044",
+   "Dr. Ronald McNair Park",
+   1905,
+   2000,
+   1905
+  ],
+  [
+   "B045",
+   "Heisser Triangle",
+   1921,
+   1999,
+   1921
+  ],
+  [
+   "B047",
+   "Highland Park",
+   1891,
+   null,
+   1891
+  ],
+  [
+   "B047A",
+   "Highland Park Childrens Garden",
+   1906,
+   null,
+   1906
+  ],
+  [
+   "B048",
+   "Brooklyn Museum",
+   1893,
+   null,
+   1893
+  ],
+  [
+   "B049",
+   "Irving Square Park",
+   1895,
+   1999,
+   1895
+  ],
+  [
+   "B050",
+   "Van Voorhees Playground",
+   1924,
+   1999,
+   1924
+  ],
+  [
+   "B051",
+   "Kelly Park Playground",
+   1924,
+   1999,
+   1924
+  ],
+  [
+   "B052",
+   "Leif Ericson Park",
+   1895,
+   2001,
+   1895
+  ],
+  [
+   "B054",
+   "Lincoln Terrace / Arthur S. Somers Park",
+   1928,
+   null,
+   1928
+  ],
+  [
+   "B055",
+   "Sternberg Park",
+   1919,
+   1999,
+   1919
+  ],
+  [
+   "B056",
+   "Martin Luther King Jr. Playground",
+   1896,
+   1999,
+   1896
+  ],
+  [
+   "B057",
+   "Marine Park",
+   1920,
+   null,
+   1920
+  ],
+  [
+   "B058",
+   "McCarren Park",
+   1903,
+   null,
+   1903
+  ],
+  [
+   "B060",
+   "McKinley Park",
+   1903,
+   2002,
+   1903
+  ],
+  [
+   "B061",
+   "McLaughlin Park",
+   1904,
+   1999,
+   1904
+  ],
+  [
+   "B062",
+   "Memorial Gore",
+   1894,
+   1999,
+   1894
+  ],
+  [
+   "B063",
+   "Milestone Park",
+   1910,
+   1999,
+   1910
+  ],
+  [
+   "B065",
+   "Ocean Parkway Malls",
+   1869,
+   null,
+   1869
+  ],
+  [
+   "B066",
+   "Owl's Head Park",
+   1928,
+   2000,
+   1928
+  ],
+  [
+   "B068",
+   "Parade Ground",
+   1867,
+   null,
+   1867
+  ],
+  [
+   "B070",
+   "Machate Circle",
+   1866,
+   2000,
+   1866
+  ],
+  [
+   "B073",
+   "Prospect Park",
+   1864,
+   null,
+   1866
+  ],
+  [
+   "B077",
+   "Coffey Park",
+   1892,
+   2002,
+   1892
+  ],
+  [
+   "B078",
+   "Grace Playground",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "B079",
+   "Saratoga Park",
+   1895,
+   1999,
+   1895
+  ],
+  [
+   "B080",
+   "Asser Levy Park",
+   1876,
+   2000,
+   1876
+  ],
+  [
+   "B082",
+   "Shore Park and Parkway",
+   1898,
+   null,
+   1898
+  ],
+  [
+   "B085",
+   "Metropolitan Recreation Center",
+   1935,
+   null,
+   1935
+  ],
+  [
+   "B087",
+   "Sunset Park",
+   1891,
+   2000,
+   1891
+  ],
+  [
+   "B088",
+   "Herbert Von King Park",
+   1857,
+   2000,
+   1857
+  ],
+  [
+   "B089",
+   "Lowry Triangle",
+   1898,
+   1999,
+   1898
+  ],
+  [
+   "B090",
+   "Sobel Playground",
+   1914,
+   1999,
+   1914
+  ],
+  [
+   "B093",
+   "Weeksville Playground",
+   1989,
+   2000,
+   1989
+  ],
+  [
+   "B094",
+   "Sgt. Joyce Kilmer Square",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "B095",
+   "Ennis Playground",
+   1924,
+   1999,
+   1924
+  ],
+  [
+   "B096",
+   "Sgt. William Dougherty Playground",
+   1924,
+   1999,
+   1924
+  ],
+  [
+   "B097",
+   "Sledge Playground",
+   1924,
+   1999,
+   1924
+  ],
+  [
+   "B098",
+   "Martin Luther Playground",
+   1924,
+   1999,
+   1924
+  ],
+  [
+   "B099",
+   "Lt. Joseph Petrosino Park",
+   1929,
+   1999,
+   1929
+  ],
+  [
+   "B100",
+   "Seth Low Playground/ Bealin Square",
+   1924,
+   2007,
+   1924
+  ],
+  [
+   "B102",
+   "Crispus Attucks Playground",
+   1926,
+   1999,
+   1926
+  ],
+  [
+   "B103",
+   "Cypress Hills Playground",
+   1929,
+   1999,
+   1929
+  ],
+  [
+   "B105",
+   "Taaffe Playground",
+   1929,
+   1999,
+   1929
+  ],
+  [
+   "B106A",
+   "Police Officer John G. Scarangella Park",
+   1929,
+   1999,
+   1929
+  ],
+  [
+   "B106B",
+   "Lafayette Playground",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "B107",
+   "Lion's Pride Playground",
+   1929,
+   1999,
+   1929
+  ],
+  [
+   "B109",
+   "Bill Brown Playground",
+   1931,
+   1999,
+   1931
+  ],
+  [
+   "B110",
+   "Marion Hopkinson Playground",
+   1904,
+   1999,
+   1904
+  ],
+  [
+   "B111",
+   "Washington Park",
+   1926,
+   1999,
+   1926
+  ],
+  [
+   "B111A",
+   "Washington Skate Park",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "B112",
+   "Lot",
+   1903,
+   2007,
+   1903
+  ],
+  [
+   "B113A",
+   "Cadman Plaza Park",
+   1950,
+   2000,
+   1950
+  ],
+  [
+   "B113B",
+   "Korean War Veterans Plaza",
+   1939,
+   2004,
+   1939
+  ],
+  [
+   "B113C",
+   "Columbus Park",
+   1935,
+   2000,
+   1935
+  ],
+  [
+   "B113D",
+   "Lot",
+   1947,
+   1999,
+   1947
+  ],
+  [
+   "B113E",
+   "Walt Whitman Park",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "B114",
+   "Msgr. McGolrick Park",
+   1889,
+   2000,
+   1889
+  ],
+  [
+   "B115",
+   "Cohn Triangle",
+   1859,
+   1999,
+   1859
+  ],
+  [
+   "B116",
+   "Zion Triangle",
+   1896,
+   1999,
+   1896
+  ],
+  [
+   "B117",
+   "Lindsay Triangle",
+   1868,
+   1999,
+   1868
+  ],
+  [
+   "B118A",
+   "St. Mary's Park",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "B118B",
+   "St. Mary's Park",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "B121",
+   "Dodger Playground",
+   1935,
+   1999,
+   1935
+  ],
+  [
+   "B123",
+   "Alben Square",
+   1923,
+   1999,
+   1923
+  ],
+  [
+   "B124",
+   "William Sheridan Playground",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "B125",
+   "Calvert Vaux Park",
+   1933,
+   2006,
+   1933
+  ],
+  [
+   "B126",
+   "Red Hook Recreation Area",
+   1934,
+   null,
+   1934
+  ],
+  [
+   "B126A",
+   "Todd Triangle",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "B127",
+   "Martinez Playground",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "B128",
+   "Colonel David Marcus Playground",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "B129",
+   "Kaiser Park",
+   1934,
+   null,
+   1934
+  ],
+  [
+   "B130",
+   "Greenwood Playground",
+   1941,
+   1999,
+   1941
+  ],
+  [
+   "B131",
+   "Rudd Playground",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "B132",
+   "Gilbert Ramirez Park",
+   1934,
+   2001,
+   1934
+  ],
+  [
+   "B135",
+   "Newtown Barge Playground",
+   1942,
+   1999,
+   1942
+  ],
+  [
+   "B137",
+   "Sixteen Sycamores Playground",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "B139",
+   "Heckscher Playground",
+   1935,
+   2000,
+   1935
+  ],
+  [
+   "B140",
+   "Banneker Playground",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "B141",
+   "City Line Park",
+   1937,
+   2000,
+   1937
+  ],
+  [
+   "B142",
+   "Bedford Playground",
+   1956,
+   1999,
+   1956
+  ],
+  [
+   "B144",
+   "Ocean Hill Playground",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "B145",
+   "Thomas Greene Playground",
+   1935,
+   1999,
+   1935
+  ],
+  [
+   "B146",
+   "Quaker Parrot Park at the Dust Bowl",
+   1936,
+   2007,
+   1936
+  ],
+  [
+   "B147",
+   "Monsignor Crawford Field",
+   1936,
+   2006,
+   1936
+  ],
+  [
+   "B148",
+   "Rolph Henry Playground",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "B149A",
+   "Elton Playground",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "B149B",
+   "Linwood Playground",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "B150",
+   "Kolbert Playground",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "B151",
+   "Dome Playground",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "B152",
+   "Rappaport Playground",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "B153",
+   "South Pacific Playground",
+   1940,
+   1999,
+   1940
+  ],
+  [
+   "B154",
+   "Berry Playground",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "B155",
+   "Triangle",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "B156",
+   "Powell Playground",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "B157",
+   "Kelly Park Playground",
+   1937,
+   2000,
+   1937
+  ],
+  [
+   "B158",
+   "Garibaldi Playground",
+   1937,
+   2000,
+   1937
+  ],
+  [
+   "B159",
+   "Mount Prospect Park",
+   1940,
+   2000,
+   1940
+  ],
+  [
+   "B160",
+   "Ketchum Triangle",
+   1923,
+   1999,
+   1923
+  ],
+  [
+   "B161",
+   "James Forten Playground",
+   1940,
+   1999,
+   1940
+  ],
+  [
+   "B162",
+   "Brizzi Playground",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "B163",
+   "Sperandeo Brothers Playground",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "B164",
+   "Bath Beach Park",
+   1937,
+   1999,
+   1937
+  ],
+  [
+   "B165",
+   "Spring Creek Park",
+   1938,
+   2006,
+   1938
+  ],
+  [
+   "B165A",
+   "Spring Creek Park",
+   1949,
+   null,
+   1949
+  ],
+  [
+   "B166",
+   "Belt Parkway/Shore Parkway",
+   1938,
+   2019,
+   1938
+  ],
+  [
+   "B166B",
+   "Homecrest Playground",
+   1940,
+   1999,
+   1940
+  ],
+  [
+   "B166C",
+   "Coney Island Boat Basin",
+   1945,
+   null,
+   1945
+  ],
+  [
+   "B166D",
+   "McGuire Fields",
+   1949,
+   2000,
+   1949
+  ],
+  [
+   "B166E",
+   "Sixteen Lindens Triangle",
+   1968,
+   1999,
+   1968
+  ],
+  [
+   "B167",
+   "La Guardia Playground",
+   1938,
+   2000,
+   1938
+  ],
+  [
+   "B167A",
+   "La Guardia Playground",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "B168",
+   "Continental Army Plaza",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "B169",
+   "Coney Island Beach & Boardwalk",
+   1938,
+   null,
+   1938
+  ],
+  [
+   "B169A",
+   "Brighton Playground",
+   1950,
+   1999,
+   1950
+  ],
+  [
+   "B169B",
+   "Poseidon Playground",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "B171",
+   "Linden Sitting Area",
+   1925,
+   2000,
+   1925
+  ],
+  [
+   "B172",
+   "Heffernan Triangle",
+   0,
+   2000,
+   2000
+  ],
+  [
+   "B173",
+   "Fraser Square",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "B174",
+   "Park",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "B175",
+   "Dahill Triangle",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "B176",
+   "Trust Triangle",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "B178",
+   "Flatbush Malls",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "B179",
+   "Flatbush Malls",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "B180",
+   "Flatbush Mall",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "B182",
+   "Howard Malls",
+   2008,
+   2000,
+   2008
+  ],
+  [
+   "B184",
+   "Avenue R Mall",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "B190",
+   "Barone Triangle",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "B191",
+   "Park",
+   1937,
+   1999,
+   1937
+  ],
+  [
+   "B192",
+   "Russell Pedersen Playground",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "B192A",
+   "Fort Hamilton Athletic Field",
+   0,
+   2000,
+   2000
+  ],
+  [
+   "B193",
+   "Hamilton Metz Field",
+   1940,
+   1999,
+   1940
+  ],
+  [
+   "B194",
+   "Harmony Triangle",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "B196",
+   "Pvt. Sonsire Triangle",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "B197",
+   "Mellett Playground",
+   1940,
+   1999,
+   1940
+  ],
+  [
+   "B200",
+   "Elizabeth Stroud Playground",
+   1975,
+   1999,
+   1975
+  ],
+  [
+   "B202",
+   "Lithuania Square",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "B205",
+   "Corporal Wiltshire Square",
+   1928,
+   1999,
+   1928
+  ],
+  [
+   "B206",
+   "Sunners Playground",
+   1940,
+   1999,
+   1940
+  ],
+  [
+   "B207",
+   "Sarsfield Playground",
+   1940,
+   1999,
+   1940
+  ],
+  [
+   "B208",
+   "Pfc Norton Playground",
+   1940,
+   1999,
+   1940
+  ],
+  [
+   "B209",
+   "Galapo Playground",
+   1940,
+   1999,
+   1940
+  ],
+  [
+   "B210A",
+   "John Allen Payne Playground",
+   1940,
+   1999,
+   1940
+  ],
+  [
+   "B210B",
+   "D'Emic Playground",
+   1940,
+   1999,
+   1940
+  ],
+  [
+   "B210C",
+   "Cough Triangle",
+   1942,
+   1999,
+   1942
+  ],
+  [
+   "B210D",
+   "Park",
+   1940,
+   1999,
+   1940
+  ],
+  [
+   "B210F",
+   "Admiral Triangle",
+   1942,
+   1999,
+   1942
+  ],
+  [
+   "B210G",
+   "Triangle Three Sixteen",
+   1942,
+   2013,
+   1942
+  ],
+  [
+   "B210H",
+   "Harold Ickes Playground",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "B210I",
+   "Gonzalo Plasencia Playground",
+   1958,
+   1999,
+   1958
+  ],
+  [
+   "B210J",
+   "Pena Herrera Playground",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "B210L",
+   "64th Street Community Garden",
+   1958,
+   null,
+   1958
+  ],
+  [
+   "B210M",
+   "Park",
+   1958,
+   null,
+   1958
+  ],
+  [
+   "B210N",
+   "Park",
+   1958,
+   null,
+   1958
+  ],
+  [
+   "B210O",
+   "Park",
+   1958,
+   null,
+   1958
+  ],
+  [
+   "B210P",
+   "Dan Ross Playground",
+   1965,
+   1999,
+   1965
+  ],
+  [
+   "B210Q",
+   "Park",
+   1965,
+   2000,
+   1965
+  ],
+  [
+   "B210R",
+   "Park",
+   1965,
+   null,
+   1965
+  ],
+  [
+   "B210S",
+   "Park",
+   1965,
+   null,
+   1965
+  ],
+  [
+   "B210T",
+   "Park",
+   1965,
+   null,
+   1965
+  ],
+  [
+   "B210U",
+   "Park",
+   1965,
+   null,
+   1965
+  ],
+  [
+   "B210V",
+   "Park",
+   1958,
+   null,
+   1958
+  ],
+  [
+   "B210W",
+   "John J Carty Park",
+   1965,
+   1999,
+   1965
+  ],
+  [
+   "B211",
+   "Lady Moody Triangle",
+   1938,
+   2000,
+   1938
+  ],
+  [
+   "B212",
+   "Hot Spot Tot Lot",
+   1940,
+   1999,
+   1940
+  ],
+  [
+   "B213",
+   "Gravesend Triangle",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "B214",
+   "Linden Park",
+   1947,
+   2000,
+   1947
+  ],
+  [
+   "B215",
+   "Decatur Playground",
+   1942,
+   1999,
+   1942
+  ],
+  [
+   "B216",
+   "Raymond Bush Playground",
+   1944,
+   1999,
+   1944
+  ],
+  [
+   "B217",
+   "Marcy Playground",
+   1945,
+   1999,
+   1945
+  ],
+  [
+   "B218",
+   "Paerdegat Park",
+   1941,
+   1999,
+   1941
+  ],
+  [
+   "B219",
+   "Callahan-Kelly Playground",
+   1945,
+   1999,
+   1945
+  ],
+  [
+   "B220",
+   "Washington Hall Park",
+   1942,
+   1999,
+   1942
+  ],
+  [
+   "B221",
+   "Steuben Playground",
+   1942,
+   1999,
+   1942
+  ],
+  [
+   "B222",
+   "Pierrepont Playground",
+   1942,
+   1999,
+   1942
+  ],
+  [
+   "B223A",
+   "Dimattina Playground",
+   1947,
+   1999,
+   1947
+  ],
+  [
+   "B223B",
+   "Dimattina Playground",
+   1947,
+   1999,
+   1947
+  ],
+  [
+   "B223C",
+   "Park",
+   1949,
+   null,
+   1949
+  ],
+  [
+   "B223DA",
+   "Adam Yauch Park",
+   1949,
+   1999,
+   1949
+  ],
+  [
+   "B223DB",
+   "Brooklyn Heights Promenade",
+   1947,
+   null,
+   1947
+  ],
+  [
+   "B223DC",
+   "Brooklyn Heights Promenade",
+   1947,
+   null,
+   1947
+  ],
+  [
+   "B223DD",
+   "Brooklyn Heights Promenade",
+   1947,
+   null,
+   1947
+  ],
+  [
+   "B223DE",
+   "Brooklyn Heights Promenade",
+   1947,
+   null,
+   1947
+  ],
+  [
+   "B223DF",
+   "Brooklyn Heights Promenade",
+   1947,
+   null,
+   1947
+  ],
+  [
+   "B223DG",
+   "Brooklyn Heights Promenade",
+   1947,
+   null,
+   1947
+  ],
+  [
+   "B223DH",
+   "Brooklyn Heights Promenade",
+   1947,
+   null,
+   1947
+  ],
+  [
+   "B223DI",
+   "Brooklyn Heights Promenade",
+   1947,
+   null,
+   1947
+  ],
+  [
+   "B223DJ",
+   "Brooklyn Heights Promenade",
+   1947,
+   null,
+   1947
+  ],
+  [
+   "B223DK",
+   "Brooklyn Heights Promenade",
+   1946,
+   2002,
+   1946
+  ],
+  [
+   "B223E",
+   "Fruit Street Sitting Area",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "B223F",
+   "Squibb Park",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "B223G",
+   "Hillside Dog Park",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "B223H",
+   "Harry Chapin Playground",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "B223I",
+   "Anchorage Plaza",
+   1947,
+   1999,
+   1947
+  ],
+  [
+   "B223IA",
+   "Clumber Corner",
+   1947,
+   1999,
+   1947
+  ],
+  [
+   "B223IB",
+   "Bar and Grill Park",
+   1947,
+   1999,
+   1947
+  ],
+  [
+   "B223IC",
+   "Park",
+   1947,
+   1999,
+   1947
+  ],
+  [
+   "B223JA",
+   "Park",
+   1947,
+   1999,
+   1947
+  ],
+  [
+   "B223JB",
+   "Susan Smith McKinney Steward Park",
+   1947,
+   1999,
+   1947
+  ],
+  [
+   "B223JC",
+   "Bridge Park 3",
+   1947,
+   1999,
+   1947
+  ],
+  [
+   "B223JD",
+   "Maritcha R. Lyons Park",
+   1947,
+   2020,
+   1947
+  ],
+  [
+   "B223K",
+   "Trinity Park",
+   1947,
+   2000,
+   1947
+  ],
+  [
+   "B223MA",
+   "Arbor Place",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "B223NA",
+   "Classon Playground",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "B223NB",
+   "Classon Triangle",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "B223NC",
+   "Penn Triangle",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "B223OA",
+   "Park",
+   1952,
+   2007,
+   1952
+  ],
+  [
+   "B223OB",
+   "Marcy Park South",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "B223OC",
+   "Rodney Park South",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "B223PA",
+   "Rodney Park Center",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "B223PB",
+   "Rodney Park North",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "B223PC",
+   "Strawberry Playground",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "B223PD",
+   "Rodney Playground Center",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "B223PE",
+   "Blue Playground",
+   1949,
+   1999,
+   1949
+  ],
+  [
+   "B223QA",
+   "Marcy Green South",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "B223QB",
+   "Marcy Green Center",
+   1952,
+   2000,
+   1952
+  ],
+  [
+   "B223QC",
+   "Marcy Green North",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "B223R",
+   "Jaime Campiz Playground",
+   1949,
+   1999,
+   1949
+  ],
+  [
+   "B223S",
+   "Macri Triangle",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "B223T",
+   "Father Giorgio Triangle",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "B223U",
+   "Lentol Garden",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "B223V",
+   "Badame Sessa Triangle",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "B224",
+   "P.O. Reinaldo Salgado Playground",
+   1944,
+   1999,
+   1944
+  ],
+  [
+   "B224A",
+   "Citizens For A Better Community",
+   2005,
+   null,
+   2005
+  ],
+  [
+   "B225",
+   "St. Andrew's Playground",
+   1945,
+   1999,
+   1945
+  ],
+  [
+   "B226",
+   "Mt. Carmel Triangle",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "B227",
+   "P.S. 125 Playground",
+   1947,
+   2000,
+   1947
+  ],
+  [
+   "B228",
+   "Dr. Green Playground",
+   1947,
+   1999,
+   1947
+  ],
+  [
+   "B229",
+   "Triangle",
+   1947,
+   1999,
+   1947
+  ],
+  [
+   "B230",
+   "Nicholas Naquan Heyward Jr. Park",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "B231",
+   "Samuel Goldberg Triangle",
+   1945,
+   1999,
+   1945
+  ],
+  [
+   "B232",
+   "Dean Playground",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "B233",
+   "Park",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "B234",
+   "Tilden Playground",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "B235",
+   "Herman Dolgon Playground",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "B236",
+   "Glenwood Playground",
+   1951,
+   1999,
+   1951
+  ],
+  [
+   "B237",
+   "John Hancock Playground",
+   1947,
+   1999,
+   1947
+  ],
+  [
+   "B239",
+   "Sheepshead Playground",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "B240",
+   "Tucker Place",
+   1953,
+   2000,
+   1953
+  ],
+  [
+   "B242",
+   "Meucci Triangle",
+   1940,
+   1999,
+   1940
+  ],
+  [
+   "B243",
+   "Golconda Playground",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "B244",
+   "McDonald Playground",
+   1949,
+   1999,
+   1949
+  ],
+  [
+   "B245",
+   "St. John's Park",
+   1950,
+   2009,
+   1950
+  ],
+  [
+   "B246",
+   "Jerome Playground",
+   1950,
+   1999,
+   1950
+  ],
+  [
+   "B247",
+   "Breukelen Ballfields",
+   1957,
+   2001,
+   1957
+  ],
+  [
+   "B248",
+   "Fox Playground",
+   1950,
+   1999,
+   1950
+  ],
+  [
+   "B249",
+   "Van Dyke Playground",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "B250",
+   "Nostrand Playground",
+   1951,
+   1999,
+   1951
+  ],
+  [
+   "B251",
+   "Manhattan Beach Park",
+   1951,
+   null,
+   1951
+  ],
+  [
+   "B252",
+   "West Playground",
+   1951,
+   1999,
+   1951
+  ],
+  [
+   "B253",
+   "Albert L. Parham Playground",
+   1949,
+   1999,
+   1949
+  ],
+  [
+   "B254",
+   "Wingate Park",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "B255A",
+   "Park",
+   0,
+   null,
+   2026
+  ],
+  [
+   "B255B",
+   "Park",
+   1952,
+   null,
+   1952
+  ],
+  [
+   "B255C",
+   "Purple Playground",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "B255D",
+   "Park",
+   1952,
+   2000,
+   1952
+  ],
+  [
+   "B255E",
+   "Park",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "B255F",
+   "Detective Joseph Mayrose Park",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "B255G",
+   "Butterfly Gardens",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "B255H",
+   "Thomas J. Cuite Park",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "B255I",
+   "Park",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "B255J",
+   "Seeley Park",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "B255K",
+   "Sitting Area",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "B255L",
+   "Captain John McKenna, IV Park",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "B255M",
+   "Park",
+   1958,
+   1999,
+   1958
+  ],
+  [
+   "B255N",
+   "Park",
+   1958,
+   1999,
+   1958
+  ],
+  [
+   "B255O",
+   "Park",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "B256",
+   "Brooklyn Academy Of Music",
+   1952,
+   null,
+   1952
+  ],
+  [
+   "B257",
+   "Frost Playground",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "B258",
+   "Brevoort Playground",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "B259",
+   "Underwood Park",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "B260",
+   "Howard Playground",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "B260A",
+   "Howard Pool",
+   1968,
+   null,
+   1968
+  ],
+  [
+   "B261",
+   "Sankofa Park",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "B262",
+   "Potomac Playground",
+   1952,
+   2000,
+   1952
+  ],
+  [
+   "B263",
+   "Sumner Playground",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "B264",
+   "Roebling Playground",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "B265",
+   "Rainbow Playground",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "B266",
+   "Star Spangled Playground",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "B267",
+   "Winthrop Playground",
+   1953,
+   2000,
+   1953
+  ],
+  [
+   "B268",
+   "Nautilus Playground",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "B269",
+   "Jesse Owens Playground",
+   1944,
+   1999,
+   1944
+  ],
+  [
+   "B270",
+   "Brownsville Playground",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "B271",
+   "Railroad Playground",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "B272",
+   "Marlboro Playground",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "B273",
+   "Aimee Triangle",
+   1969,
+   1999,
+   1969
+  ],
+  [
+   "B274",
+   "Bayview Playground",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "B275",
+   "Grady Playground",
+   1942,
+   1999,
+   1942
+  ],
+  [
+   "B277",
+   "Benson Playground",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "B278",
+   "Sam Leggio Triangle",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "B279",
+   "Wilson Playground",
+   1956,
+   2000,
+   1956
+  ],
+  [
+   "B280",
+   "Nellie Bly Park",
+   1956,
+   2007,
+   1956
+  ],
+  [
+   "B282",
+   "Patrick O'Rourke Playground",
+   1956,
+   1999,
+   1956
+  ],
+  [
+   "B283",
+   "Belmont Playground",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "B284",
+   "Marc And Jason's Playground",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "B285",
+   "Harry Maze Playground",
+   1956,
+   1999,
+   1956
+  ],
+  [
+   "B286",
+   "Bartlett Playground",
+   1956,
+   1999,
+   1956
+  ],
+  [
+   "B287",
+   "Andries Playground",
+   1947,
+   1999,
+   1947
+  ],
+  [
+   "B288",
+   "Slope Park Playground",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "B289",
+   "Cutinella Triangle",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "B290",
+   "Public Place",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "B291",
+   "Power Playground",
+   1958,
+   1999,
+   1958
+  ],
+  [
+   "B292",
+   "Pratt Playground",
+   1959,
+   1999,
+   1959
+  ],
+  [
+   "B293",
+   "Classon Playground",
+   1956,
+   1999,
+   1956
+  ],
+  [
+   "B294",
+   "Jackie Robinson Park Playground",
+   1981,
+   2000,
+   1981
+  ],
+  [
+   "B295",
+   "Oxport Playground",
+   1956,
+   1999,
+   1956
+  ],
+  [
+   "B296",
+   "Luna Playground",
+   1962,
+   2000,
+   1962
+  ],
+  [
+   "B297",
+   "Albemarle Playground",
+   1959,
+   1999,
+   1959
+  ],
+  [
+   "B298",
+   "Stockton Playground",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "B300",
+   "Oracle Playground",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "B301",
+   "Greene Playground",
+   1956,
+   1999,
+   1956
+  ],
+  [
+   "B302",
+   "Charlie's Place",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "B304",
+   "Kennedy King Playground",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "B305",
+   "P.S. 279 Playground",
+   1957,
+   2000,
+   1957
+  ],
+  [
+   "B306",
+   "Playground 286",
+   1958,
+   1999,
+   1958
+  ],
+  [
+   "B307",
+   "Tiger Playground",
+   1959,
+   1999,
+   1959
+  ],
+  [
+   "B308",
+   "Yak Playground",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "B309",
+   "Pink Playground",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "B310",
+   "Bushwick Playground",
+   1962,
+   1999,
+   1962
+  ],
+  [
+   "B311",
+   "Ten Eyck Playground",
+   1959,
+   1999,
+   1959
+  ],
+  [
+   "B312",
+   "Woodruff Playground",
+   1958,
+   1999,
+   1958
+  ],
+  [
+   "B313",
+   "El Shabazz Playground",
+   1958,
+   1999,
+   1958
+  ],
+  [
+   "B315",
+   "Surf Playground",
+   1958,
+   2000,
+   1958
+  ],
+  [
+   "B316",
+   "DiGilio Playground",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "B317",
+   "Lafayette Gardens Playground",
+   1959,
+   1999,
+   1959
+  ],
+  [
+   "B320",
+   "Park Slope Playground",
+   1958,
+   1999,
+   1958
+  ],
+  [
+   "B321",
+   "Edmonds Playground",
+   1959,
+   1999,
+   1959
+  ],
+  [
+   "B322",
+   "Pulaski Playground",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "B323",
+   "Hattie Carthan Playground",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "B324",
+   "Jacob Joffe Fields",
+   1961,
+   1999,
+   1961
+  ],
+  [
+   "B325",
+   "Fish Playground",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "B326",
+   "Cobble Hill Park",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "B329",
+   "Lindower Park",
+   1963,
+   2000,
+   1963
+  ],
+  [
+   "B330",
+   "Hickman Playground",
+   1961,
+   2000,
+   1961
+  ],
+  [
+   "B331",
+   "Neptune Playground",
+   1961,
+   1999,
+   1961
+  ],
+  [
+   "B332",
+   "Evergreen Playground",
+   1961,
+   1999,
+   1961
+  ],
+  [
+   "B334",
+   "Fermi Playground",
+   1961,
+   1999,
+   1961
+  ],
+  [
+   "B335",
+   "Bildersee Playground",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "B336",
+   "Abe Stark Skating Rink",
+   1964,
+   null,
+   1964
+  ],
+  [
+   "B336A",
+   "Lot",
+   1964,
+   null,
+   1964
+  ],
+  [
+   "B337",
+   "Century Playground",
+   1962,
+   1999,
+   1962
+  ],
+  [
+   "B338",
+   "Tom McDonald Triangle",
+   1965,
+   1999,
+   1965
+  ],
+  [
+   "B339",
+   "Newport Playground",
+   1962,
+   1999,
+   1962
+  ],
+  [
+   "B340",
+   "Garden Playground",
+   1962,
+   1999,
+   1962
+  ],
+  [
+   "B342",
+   "100% Playground",
+   1961,
+   1999,
+   1961
+  ],
+  [
+   "B343",
+   "Osborn Playground",
+   1988,
+   1999,
+   1988
+  ],
+  [
+   "B345",
+   "Ethan Allen Playground",
+   1962,
+   1999,
+   1962
+  ],
+  [
+   "B346",
+   "Ericsson Playground",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "B347",
+   "Carver Playground",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "B348",
+   "Willoughby Playground",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "B349",
+   "Bath Playground",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "B350",
+   "Stroud Playground",
+   1964,
+   1999,
+   1964
+  ],
+  [
+   "B351",
+   "Kosciuszko Pool",
+   1968,
+   null,
+   1968
+  ],
+  [
+   "B352",
+   "Curtis Playground",
+   1967,
+   2000,
+   1967
+  ],
+  [
+   "B353",
+   "Bergen Beach Playground",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "B356",
+   "North Pacific Playground",
+   1990,
+   1999,
+   1990
+  ],
+  [
+   "B357",
+   "Jackie Robinson Playground",
+   1964,
+   1999,
+   1964
+  ],
+  [
+   "B358",
+   "De Hostos Playground",
+   1965,
+   1999,
+   1965
+  ],
+  [
+   "B359",
+   "Eleanor Roosevelt Playground",
+   1964,
+   1999,
+   1964
+  ],
+  [
+   "B360",
+   "Remsen Playground",
+   1956,
+   1999,
+   1956
+  ],
+  [
+   "B361",
+   "Boerum Park",
+   1967,
+   2003,
+   1967
+  ],
+  [
+   "B362",
+   "Chester Playground",
+   1964,
+   1999,
+   1964
+  ],
+  [
+   "B363",
+   "Houston Playground",
+   1966,
+   2000,
+   1966
+  ],
+  [
+   "B364",
+   "Woods Playground",
+   1965,
+   2000,
+   1965
+  ],
+  [
+   "B366",
+   "Duke Park",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "B367",
+   "Livonia Park",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "B368",
+   "The Cyclone",
+   1969,
+   null,
+   1969
+  ],
+  [
+   "B369",
+   "Steeplechase Park",
+   1969,
+   null,
+   1969
+  ],
+  [
+   "B371",
+   "Spring Creek Park",
+   2009,
+   2018,
+   2009
+  ],
+  [
+   "B372",
+   "Friends Field",
+   1973,
+   2002,
+   1973
+  ],
+  [
+   "B375",
+   "Chiarantano Playground",
+   1996,
+   1999,
+   1996
+  ],
+  [
+   "B376",
+   "Fidler-Wyckoff House Park",
+   1969,
+   2004,
+   1969
+  ],
+  [
+   "B377",
+   "Floyd Patterson Ballfields",
+   1981,
+   2000,
+   1981
+  ],
+  [
+   "B378",
+   "University Place",
+   1981,
+   1999,
+   1981
+  ],
+  [
+   "B379",
+   "Coney Island Creek Park",
+   1984,
+   2002,
+   1984
+  ],
+  [
+   "B380",
+   "Robert E. Venable Park",
+   1985,
+   2000,
+   1985
+  ],
+  [
+   "B381",
+   "Thomas Boyland Park",
+   1986,
+   1999,
+   1986
+  ],
+  [
+   "B382A",
+   "Roberto Clemente Ballfield",
+   1986,
+   2004,
+   1986
+  ],
+  [
+   "B382B",
+   "Jacob's Ladder Playground",
+   1986,
+   1999,
+   1986
+  ],
+  [
+   "B383",
+   "Success Garden",
+   1990,
+   1999,
+   1990
+  ],
+  [
+   "B384",
+   "Fresh Creek Nature Preserve",
+   1990,
+   2000,
+   1990
+  ],
+  [
+   "B385",
+   "WNYC Transmitter Park",
+   1990,
+   2007,
+   1990
+  ],
+  [
+   "B386",
+   "Ten Eyck Plaza",
+   1991,
+   1999,
+   1991
+  ],
+  [
+   "B387",
+   "Hilltop Playground",
+   1990,
+   1999,
+   1990
+  ],
+  [
+   "B388",
+   "Gateway Triangle",
+   1992,
+   1999,
+   1992
+  ],
+  [
+   "B389",
+   "Umma Park",
+   1993,
+   2000,
+   1993
+  ],
+  [
+   "B390",
+   "Mother Cabrini Park",
+   1993,
+   1999,
+   1993
+  ],
+  [
+   "B391",
+   "Lt. Federico Narvaez Tot Lot",
+   1993,
+   1999,
+   1993
+  ],
+  [
+   "B392",
+   "Lott Park",
+   1972,
+   1999,
+   1972
+  ],
+  [
+   "B393",
+   "Sheepshead Bay Piers",
+   1994,
+   null,
+   1994
+  ],
+  [
+   "B394",
+   "Four Sparrow Marsh",
+   1994,
+   null,
+   1994
+  ],
+  [
+   "B395",
+   "Green Central Knoll",
+   1997,
+   2000,
+   1997
+  ],
+  [
+   "B396",
+   "Nehemiah Park",
+   1997,
+   2002,
+   1997
+  ],
+  [
+   "B397",
+   "Carter G. Woodson Children's Park",
+   1997,
+   1999,
+   1997
+  ],
+  [
+   "B398",
+   "Kosciuszko Street Garden",
+   1997,
+   null,
+   1997
+  ],
+  [
+   "B399",
+   "Gardens Of Union",
+   1997,
+   null,
+   1997
+  ],
+  [
+   "B400",
+   "Hattie Carthan Community Garden",
+   1997,
+   null,
+   1997
+  ],
+  [
+   "B401",
+   "Grand Ferry Park",
+   1997,
+   1999,
+   1997
+  ],
+  [
+   "B402",
+   "George Walker Jr. Park",
+   1997,
+   2001,
+   1997
+  ],
+  [
+   "B403",
+   "Harmony Park",
+   1997,
+   1999,
+   1997
+  ],
+  [
+   "B404",
+   "East Flatbush Children's Playground",
+   1997,
+   1999,
+   1997
+  ],
+  [
+   "B405",
+   "Epiphany Playground",
+   1997,
+   1999,
+   1997
+  ],
+  [
+   "B406",
+   "Paerdegat Basin Park",
+   1998,
+   2006,
+   1998
+  ],
+  [
+   "B407",
+   "South Oxford Park",
+   1998,
+   2007,
+   1998
+  ],
+  [
+   "B408",
+   "Human Compass Garden",
+   1998,
+   null,
+   1998
+  ],
+  [
+   "B409",
+   "The Amazing Garden",
+   1998,
+   1999,
+   1998
+  ],
+  [
+   "B410",
+   "The Backyard",
+   1998,
+   1999,
+   1998
+  ],
+  [
+   "B411",
+   "Summit Street Community Garden",
+   1998,
+   1999,
+   1998
+  ],
+  [
+   "B413",
+   "Hull Street Garden",
+   1998,
+   1999,
+   1998
+  ],
+  [
+   "B414",
+   "E 4th Street Garden",
+   1998,
+   1999,
+   1998
+  ],
+  [
+   "B415",
+   "Georgia Ave Garden",
+   1998,
+   null,
+   1998
+  ],
+  [
+   "B416",
+   "TLC Sculpture Park Garden",
+   1998,
+   null,
+   1998
+  ],
+  [
+   "B417",
+   "PS 4K PARADISE GARDEN",
+   1998,
+   null,
+   1998
+  ],
+  [
+   "B418",
+   "Valentino Pier",
+   1999,
+   2000,
+   1999
+  ],
+  [
+   "B419",
+   "Sutter Ballfields",
+   1999,
+   2006,
+   1999
+  ],
+  [
+   "B420",
+   "Umoja Garden",
+   1999,
+   null,
+   1999
+  ],
+  [
+   "B421",
+   "Brooklyn Bears Carlton Av Garden",
+   1999,
+   null,
+   1999
+  ],
+  [
+   "B422",
+   "Bkln Bears Rockwell Pl Garden",
+   1999,
+   null,
+   1999
+  ],
+  [
+   "B423",
+   "Project Roots",
+   1999,
+   null,
+   1999
+  ],
+  [
+   "B424",
+   "Earth Spirit Garden",
+   1999,
+   null,
+   1999
+  ],
+  [
+   "B425",
+   "St Nicholas-olive St Garden",
+   1999,
+   null,
+   1999
+  ],
+  [
+   "B426",
+   "St Nicholas-powers St Garden",
+   1999,
+   null,
+   1999
+  ],
+  [
+   "B427",
+   "Sunshine Community Garden",
+   1999,
+   null,
+   1999
+  ],
+  [
+   "B428",
+   "Goodwin Gardens",
+   1999,
+   null,
+   1999
+  ],
+  [
+   "B429",
+   "Hope Ballfield",
+   2000,
+   2002,
+   2000
+  ],
+  [
+   "B430",
+   "Lewis Playground",
+   2000,
+   2013,
+   2000
+  ],
+  [
+   "B431",
+   "Brooklyn Bridge Park",
+   2001,
+   null,
+   2001
+  ],
+  [
+   "B432",
+   "American Veterans Memorial Pier",
+   2001,
+   2009,
+   2001
+  ],
+  [
+   "B433",
+   "Hendrick I. Lott House",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B434",
+   "Old Gravesend Cemetery",
+   2003,
+   null,
+   2003
+  ],
+  [
+   "B435",
+   "Tilyou Playground",
+   2020,
+   null,
+   2020
+  ],
+  [
+   "B436",
+   "Gethsemane Garden",
+   2004,
+   null,
+   2004
+  ],
+  [
+   "B438",
+   "700 Decatur St Block Association",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B439",
+   "All People's Church of the Apostolic Faith Community Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B440",
+   "Amboy Neighborhood Center",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B441",
+   "American Heart",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B442",
+   "Ps 149 Artsy Bloom Community Garden",
+   2004,
+   null,
+   2004
+  ],
+  [
+   "B443",
+   "Atkins Gardeners",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B444",
+   "Berry Street Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B445",
+   "Ten Eyck Houses Garden",
+   2006,
+   null,
+   2006
+  ],
+  [
+   "B446",
+   "Big Red Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B447",
+   "Causa Festival Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B448",
+   "Cedar Tree Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B449",
+   "New Vision Garden",
+   2006,
+   null,
+   2006
+  ],
+  [
+   "B450",
+   "Clara's Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B451",
+   "Clifton Pl Memorial Park and Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B452",
+   "Concerned Residents of Barbey Street",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B453",
+   "Concerned Residents of Montauk Avenue",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B454",
+   "Cooper St Block Buster Bl Association",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B455",
+   "Crystal Wells Block Association",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B456",
+   "Walt L Shemal Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B458",
+   "East End Community Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B459",
+   "Eastern Parkway Coalition",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B460",
+   "Elton St Block Association",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B461",
+   "Euclid Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B462",
+   "Family Community Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B463",
+   "Fantasy Garden",
+   2003,
+   null,
+   2003
+  ],
+  [
+   "B464",
+   "Farmers Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B465",
+   "First Quincy St Block Association",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B466",
+   "First Temple Of David",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B467",
+   "Floral Vineyard",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B468",
+   "Escape To Nature",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B469",
+   "Good Shepherds Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B470",
+   "Granite St Block Association",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B471",
+   "Green Gems",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B472",
+   "Greene Av United Neighbors Association *",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B473",
+   "Hancock T and T",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B474",
+   "Hart to Hart",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B475",
+   "Herbal Garden of East NY",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B476",
+   "Sh'ma Yisrael",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B477",
+   "Jerome Gardens",
+   2004,
+   null,
+   2004
+  ],
+  [
+   "B478",
+   "Jerry and The Senior Gents",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B479",
+   "Lefferts Pl Block Association",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B480",
+   "Lincoln Rd Block Association",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B481",
+   "Madison Square Garden Association",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B482",
+   "Madison Street Block Association",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B483",
+   "Manley's Pl",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B484",
+   "Gregory's Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B485",
+   "Ps 53",
+   2004,
+   null,
+   2004
+  ],
+  [
+   "B486",
+   "Green Valley Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B487",
+   "Preston Community Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B488",
+   "Red Gate Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B489",
+   "Red Shed Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B490",
+   "Santos White Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B491",
+   "Shield Of Faith",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B492",
+   "St John Cantius Parish",
+   2003,
+   null,
+   2003
+  ],
+  [
+   "B493",
+   "Upon This Rock Comm Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B494",
+   "Vernon Tandt Block Association",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B495",
+   "Vernon/throop Av Block Association",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B496",
+   "Victory Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B498",
+   "Louis Pl Friends",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B499",
+   "Madison Community Greenthumb",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B500",
+   "Patrick Van Doren Pocket Park",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B501",
+   "St Mark's Block Association",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B502",
+   "Shiloh Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B503",
+   "Stars Of Hope",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B504",
+   "Ponderosa Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B505",
+   "Sterling Community Group",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B506",
+   "Prophecy Garden",
+   2005,
+   null,
+   2005
+  ],
+  [
+   "B507",
+   "A Better Community Garden",
+   2005,
+   null,
+   2005
+  ],
+  [
+   "B508",
+   "Vernon Cases Community Garden",
+   2005,
+   null,
+   2005
+  ],
+  [
+   "B509",
+   "Jordan Magic Garden",
+   2006,
+   null,
+   2006
+  ],
+  [
+   "B510",
+   "Marcus Garvey Tenant's Assoc. Garden",
+   2005,
+   null,
+   2005
+  ],
+  [
+   "B511",
+   "Jes Good Rewards Childeren's Garden",
+   2005,
+   null,
+   2005
+  ],
+  [
+   "B512",
+   "Hoparkinson R&L Block Association Garden",
+   2005,
+   null,
+   2005
+  ],
+  [
+   "B513",
+   "United Community Centers Youth Farm",
+   2005,
+   null,
+   2005
+  ],
+  [
+   "B514",
+   "Nehemiah Ten Garden",
+   2005,
+   null,
+   2005
+  ],
+  [
+   "B515",
+   "United Community Center",
+   2005,
+   null,
+   2005
+  ],
+  [
+   "B516",
+   "Powell Street Livonia Garden",
+   2005,
+   null,
+   2005
+  ],
+  [
+   "B517",
+   "Phoenix Community Garden",
+   2006,
+   null,
+   2006
+  ],
+  [
+   "B518",
+   "Victory Garden's Group",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B519",
+   "Spencer St Block Association",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B521",
+   "Oriental Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B522",
+   "Jerome-Glenmore Cornerstone Community Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B523",
+   "Park",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B525",
+   "Sumpter Community Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B526",
+   "Cleveland Street Vegetable Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B527",
+   "Hands and Heart Garden",
+   2007,
+   null,
+   2007
+  ],
+  [
+   "B528",
+   "Howard Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B529",
+   "Bushwick Inlet Park",
+   2007,
+   2014,
+   2007
+  ],
+  [
+   "B530",
+   "Seasons of Vision",
+   2007,
+   null,
+   2007
+  ],
+  [
+   "B531",
+   "Garden of Plenty",
+   2007,
+   null,
+   2007
+  ],
+  [
+   "B532",
+   "F.A.R.R. Community Garden",
+   2007,
+   null,
+   2007
+  ],
+  [
+   "B533",
+   "Abib Newborn Garden",
+   2007,
+   null,
+   2007
+  ],
+  [
+   "B535",
+   "400 Montauk Av Block Assn",
+   2003,
+   null,
+   2003
+  ],
+  [
+   "B536",
+   "North 5th Street Pier and Park",
+   2008,
+   2013,
+   2008
+  ],
+  [
+   "B537",
+   "Park",
+   2010,
+   2002,
+   2010
+  ],
+  [
+   "B538",
+   "Welcome Home Garden",
+   2010,
+   null,
+   2010
+  ],
+  [
+   "B540",
+   "Neighborhood Community Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B541",
+   "Berriman Playground",
+   2012,
+   2019,
+   2012
+  ],
+  [
+   "B543",
+   "East New York Farms Garden",
+   2012,
+   null,
+   2012
+  ],
+  [
+   "B544",
+   "100 Quincy Street Community Garden",
+   2012,
+   null,
+   2012
+  ],
+  [
+   "B545",
+   "Oko Farms Aquaponics Education Garden",
+   2012,
+   null,
+   2012
+  ],
+  [
+   "B546",
+   "The Feeding Tree",
+   2013,
+   null,
+   2013
+  ],
+  [
+   "B547",
+   "Park",
+   2013,
+   null,
+   2013
+  ],
+  [
+   "B548",
+   "Park",
+   2013,
+   2026,
+   2013
+  ],
+  [
+   "B549",
+   "Whole Neighborhood Garden",
+   2013,
+   null,
+   2013
+  ],
+  [
+   "B550",
+   "Keap Fourth Community Garden",
+   2013,
+   null,
+   2013
+  ],
+  [
+   "B551",
+   "Vinegar Hill Community Garden",
+   2013,
+   null,
+   2013
+  ],
+  [
+   "B552",
+   "Grand Street Community Garden",
+   2014,
+   null,
+   2014
+  ],
+  [
+   "B553",
+   "61 Franklin Street Garden",
+   2014,
+   null,
+   2014
+  ],
+  [
+   "B554",
+   "Brownsville Green",
+   2014,
+   null,
+   2014
+  ],
+  [
+   "B555",
+   "Beaver Noll Park",
+   2014,
+   2021,
+   2014
+  ],
+  [
+   "B556",
+   "Know Waste Lands",
+   2014,
+   null,
+   2014
+  ],
+  [
+   "B558",
+   "Linwood Street Garden (Pagan's Garden)",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B559",
+   "South Brooklyn Children's Garden",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B560",
+   "Pirate's Cove Garden",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B561",
+   "Saratoga Farm",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B562",
+   "Surfside Multi-Cultural Garden Coalition",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B563",
+   "Student Farm Project",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B564",
+   "Positive Seeds of Life Garden",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B565",
+   "Isabahlia Community Garden",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B566",
+   "Brownsville Community Farm",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B567",
+   "Her-King Alagantic Block Association Garden",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B568",
+   "Ashford Street Abundant Garden",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B569",
+   "Chestnut Street Garden",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B570",
+   "Dolly's Park",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B571",
+   "East 43rd Street Community Garden",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B572",
+   "Hattie Carthan Herban Farm",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B573",
+   "Patchen Community Square Garden",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B574",
+   "Halsey Ralph & Howard Community Garden",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B575",
+   "Halsey Garden",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B576",
+   "Tranquility Farm (Willoughby Ave. Garden)",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B577",
+   "EL Garden",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B578",
+   "Saratoga Blake Garden",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B579",
+   "Imani II Community Garden",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B580",
+   "Java Street Community Garden",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B581",
+   "Warwick Street Greenery Glow Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B582",
+   "Brooklyn's Finest Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "B583",
+   "Hooper Grove",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B584",
+   "Moffat Garden",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B585",
+   "Prospect Plaza Park",
+   2019,
+   2021,
+   2019
+  ],
+  [
+   "B586",
+   "Garden",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B587",
+   "Park",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "B588",
+   "Greenpoint Public Park",
+   2022,
+   2023,
+   2022
+  ],
+  [
+   "B589",
+   "Box Street Park",
+   2023,
+   null,
+   2023
+  ],
+  [
+   "B592",
+   "Betty Carter Park",
+   2018,
+   2021,
+   2018
+  ],
+  [
+   "B593",
+   "Bed-Stuy Farm",
+   2018,
+   null,
+   2018
+  ],
+  [
+   "B594",
+   "Maple Street Community Garden",
+   2018,
+   null,
+   2018
+  ],
+  [
+   "B595",
+   "Greenpoint Landing",
+   2018,
+   2020,
+   2018
+  ],
+  [
+   "B596",
+   "Flatbush African Burial Ground",
+   2022,
+   null,
+   2022
+  ],
+  [
+   "B597",
+   "Kingsborough Houses Bergen Playground",
+   2025,
+   2026,
+   2025
+  ],
+  [
+   "B598",
+   "West 23rd St. Garden",
+   2022,
+   null,
+   2022
+  ],
+  [
+   "B599",
+   "Kingsborough Houses Pacific Playground",
+   2025,
+   2026,
+   2025
+  ],
+  [
+   "B600",
+   "Garden",
+   2023,
+   null,
+   2023
+  ],
+  [
+   "B601",
+   "MHBA Living Laboratory",
+   2024,
+   null,
+   2024
+  ],
+  [
+   "B602",
+   "Park",
+   2003,
+   2025,
+   2003
+  ],
+  [
+   "B603",
+   "Jerzee Triangle",
+   0,
+   2025,
+   2025
+  ],
+  [
+   "B604",
+   "Park",
+   0,
+   2025,
+   2025
+  ],
+  [
+   "B605",
+   "Ascenzi Square",
+   0,
+   2025,
+   2025
+  ],
+  [
+   "B606",
+   "Fowler Square",
+   0,
+   2025,
+   2025
+  ],
+  [
+   "B607",
+   "Park",
+   2024,
+   null,
+   2024
+  ],
+  [
+   "B608",
+   "St. Mark's Playground",
+   2026,
+   2017,
+   2017
+  ],
+  [
+   "B609",
+   "Park",
+   2026,
+   null,
+   2026
+  ],
+  [
+   "B610",
+   "Park",
+   0,
+   null,
+   2026
+  ],
+  [
+   "M001",
+   "Abingdon Square",
+   1831,
+   1999,
+   1831
+  ],
+  [
+   "M002",
+   "Ahearn Park",
+   1825,
+   2000,
+   1825
+  ],
+  [
+   "M003",
+   "Annunciation Playground",
+   1888,
+   2000,
+   1888
+  ],
+  [
+   "M004",
+   "Allen Street Malls",
+   1930,
+   2000,
+   1930
+  ],
+  [
+   "M005",
+   "The Battery",
+   1870,
+   null,
+   1947
+  ],
+  [
+   "M006",
+   "Tribeca Park",
+   1810,
+   2000,
+   1810
+  ],
+  [
+   "M007",
+   "Bowling Green",
+   1686,
+   2000,
+   1733
+  ],
+  [
+   "M008",
+   "Bryant Park",
+   1869,
+   2004,
+   1869
+  ],
+  [
+   "M009",
+   "Bennett Park",
+   1925,
+   1999,
+   1925
+  ],
+  [
+   "M010",
+   "Central Park",
+   1856,
+   null,
+   1853
+  ],
+  [
+   "M011",
+   "Chelsea Park",
+   1906,
+   1999,
+   1906
+  ],
+  [
+   "M012",
+   "Christopher Park",
+   1837,
+   1999,
+   1837
+  ],
+  [
+   "M013",
+   "City Hall Park",
+   1867,
+   2001,
+   1947
+  ],
+  [
+   "M014",
+   "Jackie Robinson Park",
+   1899,
+   2002,
+   1899
+  ],
+  [
+   "M015",
+   "Columbus Park",
+   1894,
+   1999,
+   1894
+  ],
+  [
+   "M016",
+   "Cooper Triangle",
+   1828,
+   1999,
+   1828
+  ],
+  [
+   "M017",
+   "Corlears Hook Park",
+   1893,
+   1999,
+   1893
+  ],
+  [
+   "M018",
+   "Carmansville Playground",
+   1839,
+   1999,
+   1839
+  ],
+  [
+   "M019",
+   "Coleman Playground",
+   1907,
+   1999,
+   1907
+  ],
+  [
+   "M020",
+   "Dante Park",
+   1870,
+   1999,
+   1870
+  ],
+  [
+   "M021",
+   "A Philip Randolph Square",
+   1896,
+   1999,
+   1896
+  ],
+  [
+   "M022",
+   "De Witt Clinton Park",
+   1901,
+   1999,
+   1901
+  ],
+  [
+   "M023",
+   "Donnellan Square",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "M024",
+   "Dorrance Brooks Square",
+   1913,
+   1999,
+   1913
+  ],
+  [
+   "M025",
+   "Duane Park",
+   1797,
+   1999,
+   1797
+  ],
+  [
+   "M026",
+   "Dyckman House Museum",
+   1916,
+   null,
+   1916
+  ],
+  [
+   "M027",
+   "Downing Street Playground",
+   1924,
+   1999,
+   1924
+  ],
+  [
+   "M028",
+   "Fort Washington Park",
+   1896,
+   2019,
+   1896
+  ],
+  [
+   "M029",
+   "Fort Tryon Park",
+   1931,
+   null,
+   1931
+  ],
+  [
+   "M030",
+   "Thomas Paine Park",
+   1930,
+   1999,
+   1930
+  ],
+  [
+   "M031",
+   "Amelia Gorman Park",
+   1930,
+   2000,
+   1930
+  ],
+  [
+   "M032",
+   "Greeley Square Park",
+   1846,
+   2007,
+   1846
+  ],
+  [
+   "M033",
+   "Hamilton Fish Park",
+   1897,
+   1999,
+   1897
+  ],
+  [
+   "M034",
+   "Hancock Park",
+   1870,
+   1999,
+   1870
+  ],
+  [
+   "M035",
+   "Brigadier General Charles Young Triangle",
+   1893,
+   2000,
+   1893
+  ],
+  [
+   "M036",
+   "Herald Square",
+   1846,
+   2007,
+   1846
+  ],
+  [
+   "M037",
+   "Highbridge Park",
+   1899,
+   null,
+   1899
+  ],
+  [
+   "M038",
+   "James J Walker Park",
+   1895,
+   1999,
+   1895
+  ],
+  [
+   "M039",
+   "Harlem River Park",
+   1899,
+   2019,
+   1899
+  ],
+  [
+   "M040",
+   "Johnny Hartman Square",
+   1912,
+   1999,
+   1912
+  ],
+  [
+   "M041",
+   "Alexander Hamilton Playground",
+   1923,
+   1999,
+   1923
+  ],
+  [
+   "M042",
+   "Inwood Hill Park",
+   1915,
+   null,
+   1915
+  ],
+  [
+   "M043",
+   "Isham Park",
+   1911,
+   null,
+   1911
+  ],
+  [
+   "M044",
+   "Jackson Square",
+   1876,
+   1999,
+   1876
+  ],
+  [
+   "M045",
+   "John Jay Park",
+   1902,
+   2000,
+   1902
+  ],
+  [
+   "M046",
+   "Vietnam Veterans Plaza",
+   1884,
+   2007,
+   1884
+  ],
+  [
+   "M047",
+   "Thomas Jefferson Park",
+   1897,
+   2001,
+   1897
+  ],
+  [
+   "M048",
+   "Joan Of Arc Park",
+   1972,
+   2000,
+   1972
+  ],
+  [
+   "M051",
+   "Richard Tucker Park",
+   1872,
+   1999,
+   1872
+  ],
+  [
+   "M052",
+   "Madison Square Park",
+   1847,
+   2002,
+   1847
+  ],
+  [
+   "M053",
+   "Theodore Roosevelt Park",
+   1839,
+   2000,
+   1839
+  ],
+  [
+   "M054",
+   "Mitchel Square",
+   1908,
+   1999,
+   1908
+  ],
+  [
+   "M055",
+   "Montefiore Square",
+   1906,
+   1999,
+   1906
+  ],
+  [
+   "M056",
+   "Morningside Park",
+   1870,
+   null,
+   1870
+  ],
+  [
+   "M058",
+   "Marcus Garvey Park",
+   1839,
+   null,
+   1839
+  ],
+  [
+   "M059",
+   "Murphy Brothers Playground",
+   1903,
+   1999,
+   1903
+  ],
+  [
+   "M060A",
+   "Park Avenue Malls",
+   1888,
+   null,
+   1888
+  ],
+  [
+   "M060B",
+   "Park Avenue Malls",
+   1851,
+   2006,
+   1851
+  ],
+  [
+   "M060C",
+   "Park Avenue Malls",
+   1890,
+   2006,
+   1890
+  ],
+  [
+   "M061",
+   "Plaza Lafayette",
+   1918,
+   1999,
+   1918
+  ],
+  [
+   "M062",
+   "Grand Army Plaza",
+   1870,
+   null,
+   1870
+  ],
+  [
+   "M063",
+   "Gertrude Ederle Recreation Center",
+   1906,
+   2017,
+   1906
+  ],
+  [
+   "M064",
+   "Lillian D Wald Playground",
+   1931,
+   1999,
+   1931
+  ],
+  [
+   "M065",
+   "Luther Gulick Park",
+   1931,
+   2000,
+   1931
+  ],
+  [
+   "M066",
+   "Dr. Gertrude B. Kelly Playground",
+   1933,
+   1999,
+   1933
+  ],
+  [
+   "M067",
+   "Sophie Irene Loeb",
+   1924,
+   1999,
+   1924
+  ],
+  [
+   "M069",
+   "Vesuvio Playground",
+   1929,
+   1999,
+   1929
+  ],
+  [
+   "M070",
+   "Queensboro Oval",
+   1909,
+   2006,
+   1909
+  ],
+  [
+   "M071",
+   "Riverside Park",
+   1876,
+   null,
+   1876
+  ],
+  [
+   "M072",
+   "Riverside Park",
+   1900,
+   null,
+   1900
+  ],
+  [
+   "M073",
+   "Roger Morris Park",
+   1903,
+   null,
+   1903
+  ],
+  [
+   "M076",
+   "St. Vartan Park",
+   1903,
+   1999,
+   1903
+  ],
+  [
+   "M077",
+   "St. Nicholas Park",
+   1909,
+   null,
+   1909
+  ],
+  [
+   "M079",
+   "St. Catherine's Park",
+   1914,
+   1999,
+   1914
+  ],
+  [
+   "M080",
+   "Schiff Mall",
+   1911,
+   2000,
+   1911
+  ],
+  [
+   "M081",
+   "Carl Schurz Park",
+   1876,
+   null,
+   1876
+  ],
+  [
+   "M082",
+   "Seward Park",
+   1897,
+   1999,
+   1897
+  ],
+  [
+   "M083",
+   "Sherman Square",
+   1849,
+   1999,
+   1849
+  ],
+  [
+   "M085",
+   "Straus Park",
+   1895,
+   1999,
+   1895
+  ],
+  [
+   "M086",
+   "Stuyvesant Square",
+   1836,
+   2000,
+   1836
+  ],
+  [
+   "M087",
+   "Sakura Park",
+   1896,
+   1999,
+   1896
+  ],
+  [
+   "M088",
+   "Tompkins Square Park",
+   1834,
+   2000,
+   1834
+  ],
+  [
+   "M089",
+   "Union Square Park",
+   1833,
+   2013,
+   1833
+  ],
+  [
+   "M090",
+   "Lafayette Square",
+   1870,
+   1999,
+   1870
+  ],
+  [
+   "M091",
+   "Bennett Rest",
+   1911,
+   2000,
+   1911
+  ],
+  [
+   "M092A",
+   "Haven Avenue",
+   1917,
+   null,
+   1917
+  ],
+  [
+   "M092B",
+   "Park",
+   1917,
+   null,
+   1917
+  ],
+  [
+   "M093",
+   "Father Duffy Square",
+   1934,
+   2000,
+   1934
+  ],
+  [
+   "M094",
+   "Broadway Malls",
+   1908,
+   null,
+   1908
+  ],
+  [
+   "M094A",
+   "Broadway Malls",
+   1908,
+   null,
+   1908
+  ],
+  [
+   "M095",
+   "Broadway Malls",
+   1908,
+   null,
+   1908
+  ],
+  [
+   "M095A",
+   "Broadway Malls",
+   1908,
+   null,
+   1908
+  ],
+  [
+   "M096",
+   "Adam Clayton Powell Jr. Malls",
+   1911,
+   2007,
+   1911
+  ],
+  [
+   "M097",
+   "Verdi Square",
+   1887,
+   1999,
+   1887
+  ],
+  [
+   "M098",
+   "Washington Square Park",
+   1827,
+   null,
+   1827
+  ],
+  [
+   "M099",
+   "J. Hood Wright Park",
+   1925,
+   2000,
+   1925
+  ],
+  [
+   "M101",
+   "Worth Square",
+   1847,
+   1999,
+   1847
+  ],
+  [
+   "M103",
+   "Tony Dapolito Recreation Center",
+   1938,
+   null,
+   1938
+  ],
+  [
+   "M104",
+   "Randall's Island Park",
+   1835,
+   2020,
+   1835
+  ],
+  [
+   "M105",
+   "Sara D. Roosevelt Park",
+   1934,
+   2002,
+   1934
+  ],
+  [
+   "M107",
+   "Wards Island Park",
+   1938,
+   null,
+   1938
+  ],
+  [
+   "M108A",
+   "Louis Cuvillier Park",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "M108B",
+   "Park",
+   1934,
+   2006,
+   1934
+  ],
+  [
+   "M108F",
+   "Triboro Plaza",
+   1933,
+   1999,
+   1933
+  ],
+  [
+   "M108G",
+   "Playground 103 CIII",
+   1939,
+   2000,
+   1939
+  ],
+  [
+   "M108H",
+   "Park",
+   1935,
+   2004,
+   1935
+  ],
+  [
+   "M108J",
+   "Park",
+   1942,
+   2007,
+   1942
+  ],
+  [
+   "M108N",
+   "Peter Detmold Park",
+   1947,
+   1999,
+   1947
+  ],
+  [
+   "M108P",
+   "Sutton Parks",
+   0,
+   null,
+   1938
+  ],
+  [
+   "M108Q",
+   "Twenty-Four Sycamores Park",
+   1943,
+   1999,
+   1943
+  ],
+  [
+   "M108Q1",
+   "Andrew Haswell Green Park",
+   2007,
+   null,
+   2007
+  ],
+  [
+   "M108R",
+   "Sutton Place Park",
+   1995,
+   2007,
+   1995
+  ],
+  [
+   "M108T",
+   "East River Walk",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "M108T01",
+   "East River Esplanade",
+   0,
+   2000,
+   2000
+  ],
+  [
+   "M110",
+   "William McCray Playground",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "M111",
+   "James Weldon Johnson Playground",
+   1929,
+   1999,
+   1929
+  ],
+  [
+   "M113",
+   "Joseph C. Sauer Park",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "M113A",
+   "Children's Garden",
+   1992,
+   null,
+   1992
+  ],
+  [
+   "M116",
+   "ABC Playground",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "M120A",
+   "William F. Passannante Ballfield",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "M120B",
+   "Playground of the Americas",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "M122",
+   "Captain Jacob Joseph Playground",
+   1961,
+   1999,
+   1961
+  ],
+  [
+   "M123",
+   "Peretz Square",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "M124",
+   "First Park",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "M125A",
+   "Minetta Green",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "M125B",
+   "Minetta Playground",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "M125C",
+   "West 4th Street Courts",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "M125D",
+   "Minetta Triangle",
+   1945,
+   1999,
+   1945
+  ],
+  [
+   "M125E",
+   "Charlton Plaza",
+   1965,
+   2000,
+   1965
+  ],
+  [
+   "M127",
+   "Bushman Steps",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "M130",
+   "Constance Baker Motley Recreation Center",
+   1915,
+   null,
+   1915
+  ],
+  [
+   "M131",
+   "Hansborough Recreation Center",
+   1925,
+   null,
+   1925
+  ],
+  [
+   "M132",
+   "Little Flower Playground",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "M138",
+   "Bill Bojangles Robinson Playground",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "M140",
+   "Recreational Area",
+   1938,
+   null,
+   1938
+  ],
+  [
+   "M141",
+   "Percy E. Sutton Playground",
+   1893,
+   1999,
+   1893
+  ],
+  [
+   "M144",
+   "John V. Lindsay East River Park",
+   1939,
+   null,
+   1939
+  ],
+  [
+   "M145",
+   "Albert Capsouto Park",
+   2003,
+   2011,
+   2003
+  ],
+  [
+   "M148",
+   "White Playground",
+   1936,
+   2000,
+   1936
+  ],
+  [
+   "M154",
+   "Mathews-Palmer Playground",
+   1937,
+   1999,
+   1937
+  ],
+  [
+   "M155",
+   "Courtney Callender Playground",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "M156",
+   "McKenna Square",
+   1937,
+   1999,
+   1937
+  ],
+  [
+   "M158",
+   "Robert Moses Playground",
+   1937,
+   2000,
+   1937
+  ],
+  [
+   "M159",
+   "Frederick Johnson Playground",
+   1937,
+   1999,
+   1937
+  ],
+  [
+   "M160",
+   "Fred Samuel Playground",
+   1937,
+   1999,
+   1937
+  ],
+  [
+   "M161",
+   "McCaffrey Playground",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "M164",
+   "Asser Levy Playground",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "M165",
+   "Baruch Playground",
+   1957,
+   2000,
+   1957
+  ],
+  [
+   "M166",
+   "Harlem Art Park",
+   1945,
+   2002,
+   1945
+  ],
+  [
+   "M167",
+   "Peck Slip",
+   1912,
+   2007,
+   1912
+  ],
+  [
+   "M169",
+   "Samuel Marx Triangle",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "M170",
+   "Petrosino Square",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "M171",
+   "Cherry Clinton Playground",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "M172",
+   "McCarthy Square",
+   1943,
+   1999,
+   1943
+  ],
+  [
+   "M177",
+   "Honey Locust Park",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "M178",
+   "Catherine Slip Malls",
+   1939,
+   2000,
+   1939
+  ],
+  [
+   "M180",
+   "Lt. Wm. Tighe Triangle",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "M182",
+   "Vladeck Park",
+   1940,
+   2007,
+   1940
+  ],
+  [
+   "M183",
+   "Peter Minuit Playground",
+   1941,
+   1999,
+   1941
+  ],
+  [
+   "M184",
+   "Samuel N. Bennerson 2nd Playground",
+   1941,
+   1999,
+   1941
+  ],
+  [
+   "M186",
+   "Brigadier General Charles Young Playground",
+   1944,
+   1999,
+   1944
+  ],
+  [
+   "M187",
+   "Marx Brothers Playground",
+   1947,
+   1999,
+   1947
+  ],
+  [
+   "M188",
+   "Abe Lebewohl Park",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "M188A",
+   "Abe Lebewohl Triangle",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "M189",
+   "Roosevelt Triangle",
+   1941,
+   1999,
+   1941
+  ],
+  [
+   "M190",
+   "Sheltering Arms Playground",
+   1945,
+   1999,
+   1945
+  ],
+  [
+   "M191",
+   "Father Demo Square",
+   0,
+   2000,
+   2000
+  ],
+  [
+   "M192",
+   "Stanley Isaacs Playground",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "M193",
+   "Abraham Lincoln Playground",
+   1944,
+   2000,
+   1944
+  ],
+  [
+   "M194",
+   "Alfred E. Smith Playground",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "M195",
+   "Sidney Hillman Playground",
+   1948,
+   2000,
+   1948
+  ],
+  [
+   "M196",
+   "Playground One",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "M198",
+   "Martin Luther King, Jr. Playground",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "M199",
+   "Monsignor Kett Playground",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "M200",
+   "Booker T. Washington Playground",
+   1943,
+   2000,
+   1943
+  ],
+  [
+   "M200A",
+   "Anibal Aviles Playground",
+   1950,
+   1999,
+   1950
+  ],
+  [
+   "M201",
+   "Wald Playground",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "M203A",
+   "Trygve Lie Plaza",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "M203B",
+   "Ralph Bunche Park",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "M203C",
+   "Dag Hammarskjold Plaza",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "M203D",
+   "Mary O'Connor Playground",
+   1950,
+   1999,
+   1950
+  ],
+  [
+   "M203E",
+   "Tudor Grove Playground",
+   1949,
+   1999,
+   1949
+  ],
+  [
+   "M204",
+   "Moore Playground",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "M205",
+   "Playground One Twenty Five CXXV",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "M206",
+   "Tanahey Playground",
+   1949,
+   1999,
+   1949
+  ],
+  [
+   "M207",
+   "Father Fagan Park",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "M208A",
+   "Alice Kornegay Triangle",
+   1947,
+   1999,
+   1947
+  ],
+  [
+   "M208B",
+   "Park",
+   1947,
+   null,
+   1947
+  ],
+  [
+   "M208C",
+   "Harlem River Park",
+   1947,
+   1999,
+   1947
+  ],
+  [
+   "M208D",
+   "Harlem River Park",
+   1947,
+   null,
+   1947
+  ],
+  [
+   "M208E",
+   "Crack Is Wack Playground",
+   1956,
+   2000,
+   1956
+  ],
+  [
+   "M208F",
+   "Harlem River Park",
+   1956,
+   1999,
+   1956
+  ],
+  [
+   "M208G",
+   "Harlem River Park",
+   1956,
+   1999,
+   1956
+  ],
+  [
+   "M209",
+   "Mill Rock Park",
+   1953,
+   null,
+   1953
+  ],
+  [
+   "M211A",
+   "St. Nicholas Playground South",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "M211B",
+   "Langston Hughes Playground",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "M212",
+   "The Queen Elizabeth II September 11th Garden",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "M213",
+   "Mae Grant Playground",
+   1951,
+   1999,
+   1951
+  ],
+  [
+   "M214",
+   "Blake Hobbs Playground",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "M215",
+   "Cherry Tree Park",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "M216",
+   "Holcombe Rucker Park",
+   1956,
+   1999,
+   1956
+  ],
+  [
+   "M217",
+   "Howard Bennett Playground",
+   1958,
+   1999,
+   1958
+  ],
+  [
+   "M218",
+   "DeSalvio Playground",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "M219",
+   "Tecumseh Playground",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "M220",
+   "Frederick Douglass Playground",
+   1962,
+   1999,
+   1962
+  ],
+  [
+   "M221",
+   "Gutenberg Playground",
+   1959,
+   2002,
+   1959
+  ],
+  [
+   "M222",
+   "Grand Canal Court",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "M223",
+   "Jacob H. Schiff Playground",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "M224",
+   "Straus Square",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "M225",
+   "Wagner Playground",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "M226",
+   "Augustus St. Gaudens Playground",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "M227",
+   "Peter's Field",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "M228",
+   "Henry M. Jackson Playground",
+   1956,
+   1999,
+   1956
+  ],
+  [
+   "M229",
+   "Happy Warrior Playground",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "M230",
+   "Poor Richard's Playground",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "M231",
+   "Damrosch Park",
+   1960,
+   2006,
+   1960
+  ],
+  [
+   "M232",
+   "Lincoln Center Plaza",
+   1960,
+   null,
+   1960
+  ],
+  [
+   "M233",
+   "Matthew P. Sapolin Playground",
+   1960,
+   2000,
+   1960
+  ],
+  [
+   "M234",
+   "Wright Brothers Playground",
+   1960,
+   2000,
+   1960
+  ],
+  [
+   "M235",
+   "Sol Lain Plgd",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "M236",
+   "Samuel Seabury Playground",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "M237",
+   "Corporal John A. Seravalli Playground",
+   1959,
+   1999,
+   1959
+  ],
+  [
+   "M238",
+   "Bloomingdale Playground",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "M239",
+   "P.S. 155 Playground",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "M240",
+   "Audubon Playground",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "M241",
+   "Nathan Straus Playground",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "M242",
+   "Collect Pond Park",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "M243",
+   "Eugene McCabe Field",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "M244",
+   "Sol Bloom Playground",
+   1959,
+   1999,
+   1959
+  ],
+  [
+   "M245",
+   "Renaissance Playground",
+   1965,
+   1999,
+   1965
+  ],
+  [
+   "M246",
+   "Kimlau Square",
+   1961,
+   1999,
+   1961
+  ],
+  [
+   "M247",
+   "St. James Triangle",
+   1961,
+   1999,
+   1961
+  ],
+  [
+   "M249",
+   "Penn South Playground",
+   1961,
+   1999,
+   1961
+  ],
+  [
+   "M251",
+   "Bleecker Playground",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "M254",
+   "Gustave Hartman Square",
+   1969,
+   1999,
+   1969
+  ],
+  [
+   "M255",
+   "James Madison Plaza",
+   1964,
+   2007,
+   1964
+  ],
+  [
+   "M256",
+   "MacArthur Playground",
+   1966,
+   1999,
+   1966
+  ],
+  [
+   "M257",
+   "Clement Clarke Moore Park",
+   1965,
+   1999,
+   1965
+  ],
+  [
+   "M258",
+   "East River Playground",
+   1962,
+   1999,
+   1962
+  ],
+  [
+   "M259",
+   "McKinley Playground",
+   1959,
+   1999,
+   1959
+  ],
+  [
+   "M260",
+   "Chelsea Recreation Center",
+   1967,
+   null,
+   1967
+  ],
+  [
+   "M263",
+   "Bellevue South Park",
+   1986,
+   1999,
+   1986
+  ],
+  [
+   "M264",
+   "Playground Eighty Nine LXXXIX",
+   1967,
+   1999,
+   1967
+  ],
+  [
+   "M265",
+   "Vincent F. Albano Jr. Playground",
+   1966,
+   1999,
+   1966
+  ],
+  [
+   "M268",
+   "El Jardin Del Paraiso Park",
+   1993,
+   1999,
+   1993
+  ],
+  [
+   "M270",
+   "Dry Dock Playground",
+   1968,
+   1999,
+   1968
+  ],
+  [
+   "M271A",
+   "Harlem RBI",
+   1969,
+   2007,
+   1969
+  ],
+  [
+   "M273",
+   "Wagner Houses Pool",
+   1969,
+   null,
+   1969
+  ],
+  [
+   "M276",
+   "The Public Theater",
+   1971,
+   2007,
+   1971
+  ],
+  [
+   "M277",
+   "Hell's Kitchen Park",
+   1973,
+   1999,
+   1973
+  ],
+  [
+   "M278",
+   "Jefferson Market Garden",
+   1974,
+   null,
+   1974
+  ],
+  [
+   "M279",
+   "Duarte Square",
+   1977,
+   1999,
+   1977
+  ],
+  [
+   "M280",
+   "Tramway Plaza",
+   1984,
+   1999,
+   1984
+  ],
+  [
+   "M281",
+   "Clinton Community Garden",
+   1984,
+   null,
+   1984
+  ],
+  [
+   "M282",
+   "Septuagesimo UNO",
+   1981,
+   1999,
+   1981
+  ],
+  [
+   "M283",
+   "Battery Park City",
+   1982,
+   null,
+   1982
+  ],
+  [
+   "M283A",
+   "Battery Park City",
+   1982,
+   2007,
+   1982
+  ],
+  [
+   "M284",
+   "Convent Garden",
+   1985,
+   1999,
+   1985
+  ],
+  [
+   "M285",
+   "Dr. Ronald E. McNair Playground",
+   1986,
+   1999,
+   1986
+  ],
+  [
+   "M286",
+   "Asphalt Green",
+   1989,
+   null,
+   1989
+  ],
+  [
+   "M287",
+   "Sheridan Square Viewing Garden",
+   1989,
+   1999,
+   1989
+  ],
+  [
+   "M288",
+   "Ramon Aponte Park",
+   1990,
+   1999,
+   1990
+  ],
+  [
+   "M289",
+   "East River Esplanade",
+   1994,
+   1999,
+   1994
+  ],
+  [
+   "M290",
+   "Pier 107 CVII",
+   1994,
+   2006,
+   1994
+  ],
+  [
+   "M291",
+   "Fishbridge Garden",
+   1996,
+   null,
+   1996
+  ],
+  [
+   "M292",
+   "Sunshine Playground",
+   1996,
+   1999,
+   1996
+  ],
+  [
+   "M293",
+   "6th St and Ave B Community Garden",
+   1996,
+   null,
+   1996
+  ],
+  [
+   "M294",
+   "Ruppert Park",
+   1997,
+   1999,
+   1997
+  ],
+  [
+   "M295",
+   "Mercer Playground",
+   2015,
+   2001,
+   1999
+  ],
+  [
+   "M296",
+   "132 St Block Association Park",
+   1997,
+   null,
+   1997
+  ],
+  [
+   "M297",
+   "Parks Council Success Garden",
+   1997,
+   null,
+   1997
+  ],
+  [
+   "M297A",
+   "Margrichante Garden",
+   1997,
+   null,
+   1997
+  ],
+  [
+   "M298",
+   "Unity Gardens",
+   1997,
+   null,
+   1997
+  ],
+  [
+   "M299",
+   "Pleasant Village Community Garden",
+   1997,
+   null,
+   1997
+  ],
+  [
+   "M300",
+   "Sherman Creek",
+   1997,
+   2007,
+   1997
+  ],
+  [
+   "M301",
+   "St. Gregory's Playground",
+   1997,
+   1999,
+   1997
+  ],
+  [
+   "M302",
+   "Detective Omar Edwards Park",
+   1997,
+   2006,
+   1997
+  ],
+  [
+   "M303",
+   "Abyssinian Tot Lot",
+   1997,
+   1999,
+   1997
+  ],
+  [
+   "M304",
+   "West 186th Street Basketball Court",
+   1997,
+   2003,
+   1997
+  ],
+  [
+   "M305",
+   "Collyer Brothers Park",
+   1998,
+   null,
+   1998
+  ],
+  [
+   "M306",
+   "W 104th Street Garden",
+   1998,
+   null,
+   1998
+  ],
+  [
+   "M307",
+   "W 87th Street Garden",
+   1998,
+   null,
+   1998
+  ],
+  [
+   "M308",
+   "Washington Market Park",
+   1999,
+   2004,
+   1999
+  ],
+  [
+   "M310",
+   "Firemen's Memorial Garden",
+   1999,
+   null,
+   1999
+  ],
+  [
+   "M311",
+   "Green Oasis and Gilbert's Garden",
+   1999,
+   null,
+   1999
+  ],
+  [
+   "M312",
+   "9th St Community Garden Park",
+   1999,
+   null,
+   1999
+  ],
+  [
+   "M313",
+   "6BC Botanical Garden",
+   1999,
+   null,
+   1999
+  ],
+  [
+   "M313A",
+   "5th St Slope Garden",
+   1999,
+   null,
+   1999
+  ],
+  [
+   "M314",
+   "Miracle Garden",
+   1999,
+   null,
+   1999
+  ],
+  [
+   "M315",
+   "The Creative Little Garden",
+   1999,
+   null,
+   1999
+  ],
+  [
+   "M316",
+   "Edward P. Bowman Park",
+   1999,
+   null,
+   1999
+  ],
+  [
+   "M317",
+   "Frank White Memorial Garden",
+   1999,
+   null,
+   1999
+  ],
+  [
+   "M318",
+   "Merchant's House Museum",
+   1999,
+   null,
+   1999
+  ],
+  [
+   "M319A",
+   "Sugar Hill Garden",
+   2001,
+   null,
+   2001
+  ],
+  [
+   "M319B",
+   "Edgecombe Park",
+   2001,
+   null,
+   2001
+  ],
+  [
+   "M320",
+   "Old Croton Aqueduct Gatehouse",
+   2005,
+   null,
+   2005
+  ],
+  [
+   "M321",
+   "Lower East Side Playground",
+   0,
+   2014,
+   2014
+  ],
+  [
+   "M322",
+   "Harris Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M323",
+   "Diamante Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M324",
+   "Earth People",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M325",
+   "La Plaza Cultural",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M325A",
+   "La Casita Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M325B",
+   "Flower Door Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M326",
+   "Liz Christy Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M327",
+   "Maggie's Magic Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M328",
+   "William B. Washington Memorial Garden",
+   2004,
+   null,
+   2004
+  ],
+  [
+   "M329",
+   "Generation X",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M330",
+   "Family Community Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M331",
+   "117th St Community Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M332",
+   "The Secret Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M333",
+   "Bradhurst Ave Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M334",
+   "Brisas Del Caribe",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M335",
+   "Clinton Community Garden (LES)",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M336",
+   "De Colores Cmty Yard and Center",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M337",
+   "Dias Y Flores",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M338",
+   "Neighbors Of Vega Baja",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M339",
+   "El Sol Brilliante Jr",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M340",
+   "Elizabeth Langley Memorial Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M341",
+   "Garden Of Love",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M342",
+   "Community Garden Association",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M343",
+   "Vamos Sembrar",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M344",
+   "Humacao Community Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M345",
+   "Kenkeleba House Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M346",
+   "Life Spire Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M347",
+   "Mobilization For Change",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M348",
+   "Morris-Jumel Ecological Education Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M349",
+   "New 123rd St Block Association Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M350",
+   "Peachtree Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M351",
+   "Joseph Daniel Wilson Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M352",
+   "Yu Suen Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M353",
+   "Riverside Park South",
+   2001,
+   null,
+   2001
+  ],
+  [
+   "M354",
+   "Orchard Alley Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M355",
+   "Robert L. Clinkscales Playground and Community Garden",
+   2004,
+   2014,
+   2004
+  ],
+  [
+   "M356",
+   "P.S. 76 Garden",
+   2004,
+   null,
+   2004
+  ],
+  [
+   "M357",
+   "Los Amigos Garden",
+   2004,
+   null,
+   2004
+  ],
+  [
+   "M358",
+   "First Street Garden",
+   2004,
+   null,
+   2004
+  ],
+  [
+   "M359",
+   "Campos Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M360",
+   "The High Line",
+   2006,
+   null,
+   2006
+  ],
+  [
+   "M361",
+   "Lower East Side Ecology Center",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M362",
+   "W 124th Street Community Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M363",
+   "Harlem Rose Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M364",
+   "Jackie Robinson Community Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M365",
+   "Our Little Green Acre Garden",
+   2005,
+   null,
+   2005
+  ],
+  [
+   "M366",
+   "Tribeca Dog Run",
+   2005,
+   2021,
+   2005
+  ],
+  [
+   "M367",
+   "Peaceful Valley Garden",
+   2007,
+   null,
+   2007
+  ],
+  [
+   "M368",
+   "West 111th St. People's Garden",
+   2006,
+   null,
+   2006
+  ],
+  [
+   "M369",
+   "Pier 42",
+   2006,
+   2024,
+   2006
+  ],
+  [
+   "M370",
+   "Sam and Sadie Koenig Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M371",
+   "Hope Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M372",
+   "Allied Productions/Le Petit Versailles",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M373",
+   "La Perla Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M374",
+   "CEP Community Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M375",
+   "Pleasant Park Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M376",
+   "West Harlem Piers",
+   2010,
+   2012,
+   2010
+  ],
+  [
+   "M377",
+   "Bradhurst Gardens Association",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M378",
+   "Pearl St Playground",
+   0,
+   2012,
+   2012
+  ],
+  [
+   "M379",
+   "Canal Park",
+   0,
+   2008,
+   2008
+  ],
+  [
+   "M380",
+   "United Block Association Garden",
+   2008,
+   null,
+   2008
+  ],
+  [
+   "M382",
+   "110th Street Block Association Garden",
+   2009,
+   null,
+   2009
+  ],
+  [
+   "M383",
+   "La Cuevita Garden",
+   2009,
+   null,
+   2009
+  ],
+  [
+   "M384",
+   "Pueblo Unido Garden",
+   2009,
+   null,
+   2009
+  ],
+  [
+   "M385",
+   "DeLury Square",
+   2009,
+   2012,
+   2009
+  ],
+  [
+   "M386",
+   "Imagination Playground",
+   2010,
+   2012,
+   2010
+  ],
+  [
+   "M387",
+   "TRUCE Garden",
+   2010,
+   null,
+   2010
+  ],
+  [
+   "M388",
+   "Carolina Garden",
+   2011,
+   null,
+   2011
+  ],
+  [
+   "M389",
+   "St. Mark's Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M390",
+   "Jane Street Garden",
+   2012,
+   null,
+   2012
+  ],
+  [
+   "M392",
+   "El Gallo Garden",
+   2012,
+   null,
+   2012
+  ],
+  [
+   "M393",
+   "Oasis Garden",
+   2012,
+   null,
+   2012
+  ],
+  [
+   "M394",
+   "St. Nicholas Miracle Garden",
+   2013,
+   null,
+   2013
+  ],
+  [
+   "M395",
+   "Fiorello La Guardia Park",
+   2015,
+   2014,
+   2010
+  ],
+  [
+   "M396",
+   "Children's Magical Garden",
+   2013,
+   null,
+   2013
+  ],
+  [
+   "M397",
+   "11 BC Serenity Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M398",
+   "Dorothy K. McGowan Memorial Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "M399",
+   "Bella Abzug Park",
+   2015,
+   2020,
+   2015
+  ],
+  [
+   "M400",
+   "Luigi's Garden of Love",
+   2014,
+   null,
+   2014
+  ],
+  [
+   "M401",
+   "Lydia's Magic Garden (El Girasol Magic Garden)",
+   2015,
+   null,
+   2015
+  ],
+  [
+   "M402",
+   "Chelsea Green",
+   2015,
+   2019,
+   2015
+  ],
+  [
+   "M403",
+   "Walter Miller III Memorial Garden (La Casa Frela)",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "M404",
+   "NYC AIDS Memorial Park at St. Vincent\u2019s Triangle",
+   2017,
+   2017,
+   2017
+  ],
+  [
+   "M405",
+   "Electric Ladybug Garden",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "M406",
+   "Harlem Grown 134th Street Green House",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "M407",
+   "Harlem Valley Garden",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "M408",
+   "Siempre Verde Garden",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "M409",
+   "Harlem Grown 127th Street Learning Annex",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "M410",
+   "Sage Garden",
+   2018,
+   null,
+   2018
+  ],
+  [
+   "M411",
+   "Plaza",
+   2017,
+   null,
+   2017
+  ],
+  [
+   "M413",
+   "Rapkin-Gayle Plaza",
+   2017,
+   2023,
+   2017
+  ],
+  [
+   "M414",
+   "Manuel Plaza",
+   2017,
+   2023,
+   2017
+  ],
+  [
+   "M415",
+   "Lorraine Hansberry Plaza",
+   2017,
+   null,
+   2017
+  ],
+  [
+   "M416",
+   "Park",
+   0,
+   null,
+   2026
+  ],
+  [
+   "M417",
+   "Diversity Edible Farm",
+   2023,
+   null,
+   2023
+  ],
+  [
+   "M418",
+   "Mission Garden",
+   2023,
+   null,
+   2023
+  ],
+  [
+   "M419",
+   "Villa Santruce",
+   2023,
+   null,
+   2023
+  ],
+  [
+   "M420",
+   "Sugar Hill Hope Garden",
+   2021,
+   null,
+   2021
+  ],
+  [
+   "M421",
+   "Park",
+   2025,
+   2026,
+   2025
+  ],
+  [
+   "Q001",
+   "Alley Pond Park",
+   1934,
+   null,
+   1934
+  ],
+  [
+   "Q001A",
+   "Alley Athletic Playground",
+   1929,
+   null,
+   1929
+  ],
+  [
+   "Q002",
+   "Grover Cleveland Playground",
+   1923,
+   1999,
+   1923
+  ],
+  [
+   "Q003",
+   "Ashmead Park",
+   1898,
+   1999,
+   1898
+  ],
+  [
+   "Q004",
+   "Astoria Park",
+   1913,
+   null,
+   1913
+  ],
+  [
+   "Q004A",
+   "Ralph Demarco Park",
+   1969,
+   2002,
+   1969
+  ],
+  [
+   "Q005",
+   "Baisley Pond Park",
+   1914,
+   null,
+   1914
+  ],
+  [
+   "Q006",
+   "Bowne Park",
+   1925,
+   2002,
+   1925
+  ],
+  [
+   "Q007",
+   "Bayswater Park",
+   1931,
+   2001,
+   1931
+  ],
+  [
+   "Q008",
+   "Brookville Park",
+   1942,
+   null,
+   1942
+  ],
+  [
+   "Q009",
+   "Hermon A. MacNeil Park",
+   0,
+   null,
+   1930
+  ],
+  [
+   "Q010",
+   "Clearview Park Golf Course",
+   0,
+   null,
+   1933
+  ],
+  [
+   "Q010A",
+   "Little Bay Park",
+   1950,
+   null,
+   1950
+  ],
+  [
+   "Q011",
+   "Poppenhusen Playground",
+   1898,
+   1999,
+   1898
+  ],
+  [
+   "Q012",
+   "Crocheron Park",
+   1924,
+   null,
+   1924
+  ],
+  [
+   "Q012B",
+   "John Golden Park",
+   1954,
+   2000,
+   1954
+  ],
+  [
+   "Q013",
+   "Veterans Grove",
+   1928,
+   2000,
+   1928
+  ],
+  [
+   "Q014",
+   "Astoria Heights Playground",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "Q015",
+   "Forest Park",
+   1895,
+   null,
+   1895
+  ],
+  [
+   "Q017",
+   "The Olde Towne of Flushing Burial Ground",
+   1914,
+   2000,
+   1914
+  ],
+  [
+   "Q018",
+   "Gordon Triangle",
+   1912,
+   1999,
+   1912
+  ],
+  [
+   "Q019",
+   "Garlinge Triangle",
+   1922,
+   2000,
+   1922
+  ],
+  [
+   "Q020",
+   "Highland Park",
+   1867,
+   null,
+   1867
+  ],
+  [
+   "Q021",
+   "Cunningham Park",
+   1927,
+   null,
+   1927
+  ],
+  [
+   "Q021B",
+   "McLaughlin Playground",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q021C",
+   "Seven Gables Playground",
+   1930,
+   1999,
+   1930
+  ],
+  [
+   "Q022",
+   "Margaret I. Carman Green - Weeping Beech",
+   1925,
+   1999,
+   1925
+  ],
+  [
+   "Q023",
+   "Rufus King Park",
+   1897,
+   2001,
+   1897
+  ],
+  [
+   "Q024",
+   "Kissena Park",
+   1924,
+   null,
+   1924
+  ],
+  [
+   "Q025",
+   "Major Mark Park",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q026",
+   "Park Of The Americas",
+   1898,
+   1999,
+   1898
+  ],
+  [
+   "Q027",
+   "Laurelton Parkway",
+   0,
+   null,
+   1941
+  ],
+  [
+   "Q028",
+   "Beach Channel Park",
+   1930,
+   2001,
+   1930
+  ],
+  [
+   "Q028A",
+   "Tribute Park",
+   1930,
+   2009,
+   1930
+  ],
+  [
+   "Q029",
+   "William F Moore Park",
+   1924,
+   2000,
+   1924
+  ],
+  [
+   "Q030",
+   "Midland Malls",
+   1933,
+   2000,
+   1933
+  ],
+  [
+   "Q031",
+   "Lawrence Virgilio Playground",
+   1936,
+   2000,
+   1936
+  ],
+  [
+   "Q031A",
+   "Doughboy Park",
+   1957,
+   2000,
+   1957
+  ],
+  [
+   "Q032",
+   "McKenna Triangle",
+   1874,
+   1999,
+   1874
+  ],
+  [
+   "Q033",
+   "Mall Eighteen",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q034",
+   "Sabba Park",
+   1933,
+   1999,
+   1933
+  ],
+  [
+   "Q035",
+   "Mall Thirty Four XXXIV",
+   1927,
+   2000,
+   1927
+  ],
+  [
+   "Q036A",
+   "Rafferty Triangle",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q037",
+   "Neponsit Mall",
+   1922,
+   1999,
+   1922
+  ],
+  [
+   "Q038",
+   "Benninger Playground",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "Q040",
+   "Elmjack Mall",
+   1923,
+   1999,
+   1923
+  ],
+  [
+   "Q041",
+   "Newtown Playground",
+   1917,
+   2000,
+   1917
+  ],
+  [
+   "Q042",
+   "Poppenhusen Park",
+   0,
+   2000,
+   2000
+  ],
+  [
+   "Q043",
+   "Proctor-Hopson Circle",
+   1924,
+   2000,
+   1924
+  ],
+  [
+   "Q044",
+   "L/CPL Thomas P. Noonan Jr. Playground",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q045",
+   "Andrews Grove",
+   1900,
+   1999,
+   1900
+  ],
+  [
+   "Q046",
+   "Josephine Caminiti Playground",
+   1930,
+   1999,
+   1930
+  ],
+  [
+   "Q047",
+   "Queens Village Veterans Plaza",
+   1932,
+   1999,
+   1932
+  ],
+  [
+   "Q048",
+   "Rainey Park",
+   0,
+   2000,
+   1910
+  ],
+  [
+   "Q050",
+   "Rockaway Beach",
+   1922,
+   null,
+   1922
+  ],
+  [
+   "Q051",
+   "Archie Spigner Park",
+   1914,
+   2001,
+   1914
+  ],
+  [
+   "Q052",
+   "Captain Tilly Park",
+   1908,
+   2002,
+   1908
+  ],
+  [
+   "Q053",
+   "Equity Playground",
+   1941,
+   1999,
+   1941
+  ],
+  [
+   "Q055",
+   "Veteran's Square",
+   1922,
+   2000,
+   1922
+  ],
+  [
+   "Q056",
+   "Clemens Triangle",
+   1919,
+   2000,
+   1919
+  ],
+  [
+   "Q057",
+   "Sohncke Square",
+   1922,
+   1999,
+   1922
+  ],
+  [
+   "Q058",
+   "Dunningham Triangle",
+   1924,
+   1999,
+   1924
+  ],
+  [
+   "Q059",
+   "Catharine Turner Richardson Park",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q060",
+   "Nine Heroes Plaza",
+   1924,
+   1999,
+   1924
+  ],
+  [
+   "Q061",
+   "Steinmann Triangle",
+   1927,
+   1999,
+   1927
+  ],
+  [
+   "Q062",
+   "Fleetwood Triangle",
+   1920,
+   1999,
+   1920
+  ],
+  [
+   "Q063",
+   "Luke J. Lang Square",
+   1916,
+   1999,
+   1916
+  ],
+  [
+   "Q065",
+   "John Vincent Daniels Jr. Square",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "Q066B",
+   "Triborough Bridge Playground B",
+   1937,
+   2000,
+   1937
+  ],
+  [
+   "Q066C",
+   "Triborough Bridge Playground C",
+   1937,
+   1999,
+   1937
+  ],
+  [
+   "Q066D",
+   "Triborough Bridge Playground D",
+   1937,
+   1999,
+   1937
+  ],
+  [
+   "Q066E",
+   "Triborough Bridge Playground E",
+   1937,
+   1999,
+   1937
+  ],
+  [
+   "Q066F",
+   "Hoyt Playground",
+   1937,
+   1999,
+   1937
+  ],
+  [
+   "Q066G",
+   "Sitting Area",
+   1937,
+   1999,
+   1937
+  ],
+  [
+   "Q066H",
+   "Chappetto Square",
+   1937,
+   1999,
+   1937
+  ],
+  [
+   "Q067",
+   "Pigeon Paradise",
+   1924,
+   1999,
+   1924
+  ],
+  [
+   "Q067A",
+   "General Hart Playground",
+   1924,
+   1999,
+   1924
+  ],
+  [
+   "Q068",
+   "Triangle 90",
+   1937,
+   2000,
+   1937
+  ],
+  [
+   "Q069",
+   "Middleburgh Triangle",
+   1918,
+   2000,
+   1918
+  ],
+  [
+   "Q070",
+   "Trolley Car Triangle",
+   1928,
+   2001,
+   1928
+  ],
+  [
+   "Q072",
+   "Short Triangle",
+   1898,
+   2000,
+   1898
+  ],
+  [
+   "Q073",
+   "Plaut Triangle",
+   1923,
+   1999,
+   1923
+  ],
+  [
+   "Q075",
+   "Glendale Veterans Triangle",
+   1919,
+   2000,
+   1919
+  ],
+  [
+   "Q076",
+   "Legion Triangle",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "Q079",
+   "Wellbrock Triangle",
+   1930,
+   2000,
+   1930
+  ],
+  [
+   "Q080",
+   "Veterans Plaza",
+   1928,
+   1999,
+   1928
+  ],
+  [
+   "Q082",
+   "Wayanda Park",
+   1911,
+   1999,
+   1911
+  ],
+  [
+   "Q083",
+   "Jackie Robinson Parkway",
+   1937,
+   null,
+   1937
+  ],
+  [
+   "Q084",
+   "Grand Central Parkway",
+   1937,
+   null,
+   1937
+  ],
+  [
+   "Q084A",
+   "Grand Central Parkway Extension",
+   1937,
+   null,
+   1937
+  ],
+  [
+   "Q084B",
+   "Tepper Triangle",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q085",
+   "Gorman Playground",
+   1931,
+   2000,
+   1931
+  ],
+  [
+   "Q086",
+   "Flushing Fields",
+   1934,
+   2000,
+   1934
+  ],
+  [
+   "Q089B",
+   "Harvey Park",
+   1892,
+   2000,
+   1892
+  ],
+  [
+   "Q090",
+   "Federalist Triangle",
+   1927,
+   2000,
+   1927
+  ],
+  [
+   "Q092",
+   "Police Officer Edward Byrne Park",
+   1964,
+   1999,
+   1964
+  ],
+  [
+   "Q094",
+   "Tudor Park",
+   1915,
+   2014,
+   1915
+  ],
+  [
+   "Q094D",
+   "Gemini Fields",
+   1938,
+   2008,
+   1938
+  ],
+  [
+   "Q095",
+   "Vito Locascio Field",
+   1915,
+   2005,
+   1915
+  ],
+  [
+   "Q096",
+   "Belt Parkway",
+   1940,
+   null,
+   1940
+  ],
+  [
+   "Q096A",
+   "Locust Grove Civic Triangle",
+   1915,
+   2000,
+   1915
+  ],
+  [
+   "Q096B",
+   "Southern Fields",
+   1943,
+   2000,
+   1943
+  ],
+  [
+   "Q096C",
+   "Mentone Playground",
+   1943,
+   2000,
+   1943
+  ],
+  [
+   "Q096E",
+   "Lefferts Playground",
+   1943,
+   1999,
+   1943
+  ],
+  [
+   "Q096G",
+   "Park",
+   1963,
+   null,
+   1963
+  ],
+  [
+   "Q098",
+   "Frank D. O'Connor Playground",
+   1935,
+   1999,
+   1935
+  ],
+  [
+   "Q099",
+   "Flushing Meadows Corona Park",
+   1934,
+   null,
+   1934
+  ],
+  [
+   "Q100",
+   "Flushing Greens",
+   1875,
+   1999,
+   1875
+  ],
+  [
+   "Q100A",
+   "Daniel Carter Beard Mall",
+   1875,
+   2000,
+   1875
+  ],
+  [
+   "Q101",
+   "Middle Village Playground",
+   1938,
+   2000,
+   1938
+  ],
+  [
+   "Q102",
+   "Juniper Valley Park",
+   1937,
+   null,
+   1937
+  ],
+  [
+   "Q103",
+   "Raymond O\u2019Connor Park",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q104",
+   "Queensbridge Park",
+   1940,
+   2002,
+   1940
+  ],
+  [
+   "Q105",
+   "Howard Von Dohlen Playground",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "Q106",
+   "Daniel M. O'Connell Playground",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "Q107",
+   "Springfield Park",
+   1936,
+   2000,
+   1936
+  ],
+  [
+   "Q108",
+   "Laurelton Playground",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q116",
+   "One Room Schoolhouse Park",
+   1934,
+   2000,
+   1934
+  ],
+  [
+   "Q118",
+   "Police Officer Nicholas Demutiis Park",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "Q119",
+   "Frederick B. Judge Playground",
+   1936,
+   2000,
+   1936
+  ],
+  [
+   "Q120",
+   "Harvard Playground",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q121",
+   "Detective Keith L Williams Park",
+   1936,
+   2002,
+   1936
+  ],
+  [
+   "Q121A",
+   "William Simmons Community Garden Club",
+   1936,
+   2000,
+   1936
+  ],
+  [
+   "Q122",
+   "Junction Playground",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "Q123",
+   "Astoria Health Playground",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "Q124",
+   "Myrtle Avenue Clemens Triangle",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "Q126",
+   "Francis Lewis Park",
+   0,
+   2000,
+   1940
+  ],
+  [
+   "Q127",
+   "Marconi Park",
+   1937,
+   2000,
+   1937
+  ],
+  [
+   "Q128",
+   "London Planetree Playground",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "Q129",
+   "Phil \"Scooter\" Rizzuto Park",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "Q130",
+   "Motor Parkway",
+   0,
+   2020,
+   1938
+  ],
+  [
+   "Q131",
+   "Frank Principe Park",
+   1941,
+   2000,
+   1941
+  ],
+  [
+   "Q133",
+   "Pat Williams Playground",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "Q133A",
+   "Hempstead Ballfield",
+   1938,
+   2015,
+   1938
+  ],
+  [
+   "Q133B",
+   "Hempstead Bench Spread",
+   1938,
+   2000,
+   1938
+  ],
+  [
+   "Q134",
+   "Jack Breininger Park",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q135",
+   "Cross Island Parkway",
+   1938,
+   2019,
+   1938
+  ],
+  [
+   "Q135A",
+   "McKee Triangle",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q136",
+   "Playground 115",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q137",
+   "Columbus Square",
+   1914,
+   1999,
+   1914
+  ],
+  [
+   "Q139",
+   "Drumm Triangle",
+   1926,
+   1999,
+   1926
+  ],
+  [
+   "Q140",
+   "Barclay Triangle",
+   1933,
+   1999,
+   1933
+  ],
+  [
+   "Q141",
+   "Murray Playground",
+   1941,
+   2000,
+   1941
+  ],
+  [
+   "Q142",
+   "Jacob Riis Triangle",
+   1924,
+   2000,
+   1924
+  ],
+  [
+   "Q147",
+   "Ruoff Triangle",
+   1935,
+   2000,
+   1935
+  ],
+  [
+   "Q148",
+   "Catholic War Veterans Square",
+   1935,
+   1999,
+   1935
+  ],
+  [
+   "Q151",
+   "Grand Slope",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "Q152",
+   "Horsebrook Island",
+   1935,
+   1999,
+   1935
+  ],
+  [
+   "Q157",
+   "Metro Triangle",
+   1924,
+   1999,
+   1924
+  ],
+  [
+   "Q159",
+   "Father Reilly Square",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q160",
+   "O'Sullivan Plaza",
+   1933,
+   1999,
+   1933
+  ],
+  [
+   "Q162",
+   "Rockaway Beach and Boardwalk",
+   1947,
+   null,
+   1947
+  ],
+  [
+   "Q162E",
+   "Beach 59th St Playground",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "Q162H",
+   "Beach 30th Street Playground",
+   1950,
+   2012,
+   1950
+  ],
+  [
+   "Q162H01",
+   "Park",
+   1960,
+   null,
+   1960
+  ],
+  [
+   "Q162I",
+   "Rockaway Beach and Boardwalk",
+   1950,
+   null,
+   1950
+  ],
+  [
+   "Q162J",
+   "Beach 17 Playground",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "Q162J01",
+   "Beach 9 Playground",
+   1951,
+   1999,
+   1951
+  ],
+  [
+   "Q163",
+   "Rockaway Beach Boardwalk",
+   1938,
+   null,
+   1938
+  ],
+  [
+   "Q164",
+   "Rockaway Beach",
+   1968,
+   null,
+   1968
+  ],
+  [
+   "Q165",
+   "Spring Creek Park Addition",
+   1992,
+   null,
+   1992
+  ],
+  [
+   "Q168",
+   "Alexander Grey Triangle",
+   1961,
+   1999,
+   1961
+  ],
+  [
+   "Q172",
+   "Corona Plaza",
+   1928,
+   1999,
+   1928
+  ],
+  [
+   "Q173",
+   "American Triangle",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q174A",
+   "St. Michael's Playground",
+   1946,
+   2000,
+   1946
+  ],
+  [
+   "Q177",
+   "Tudor Malls",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q178",
+   "Mall Forty Two XLII",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q186",
+   "Jackson Mill Green",
+   1935,
+   1999,
+   1935
+  ],
+  [
+   "Q190",
+   "Corporal Ruoff Square",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "Q203",
+   "David J O'Connell Square",
+   1927,
+   1999,
+   1927
+  ],
+  [
+   "Q205A",
+   "Big Bush Playground",
+   1955,
+   2000,
+   1955
+  ],
+  [
+   "Q205B",
+   "Nathan Weidenbaum Playground",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "Q206",
+   "Eight Oaks Triangle",
+   1941,
+   2000,
+   1941
+  ],
+  [
+   "Q207",
+   "MacDonald Park",
+   1935,
+   1999,
+   1935
+  ],
+  [
+   "Q208",
+   "Litchhult Square",
+   1933,
+   1999,
+   1933
+  ],
+  [
+   "Q209",
+   "Lawrence Triangle",
+   1939,
+   1999,
+   1939
+  ],
+  [
+   "Q211",
+   "Maple Playground",
+   1943,
+   1999,
+   1943
+  ],
+  [
+   "Q212",
+   "Queens Valley Playground",
+   1942,
+   1999,
+   1942
+  ],
+  [
+   "Q213",
+   "Studley Triangle",
+   1943,
+   1999,
+   1943
+  ],
+  [
+   "Q214",
+   "Leonard Square",
+   1930,
+   1999,
+   1930
+  ],
+  [
+   "Q215",
+   "Whitey Ford Field",
+   1943,
+   2002,
+   1943
+  ],
+  [
+   "Q217",
+   "Lt. Frank McConnell Park",
+   1922,
+   1999,
+   1922
+  ],
+  [
+   "Q218",
+   "Dutch Kills Playground",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "Q219",
+   "Rockaway Freeway",
+   0,
+   null,
+   2020
+  ],
+  [
+   "Q220A",
+   "Park",
+   1946,
+   null,
+   1946
+  ],
+  [
+   "Q220B",
+   "Norelli-Hargreaves Playground",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "Q220C",
+   "Dr. Charles R. Drew Park",
+   1946,
+   2002,
+   1946
+  ],
+  [
+   "Q220D",
+   "Foch Sitting Area",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "Q220E",
+   "Playground One Forty",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "Q220F",
+   "Maple Grove Park",
+   1949,
+   1999,
+   1949
+  ],
+  [
+   "Q220G",
+   "Hoover - Manton Playgrounds",
+   1949,
+   1999,
+   1949
+  ],
+  [
+   "Q221",
+   "Farm Playground",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "Q222",
+   "Glenwood Landing",
+   1958,
+   1999,
+   1958
+  ],
+  [
+   "Q223",
+   "Fresh Meadows Park",
+   1947,
+   1999,
+   1947
+  ],
+  [
+   "Q224",
+   "Calvary Monument",
+   1863,
+   2000,
+   1863
+  ],
+  [
+   "Q225",
+   "Broad Channel Veteran's Park",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "Q226",
+   "Hallets Cove Playground",
+   1949,
+   null,
+   1949
+  ],
+  [
+   "Q231",
+   "Sergeant Colyer Square",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q232",
+   "Dwyer Square",
+   1932,
+   2000,
+   1932
+  ],
+  [
+   "Q243",
+   "Norelli-Hargreaves Memorial Triangle",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q245",
+   "Hollis Veterans Square",
+   1932,
+   1999,
+   1932
+  ],
+  [
+   "Q246",
+   "Travis Triangle",
+   1932,
+   1999,
+   1932
+  ],
+  [
+   "Q254",
+   "Corporal Frank F. Fagan Sq.",
+   0,
+   2019,
+   2019
+  ],
+  [
+   "Q257",
+   "Lt. Clinton L .Whiting Square",
+   1932,
+   1999,
+   1932
+  ],
+  [
+   "Q259",
+   "Memorial Circle",
+   1911,
+   1999,
+   1911
+  ],
+  [
+   "Q262",
+   "Alameda Malls",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q266",
+   "Westbourne Playground",
+   1950,
+   2000,
+   1950
+  ],
+  [
+   "Q267",
+   "Court Square Park",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q268",
+   "Bell Malls",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q275",
+   "Patricia A. Brackley Park",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q277",
+   "South Gate Mall",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q281",
+   "Nakks Malls",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q283",
+   "225 Street Malls",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q284",
+   "Sixteen Oaks Grove",
+   1939,
+   2000,
+   1939
+  ],
+  [
+   "Q285",
+   "Al Stabile Playground",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "Q289",
+   "Pinocchio Playground",
+   1941,
+   1999,
+   1941
+  ],
+  [
+   "Q290",
+   "\"Uncle\" Vito F. Maranzano Glendale Playground",
+   1940,
+   1999,
+   1940
+  ],
+  [
+   "Q291",
+   "Starr Playground",
+   1940,
+   1999,
+   1940
+  ],
+  [
+   "Q293",
+   "Saul Weprin Playground",
+   1940,
+   2000,
+   1940
+  ],
+  [
+   "Q294",
+   "Utopia Playground",
+   1940,
+   1999,
+   1940
+  ],
+  [
+   "Q296",
+   "Playground Thirty Five XXXV",
+   1940,
+   1999,
+   1940
+  ],
+  [
+   "Q298",
+   "Paul Raimonda Playground",
+   1941,
+   1999,
+   1941
+  ],
+  [
+   "Q299",
+   "Overlook Park",
+   1940,
+   1999,
+   1940
+  ],
+  [
+   "Q300",
+   "Kissena Corridor Park",
+   1940,
+   null,
+   1940
+  ],
+  [
+   "Q300A",
+   "Kissena Corridor Park",
+   1946,
+   null,
+   1946
+  ],
+  [
+   "Q300A1",
+   "Holy Cow Playground",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "Q301",
+   "Jamaica Playground",
+   1941,
+   1999,
+   1941
+  ],
+  [
+   "Q302",
+   "Evergreen Park",
+   1941,
+   1999,
+   1941
+  ],
+  [
+   "Q303",
+   "Travers Park",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "Q304",
+   "Ehrenreich-Austin Playground",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q305",
+   "Mafera Park",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "Q306",
+   "The Painter's Playground",
+   1949,
+   1999,
+   1949
+  ],
+  [
+   "Q307",
+   "Delphin H. Greene Playground",
+   1949,
+   1999,
+   1949
+  ],
+  [
+   "Q308",
+   "Bowne Playground",
+   1950,
+   1999,
+   1950
+  ],
+  [
+   "Q309",
+   "Jamaica Bay Park",
+   1954,
+   null,
+   1954
+  ],
+  [
+   "Q310",
+   "Glen Oaks Oval",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "Q313",
+   "Arverne Playground",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "Q314",
+   "Fresh Meadows Playground",
+   1964,
+   1999,
+   1964
+  ],
+  [
+   "Q316",
+   "Captain Dermody Triangle",
+   1949,
+   1999,
+   1949
+  ],
+  [
+   "Q317",
+   "Tall Oak Playground",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "Q318",
+   "Playground Eighty LXXX",
+   1950,
+   1999,
+   1950
+  ],
+  [
+   "Q319",
+   "Annadale Playground",
+   1951,
+   1999,
+   1951
+  ],
+  [
+   "Q320",
+   "Vleigh Playground",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "Q321",
+   "Van Alst Playground",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q322",
+   "Bellaire Playground",
+   1963,
+   2000,
+   1963
+  ],
+  [
+   "Q325",
+   "Gladys Warren Triangle",
+   1950,
+   1999,
+   1950
+  ],
+  [
+   "Q326",
+   "James A. Bland Playground",
+   1949,
+   1999,
+   1949
+  ],
+  [
+   "Q327",
+   "Castlewood Playground",
+   1949,
+   1999,
+   1949
+  ],
+  [
+   "Q328",
+   "Bellerose Playground",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "Q329",
+   "Pomonok Playground",
+   1949,
+   1999,
+   1949
+  ],
+  [
+   "Q330",
+   "Locust Manor Playground",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "Q332",
+   "Woodtree Playground",
+   1950,
+   1999,
+   1950
+  ],
+  [
+   "Q333",
+   "Ravenswood Playground",
+   1950,
+   1999,
+   1950
+  ],
+  [
+   "Q334",
+   "Playground Twenty One",
+   1949,
+   1999,
+   1949
+  ],
+  [
+   "Q335",
+   "Russell Sage Playground",
+   1950,
+   1999,
+   1950
+  ],
+  [
+   "Q336",
+   "Judge Moses Weinstein Playground",
+   1951,
+   1999,
+   1951
+  ],
+  [
+   "Q337",
+   "Maurice A FitzGerald Playground",
+   1951,
+   1999,
+   1951
+  ],
+  [
+   "Q338",
+   "Admiral Playground",
+   1951,
+   1999,
+   1951
+  ],
+  [
+   "Q339",
+   "Cambria Playground",
+   1950,
+   1999,
+   1950
+  ],
+  [
+   "Q340",
+   "Torsney Playground",
+   1951,
+   1999,
+   1951
+  ],
+  [
+   "Q341A",
+   "Park",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "Q341B",
+   "Latham Park",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "Q341C",
+   "Sherry Dog Run",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "Q341D",
+   "Spargo Park",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "Q341E",
+   "Crosson Green",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "Q341F",
+   "Crosson Park",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "Q342",
+   "Electric Playground",
+   1951,
+   1999,
+   1951
+  ],
+  [
+   "Q343",
+   "Whitestone Playground",
+   1951,
+   1999,
+   1951
+  ],
+  [
+   "Q344",
+   "Emerald Playground",
+   1951,
+   1999,
+   1951
+  ],
+  [
+   "Q345",
+   "Redfern Playground",
+   1950,
+   1999,
+   1950
+  ],
+  [
+   "Q346",
+   "Challenge Playground",
+   1949,
+   1999,
+   1949
+  ],
+  [
+   "Q347",
+   "Colden Playground",
+   1951,
+   1999,
+   1951
+  ],
+  [
+   "Q348",
+   "Willow Lake Playground",
+   1951,
+   1999,
+   1951
+  ],
+  [
+   "Q349",
+   "Telephone Playground",
+   1950,
+   2000,
+   1950
+  ],
+  [
+   "Q351",
+   "Peters Field",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "Q352",
+   "Hillside Playground",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "Q353",
+   "Grassmere Playground",
+   1951,
+   1999,
+   1951
+  ],
+  [
+   "Q354",
+   "Playground Seventy Five",
+   1964,
+   1999,
+   1964
+  ],
+  [
+   "Q355",
+   "Strippoli Square",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "Q356",
+   "Alley Park",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "Q357A",
+   "Park",
+   1954,
+   null,
+   1954
+  ],
+  [
+   "Q357A1",
+   "Park",
+   1954,
+   null,
+   1954
+  ],
+  [
+   "Q357B",
+   "Real Good Playground",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "Q357B01",
+   "Barrier Playground",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "Q357D",
+   "Park",
+   1954,
+   null,
+   1954
+  ],
+  [
+   "Q357E",
+   "Park",
+   1954,
+   null,
+   1954
+  ],
+  [
+   "Q357F",
+   "Park",
+   1954,
+   null,
+   1954
+  ],
+  [
+   "Q357G",
+   "Turtle Playground",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "Q357I",
+   "Nassau Mall",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "Q357J",
+   "Nassau Mall South",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "Q358",
+   "Detective William T. Gunn Playground",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q359",
+   "Haggerty Park",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "Q360A",
+   "Park",
+   1968,
+   2007,
+   1968
+  ],
+  [
+   "Q360C",
+   "Park",
+   1968,
+   null,
+   1968
+  ],
+  [
+   "Q360D",
+   "Park",
+   1953,
+   null,
+   1953
+  ],
+  [
+   "Q360E",
+   "Hull Triangle",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "Q360F",
+   "Technical Sergeant Thomas J. Davey Triangle",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "Q360G",
+   "Whitefish Triangle",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q360H",
+   "Peter Chahales Park",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "Q360I",
+   "Park",
+   1953,
+   null,
+   1953
+  ],
+  [
+   "Q360J",
+   "Crowley Playground",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "Q360L",
+   "Park",
+   1953,
+   null,
+   1953
+  ],
+  [
+   "Q360M",
+   "Frontera Park",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "Q360N",
+   "Hoffman Park",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "Q360P",
+   "Park Slope",
+   1968,
+   1999,
+   1968
+  ],
+  [
+   "Q360Q",
+   "Sitting Area 127 CXXVII",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "Q360R",
+   "Sitting Area",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q360S",
+   "Quick Brown Fox Triangle",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "Q360T",
+   "Sitting Area",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "Q360U",
+   "Notorious LIC Park",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "Q360V",
+   "Park",
+   1953,
+   null,
+   1953
+  ],
+  [
+   "Q360W",
+   "Park",
+   1953,
+   null,
+   1953
+  ],
+  [
+   "Q360X",
+   "Park",
+   1953,
+   null,
+   1953
+  ],
+  [
+   "Q360Y1",
+   "Park",
+   1958,
+   null,
+   1958
+  ],
+  [
+   "Q360Y2",
+   "Park",
+   1958,
+   null,
+   1958
+  ],
+  [
+   "Q361",
+   "Moore Homestead Playground",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "Q362",
+   "Playground Ninety",
+   1956,
+   1999,
+   1956
+  ],
+  [
+   "Q363",
+   "Northern Playground",
+   1951,
+   1999,
+   1951
+  ],
+  [
+   "Q364",
+   "Marie Curie Playground",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "Q366",
+   "Louis C. Moser Playground",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "Q367",
+   "Hammel Playground",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "Q369",
+   "Louis Pasteur Park",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "Q370",
+   "Freedom Square Playground",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "Q371",
+   "Rockaway Community Park",
+   1955,
+   2003,
+   1955
+  ],
+  [
+   "Q373",
+   "Helen Marshall Playground",
+   1951,
+   1999,
+   1951
+  ],
+  [
+   "Q375",
+   "Willets Point Playground",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "Q376",
+   "Cedar Grove Playground",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "Q377",
+   "Playground Sixty Two LXII",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "Q378",
+   "Ampere Playground",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "Q379",
+   "Briarwood Playground",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "Q381",
+   "Francis Lewis Playground",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q382",
+   "Cardozo Playground",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q383",
+   "Middle Village Veterans Triangle",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q385",
+   "Ditmars Playground",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q386",
+   "Centreville Playground",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "Q387A",
+   "Bayside Fields",
+   1957,
+   2007,
+   1957
+  ],
+  [
+   "Q387B",
+   "Clearview Park",
+   1950,
+   1999,
+   1950
+  ],
+  [
+   "Q387C",
+   "Park",
+   1957,
+   null,
+   1957
+  ],
+  [
+   "Q387D",
+   "Clearview's Tail",
+   1965,
+   1999,
+   1965
+  ],
+  [
+   "Q387E",
+   "Baybridge Green",
+   1931,
+   null,
+   1931
+  ],
+  [
+   "Q388",
+   "Linnaeus Park",
+   1957,
+   2007,
+   1957
+  ],
+  [
+   "Q389",
+   "Bayside Playground",
+   1956,
+   1999,
+   1956
+  ],
+  [
+   "Q390",
+   "Clintonville Playground",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "Q391",
+   "Joseph Austin Playground",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "Q392",
+   "Idlewild Park",
+   1956,
+   2007,
+   1956
+  ],
+  [
+   "Q393A",
+   "LaGuardia Landing Lights",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "Q393B",
+   "Laguardia Landing Lights",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "Q393C",
+   "LaGuardia Landing Lights",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "Q393D",
+   "LaGuardia Landing Lights",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "Q393E",
+   "LaGuardia Landing Lights",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "Q393F",
+   "LaGuardia Landing Lights",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "Q393G",
+   "Laguardia Landing Lights",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "Q393H",
+   "LaGuardia Landing Lights",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "Q393I",
+   "Planeview Park",
+   1937,
+   1999,
+   1937
+  ],
+  [
+   "Q394",
+   "Conch Playground",
+   1958,
+   1999,
+   1958
+  ],
+  [
+   "Q395",
+   "Steinway Playground",
+   1962,
+   1999,
+   1962
+  ],
+  [
+   "Q396",
+   "Montbellier Park",
+   1959,
+   1999,
+   1959
+  ],
+  [
+   "Q397",
+   "Auburndale Playground",
+   1958,
+   1999,
+   1958
+  ],
+  [
+   "Q398",
+   "Rosemary's Playground",
+   1958,
+   1999,
+   1958
+  ],
+  [
+   "Q399",
+   "Bay Terrace Playground",
+   1958,
+   1999,
+   1958
+  ],
+  [
+   "Q400",
+   "Oakland Gardens",
+   1959,
+   1999,
+   1959
+  ],
+  [
+   "Q401",
+   "Lost Battalion Hall Recreation Center",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "Q402",
+   "Latimer Playground",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "Q403",
+   "Beach Channel Playground",
+   1964,
+   1999,
+   1964
+  ],
+  [
+   "Q404",
+   "East Springfield Playground",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "Q405",
+   "Hollis Playground",
+   1959,
+   1999,
+   1959
+  ],
+  [
+   "Q406",
+   "Springfield Park North",
+   1959,
+   1999,
+   1959
+  ],
+  [
+   "Q407",
+   "Lanett Playground",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "Q408",
+   "Harold Schneiderman Playground",
+   1958,
+   1999,
+   1958
+  ],
+  [
+   "Q409",
+   "Park",
+   1962,
+   1999,
+   1962
+  ],
+  [
+   "Q410",
+   "Hinton Park",
+   1961,
+   1999,
+   1961
+  ],
+  [
+   "Q411",
+   "Douglaston Park Golf Course",
+   1962,
+   null,
+   1962
+  ],
+  [
+   "Q412",
+   "Gwen Ifill Park",
+   1960,
+   2002,
+   1960
+  ],
+  [
+   "Q413",
+   "Rochdale Park",
+   1962,
+   2002,
+   1962
+  ],
+  [
+   "Q414",
+   "Rocket Playground",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "Q415",
+   "Louis Armstrong Playground",
+   1965,
+   1999,
+   1965
+  ],
+  [
+   "Q416",
+   "Park",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "Q417",
+   "Park",
+   1963,
+   2007,
+   1963
+  ],
+  [
+   "Q419",
+   "Hart Playground",
+   1965,
+   1999,
+   1965
+  ],
+  [
+   "Q421",
+   "Walter Ward Playground",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "Q422",
+   "Seaside Playground",
+   1966,
+   1999,
+   1966
+  ],
+  [
+   "Q423",
+   "Reiff Playground",
+   1964,
+   1999,
+   1964
+  ],
+  [
+   "Q424",
+   "Judge Angelo Graci Triangle",
+   1959,
+   1999,
+   1959
+  ],
+  [
+   "Q425",
+   "Yellowstone Park",
+   1964,
+   1999,
+   1964
+  ],
+  [
+   "Q426",
+   "North Rochdale Playground",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "Q427",
+   "South Rochdale Playground",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "Q428",
+   "Horace Harding Playground",
+   1961,
+   1999,
+   1961
+  ],
+  [
+   "Q429",
+   "Spirit Playground",
+   1969,
+   1999,
+   1969
+  ],
+  [
+   "Q430",
+   "Sunrise Playground",
+   1962,
+   1999,
+   1962
+  ],
+  [
+   "Q433A",
+   "Park",
+   1965,
+   2007,
+   1965
+  ],
+  [
+   "Q433B",
+   "Park",
+   1965,
+   2007,
+   1965
+  ],
+  [
+   "Q434",
+   "Long Island Mews",
+   1965,
+   1999,
+   1965
+  ],
+  [
+   "Q435",
+   "Vernon Mall",
+   1967,
+   1999,
+   1967
+  ],
+  [
+   "Q436",
+   "Athens Square",
+   1971,
+   1999,
+   1971
+  ],
+  [
+   "Q437",
+   "Murray Hill Playground",
+   1971,
+   1999,
+   1971
+  ],
+  [
+   "Q439",
+   "Private William Gray Playground",
+   1992,
+   1999,
+   1992
+  ],
+  [
+   "Q440",
+   "Hilton Holiday Gardens",
+   1968,
+   1999,
+   1968
+  ],
+  [
+   "Q441",
+   "Fisher Pool",
+   1970,
+   null,
+   1970
+  ],
+  [
+   "Q443",
+   "Almeda Playground",
+   1965,
+   1999,
+   1965
+  ],
+  [
+   "Q444",
+   "Sean's Place",
+   1972,
+   1999,
+   1972
+  ],
+  [
+   "Q445",
+   "Frank Golden Park",
+   1969,
+   2000,
+   1969
+  ],
+  [
+   "Q446",
+   "Sorrentino Recreation Center",
+   1974,
+   null,
+   1974
+  ],
+  [
+   "Q447",
+   "Brinkerhoff Mall",
+   1977,
+   1999,
+   1977
+  ],
+  [
+   "Q448",
+   "Roy Wilkins Recreation Center",
+   1945,
+   null,
+   1945
+  ],
+  [
+   "Q450",
+   "Corona Golf Playground",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "Q451",
+   "Underbridge Dog Run",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "Q452",
+   "Udalls Park Preserve",
+   1980,
+   2000,
+   1980
+  ],
+  [
+   "Q453",
+   "Queens Farm Park",
+   1981,
+   2001,
+   1981
+  ],
+  [
+   "Q454",
+   "Hook Creek Park",
+   1967,
+   2007,
+   1967
+  ],
+  [
+   "Q455",
+   "Rockaway Garage",
+   1979,
+   null,
+   1979
+  ],
+  [
+   "Q456",
+   "Gene Gray Playground",
+   1912,
+   1999,
+   1912
+  ],
+  [
+   "Q457",
+   "College Point Park",
+   1988,
+   1999,
+   1988
+  ],
+  [
+   "Q458",
+   "Fort Totten Park",
+   1987,
+   2003,
+   1987
+  ],
+  [
+   "Q459",
+   "Dubos Point Wildlife Sanctuary",
+   1988,
+   2006,
+   1988
+  ],
+  [
+   "Q460",
+   "Broad Channel Park",
+   1989,
+   1999,
+   1989
+  ],
+  [
+   "Q461",
+   "Powell's Cove Park",
+   1989,
+   1999,
+   1989
+  ],
+  [
+   "Q462",
+   "Manuel De Dios Unanue Triangle",
+   1989,
+   1999,
+   1989
+  ],
+  [
+   "Q463",
+   "Cornell Burial Ground",
+   1992,
+   1999,
+   1992
+  ],
+  [
+   "Q464",
+   "Brant Point Wildlife Sanctuary",
+   1992,
+   2007,
+   1992
+  ],
+  [
+   "Q465",
+   "Socrates Sculpture Park",
+   1993,
+   2005,
+   1993
+  ],
+  [
+   "Q467",
+   "Broad Channel American Park",
+   1994,
+   2004,
+   1994
+  ],
+  [
+   "Q468",
+   "Louis Armstrong Community Center",
+   1995,
+   null,
+   1995
+  ],
+  [
+   "Q469",
+   "Seagirt Ave Wetlands",
+   1995,
+   null,
+   1995
+  ],
+  [
+   "Q470",
+   "A.R.R.O.W. Field House",
+   1995,
+   2007,
+   1995
+  ],
+  [
+   "Q471",
+   "Hunter's Point South Park",
+   2013,
+   2007,
+   2013
+  ],
+  [
+   "Q472",
+   "Vernam Barbadoes Peninsula",
+   1996,
+   2006,
+   1996
+  ],
+  [
+   "Q473",
+   "Sparrow's Nest Community Garden",
+   1997,
+   2006,
+   1997
+  ],
+  [
+   "Q474",
+   "Simeone Park",
+   1997,
+   2007,
+   1997
+  ],
+  [
+   "Q474A",
+   "Corona Taxpayers Association",
+   1997,
+   null,
+   1997
+  ],
+  [
+   "Q475",
+   "Project Eden",
+   1999,
+   null,
+   1999
+  ],
+  [
+   "Q476",
+   "College Point Fields",
+   1999,
+   2002,
+   1999
+  ],
+  [
+   "Q477",
+   "Two Coves Community Garden",
+   2000,
+   2002,
+   2000
+  ],
+  [
+   "Q478",
+   "Broad Channel Wetlands",
+   2001,
+   null,
+   2001
+  ],
+  [
+   "Q479",
+   "Thursby Basin Park",
+   2003,
+   null,
+   2003
+  ],
+  [
+   "Q480",
+   "Remsen Family Cemetery",
+   2003,
+   2021,
+   2003
+  ],
+  [
+   "Q481",
+   "Southside Burial Ground",
+   2013,
+   null,
+   2013
+  ],
+  [
+   "Q482",
+   "Prospect Cemetery",
+   2004,
+   null,
+   2004
+  ],
+  [
+   "Q483",
+   "Corona Health Sanctuary",
+   2004,
+   1999,
+   2004
+  ],
+  [
+   "Q484",
+   "Edgemere Urban Renewal Park",
+   2004,
+   null,
+   2004
+  ],
+  [
+   "Q486",
+   "B.C.C.A. Mini-park and Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "Q487",
+   "Block Association #81",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "Q488",
+   "George Eagle Carr Community Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "Q489",
+   "George Washington Carver Botanical Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "Q490",
+   "Locust Manor Civic Association",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "Q491",
+   "Carlos R. Lillo Park",
+   2005,
+   2009,
+   2005
+  ],
+  [
+   "Q492",
+   "Elmhurst Park",
+   2006,
+   2012,
+   2006
+  ],
+  [
+   "Q493",
+   "Discovery Garden",
+   2006,
+   null,
+   2006
+  ],
+  [
+   "Q494",
+   "Flight 587 Memorial Park",
+   2006,
+   2009,
+   2006
+  ],
+  [
+   "Q495",
+   "97th Street Block Association",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "Q496",
+   "Park at Beach 108 Street",
+   2007,
+   2019,
+   2007
+  ],
+  [
+   "Q497",
+   "Lewis H Latimer House",
+   2008,
+   null,
+   2008
+  ],
+  [
+   "Q498",
+   "Sunset Cove Park",
+   2009,
+   2026,
+   2009
+  ],
+  [
+   "Q499",
+   "Bay Breeze Park",
+   2009,
+   2021,
+   2009
+  ],
+  [
+   "Q500",
+   "Park",
+   2010,
+   null,
+   2010
+  ],
+  [
+   "Q501",
+   "Sergeant Collins Triangle",
+   0,
+   2020,
+   2020
+  ],
+  [
+   "Q502",
+   "Rory Staunton Field",
+   2013,
+   2019,
+   2013
+  ],
+  [
+   "Q503",
+   "Garden",
+   2012,
+   null,
+   2012
+  ],
+  [
+   "Q504",
+   "Park",
+   1960,
+   null,
+   1960
+  ],
+  [
+   "Q505",
+   "Culinary Kids Garden",
+   2014,
+   null,
+   2014
+  ],
+  [
+   "Q506",
+   "Gateway Park",
+   2015,
+   2021,
+   2015
+  ],
+  [
+   "Q507",
+   "Windmill Community Garden",
+   2015,
+   null,
+   2015
+  ],
+  [
+   "Q508",
+   "Park",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "Q509",
+   "Nameoke Park",
+   2017,
+   2024,
+   2017
+  ],
+  [
+   "Q511",
+   "Edgemere Coalition",
+   2018,
+   null,
+   2018
+  ],
+  [
+   "Q512",
+   "Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "Q513",
+   "Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "Q514",
+   "Woodside Houses Park",
+   0,
+   2026,
+   2023
+  ],
+  [
+   "Q515",
+   "Legacy Park",
+   2022,
+   2026,
+   2022
+  ],
+  [
+   "Q516",
+   "Lt. Michael R. Davidson Playground",
+   2019,
+   2026,
+   2019
+  ],
+  [
+   "Q517",
+   "Brinckerhoff Cemetery",
+   2023,
+   null,
+   2023
+  ],
+  [
+   "Q518",
+   "Bay Beach 84 Garden",
+   2018,
+   null,
+   2018
+  ],
+  [
+   "Q519",
+   "Laurelton Community Garden of Resilience",
+   2019,
+   null,
+   2019
+  ],
+  [
+   "Q520",
+   "Arverne East Nature Preserve",
+   2021,
+   2024,
+   2021
+  ],
+  [
+   "Q522",
+   "Park",
+   2021,
+   null,
+   2021
+  ],
+  [
+   "Q523",
+   "Beach 43rd Street Waterfront Park",
+   2021,
+   null,
+   2021
+  ],
+  [
+   "Q525",
+   "Queensway",
+   2025,
+   null,
+   2025
+  ],
+  [
+   "Q526",
+   "Park",
+   2026,
+   null,
+   2026
+  ],
+  [
+   "Q527",
+   "LIC Pier",
+   0,
+   null,
+   2025
+  ],
+  [
+   "R002",
+   "Pleasant Plains Plaza",
+   0,
+   2000,
+   2000
+  ],
+  [
+   "R003",
+   "Barrett Park",
+   1931,
+   2007,
+   1931
+  ],
+  [
+   "R004",
+   "Barrett Triangle",
+   0,
+   2000,
+   2000
+  ],
+  [
+   "R005",
+   "Clove Lakes Park",
+   1923,
+   null,
+   1923
+  ],
+  [
+   "R006",
+   "Conference House Park",
+   1926,
+   2000,
+   1926
+  ],
+  [
+   "R008",
+   "Faber Pool and Park",
+   1928,
+   1999,
+   1928
+  ],
+  [
+   "R009",
+   "Amundsen Circle",
+   1928,
+   1999,
+   1928
+  ],
+  [
+   "R010",
+   "Staats Circle",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "R011",
+   "Hero Park",
+   1920,
+   1999,
+   1920
+  ],
+  [
+   "R012",
+   "John E. White Park",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "R013",
+   "LaTourette Park & Golf Course",
+   1928,
+   null,
+   1928
+  ],
+  [
+   "R015",
+   "Walker Park",
+   1931,
+   1999,
+   1931
+  ],
+  [
+   "R016",
+   "Great Kills Park",
+   1929,
+   2007,
+   1929
+  ],
+  [
+   "R017",
+   "Freshkills Park",
+   1929,
+   2019,
+   1929
+  ],
+  [
+   "R017A",
+   "Plant Ecology Center and Nursery",
+   1992,
+   2007,
+   1992
+  ],
+  [
+   "R019",
+   "Veterans Park",
+   1898,
+   1999,
+   1898
+  ],
+  [
+   "R020",
+   "Egbert Triangle",
+   1929,
+   1999,
+   1929
+  ],
+  [
+   "R021",
+   "Forest Mall",
+   1983,
+   1999,
+   1983
+  ],
+  [
+   "R022",
+   "Silver Lake Park",
+   1901,
+   null,
+   1901
+  ],
+  [
+   "R024",
+   "Tompkinsville Park",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "R025",
+   "Mahoney Playground",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "R026",
+   "Gerard P. Dugan Playground",
+   1931,
+   1999,
+   1931
+  ],
+  [
+   "R027",
+   "Long Pond Park",
+   1931,
+   2007,
+   1931
+  ],
+  [
+   "R027A",
+   "Aesop Park",
+   2001,
+   2001,
+   2001
+  ],
+  [
+   "R028",
+   "Tappen Park",
+   1867,
+   1999,
+   1867
+  ],
+  [
+   "R029",
+   "Westerleigh Park",
+   1907,
+   1999,
+   1907
+  ],
+  [
+   "R030",
+   "Willowbrook Park",
+   1940,
+   null,
+   1940
+  ],
+  [
+   "R031",
+   "Wolfe's Pond Park",
+   1929,
+   null,
+   1929
+  ],
+  [
+   "R032",
+   "Maple Woods",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "R033",
+   "Levy Playground",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "R034",
+   "Austin J. McDonald Playground",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "R035",
+   "De Matti Park",
+   1935,
+   1999,
+   1935
+  ],
+  [
+   "R036",
+   "Bobbie Lewis Jr. Playground",
+   1926,
+   1999,
+   1926
+  ],
+  [
+   "R037",
+   "Liotti Ikefugi Playground",
+   1935,
+   1999,
+   1935
+  ],
+  [
+   "R038",
+   "Midland Playground",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "R038A",
+   "Midland Field",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "R038B",
+   "Park",
+   1995,
+   2006,
+   1995
+  ],
+  [
+   "R042",
+   "Kaltenmeier Playground",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "R043",
+   "Lyons Pool",
+   1934,
+   2013,
+   1934
+  ],
+  [
+   "R045",
+   "Schmul Park",
+   1938,
+   2001,
+   1938
+  ],
+  [
+   "R046",
+   "Franklin D. Roosevelt Boardwalk and Beach",
+   1938,
+   null,
+   1938
+  ],
+  [
+   "R047",
+   "Willowbrook Parkway",
+   1940,
+   null,
+   1940
+  ],
+  [
+   "R048",
+   "Jones Woods Park",
+   2005,
+   1999,
+   2005
+  ],
+  [
+   "R049",
+   "Bedford Green",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "R050",
+   "Forest Grove",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "R052",
+   "Allison Pond Park",
+   1943,
+   2002,
+   1943
+  ],
+  [
+   "R053",
+   "Harris Brothers Park",
+   1937,
+   1999,
+   1937
+  ],
+  [
+   "R059",
+   "Von Briesen Park",
+   1945,
+   2001,
+   1945
+  ],
+  [
+   "R060",
+   "Dodgers Triangle",
+   1940,
+   2000,
+   1940
+  ],
+  [
+   "R061",
+   "Rev. Dr. Maggie Howard Playground",
+   1958,
+   1999,
+   1958
+  ],
+  [
+   "R062",
+   "Arrochar Playground",
+   1945,
+   1999,
+   1945
+  ],
+  [
+   "R063",
+   "Old Town Playground",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "R064",
+   "Christopher J. Igneri Playground",
+   1958,
+   1999,
+   1958
+  ],
+  [
+   "R065",
+   "Richmond Parkway",
+   1948,
+   null,
+   1948
+  ],
+  [
+   "R066",
+   "North Shore Esplanade",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "R067",
+   "Gen. Douglas MacArthur Park",
+   1948,
+   2000,
+   1948
+  ],
+  [
+   "R068",
+   "The Big Park",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "R069",
+   "Terrace Playground",
+   1951,
+   1999,
+   1951
+  ],
+  [
+   "R070",
+   "Clove's Tail",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "R071",
+   "Great Kills Veterans Playground",
+   1954,
+   2000,
+   1954
+  ],
+  [
+   "R072",
+   "Clawson Playground",
+   1955,
+   2000,
+   1955
+  ],
+  [
+   "R073",
+   "Naples Playground",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "R075A",
+   "Father Macris Park",
+   1953,
+   2000,
+   1953
+  ],
+  [
+   "R075B",
+   "Westwood Park",
+   1958,
+   1999,
+   1958
+  ],
+  [
+   "R075C",
+   "Ingram Woods",
+   1958,
+   1999,
+   1958
+  ],
+  [
+   "R075D",
+   "Sports Park",
+   1953,
+   null,
+   1953
+  ],
+  [
+   "R075E",
+   "Park",
+   1953,
+   null,
+   1953
+  ],
+  [
+   "R075F",
+   "Park",
+   1953,
+   null,
+   1953
+  ],
+  [
+   "R075G",
+   "Bradys Pond Park",
+   1953,
+   2026,
+   1953
+  ],
+  [
+   "R076",
+   "Markham Playground",
+   1947,
+   1999,
+   1947
+  ],
+  [
+   "R077",
+   "St. George Park",
+   1961,
+   null,
+   1961
+  ],
+  [
+   "R078",
+   "Northerleigh Park",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "R079",
+   "Lemon Creek Park",
+   1962,
+   2000,
+   1962
+  ],
+  [
+   "R080",
+   "Annadale Green",
+   1962,
+   1999,
+   1962
+  ],
+  [
+   "R083",
+   "North Shore Esplanade",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "R085",
+   "E.M.T. Christopher J. Prescott Playground",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "R086",
+   "Davis Playground",
+   1962,
+   1999,
+   1962
+  ],
+  [
+   "R087",
+   "Dongan Playground",
+   1962,
+   1999,
+   1962
+  ],
+  [
+   "R088",
+   "High Rock Park",
+   1965,
+   null,
+   1965
+  ],
+  [
+   "R089",
+   "Greencroft Playground",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "R090",
+   "Lieutenant John H. Martinson Playground",
+   1962,
+   1999,
+   1962
+  ],
+  [
+   "R094",
+   "Park",
+   1965,
+   null,
+   1965
+  ],
+  [
+   "R095",
+   "Park",
+   1965,
+   1999,
+   1965
+  ],
+  [
+   "R096",
+   "Park",
+   1965,
+   null,
+   1965
+  ],
+  [
+   "R097",
+   "Ida Court",
+   1965,
+   1999,
+   1965
+  ],
+  [
+   "R098",
+   "Park",
+   1965,
+   null,
+   1965
+  ],
+  [
+   "R099",
+   "Park",
+   1965,
+   1999,
+   1965
+  ],
+  [
+   "R100",
+   "Drumgoole Tot Lot",
+   1965,
+   1999,
+   1965
+  ],
+  [
+   "R101",
+   "Wegener Park",
+   1964,
+   1999,
+   1964
+  ],
+  [
+   "R102",
+   "Park",
+   1965,
+   null,
+   1965
+  ],
+  [
+   "R103",
+   "Park",
+   1965,
+   null,
+   1965
+  ],
+  [
+   "R104",
+   "South Shore Country Club",
+   1966,
+   null,
+   1966
+  ],
+  [
+   "R105",
+   "Prall Playground",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "R106",
+   "Bloomingdale Park",
+   1968,
+   null,
+   1968
+  ],
+  [
+   "R107",
+   "New Dorp Park",
+   1970,
+   1999,
+   1970
+  ],
+  [
+   "R109",
+   "CPL. Thompson Park",
+   1968,
+   2000,
+   1968
+  ],
+  [
+   "R110",
+   "Tottenville Pool",
+   1971,
+   1999,
+   1971
+  ],
+  [
+   "R111",
+   "Lt. Lia Playground",
+   1969,
+   2000,
+   1969
+  ],
+  [
+   "R112",
+   "Meredith Woods",
+   1967,
+   2007,
+   1967
+  ],
+  [
+   "R114",
+   "Jennifer's Playground",
+   1971,
+   1999,
+   1971
+  ],
+  [
+   "R115",
+   "Deere Park",
+   1972,
+   null,
+   1972
+  ],
+  [
+   "R116",
+   "Snug Harbor Cultural Center",
+   1972,
+   2007,
+   1972
+  ],
+  [
+   "R117",
+   "Alice Austen Park",
+   1975,
+   2000,
+   1975
+  ],
+  [
+   "R118",
+   "Reed's Basket Willow Swamp Park",
+   1980,
+   null,
+   1980
+  ],
+  [
+   "R119",
+   "Blue Heron Park",
+   1982,
+   2000,
+   1982
+  ],
+  [
+   "R120",
+   "Arden Woods",
+   1993,
+   2004,
+   1993
+  ],
+  [
+   "R121",
+   "Siedenburg Park",
+   1982,
+   2007,
+   1982
+  ],
+  [
+   "R122",
+   "Pralls Island",
+   1984,
+   null,
+   1984
+  ],
+  [
+   "R123",
+   "Cottages Hill New Brighton Park",
+   1996,
+   1999,
+   1996
+  ],
+  [
+   "R124",
+   "Eibs Pond Park",
+   1989,
+   2000,
+   1989
+  ],
+  [
+   "R125",
+   "Lopez Playground",
+   1993,
+   1999,
+   1993
+  ],
+  [
+   "R126",
+   "Gaeta Park",
+   1991,
+   1999,
+   1991
+  ],
+  [
+   "R127",
+   "Joseph Manna Park",
+   1991,
+   1999,
+   1991
+  ],
+  [
+   "R128",
+   "Shooters Island",
+   1994,
+   null,
+   1994
+  ],
+  [
+   "R129",
+   "Blood Root Valley",
+   1994,
+   null,
+   1994
+  ],
+  [
+   "R130",
+   "Saw Mill Creek Marsh",
+   1994,
+   null,
+   1994
+  ],
+  [
+   "R131",
+   "Huguenot Ponds Park",
+   1994,
+   null,
+   1994
+  ],
+  [
+   "R132",
+   "Bunker Ponds Park",
+   1994,
+   2007,
+   1994
+  ],
+  [
+   "R133",
+   "Arbutus Woods Park",
+   1994,
+   2007,
+   1994
+  ],
+  [
+   "R134",
+   "Park",
+   1995,
+   null,
+   1995
+  ],
+  [
+   "R135",
+   "Crescent Beach Park",
+   1995,
+   2022,
+   1995
+  ],
+  [
+   "R136",
+   "Hybrid Oak Woods Park",
+   1996,
+   null,
+   1996
+  ],
+  [
+   "R137",
+   "Bayview Terrace Park",
+   1997,
+   null,
+   1997
+  ],
+  [
+   "R137A",
+   "Garden",
+   1997,
+   null,
+   1997
+  ],
+  [
+   "R138",
+   "Kingdom Pond Park",
+   1997,
+   null,
+   1997
+  ],
+  [
+   "R139",
+   "Tottenville Shore Park",
+   1997,
+   null,
+   1997
+  ],
+  [
+   "R140",
+   "King Fisher Park",
+   1997,
+   2002,
+   1997
+  ],
+  [
+   "R141",
+   "Graniteville Swamp Park",
+   1997,
+   null,
+   1997
+  ],
+  [
+   "R142",
+   "Mariners Marsh Park",
+   1997,
+   2001,
+   1997
+  ],
+  [
+   "R143",
+   "Staten Island Industrial Park",
+   1997,
+   null,
+   1997
+  ],
+  [
+   "R144",
+   "Sobel Court Park",
+   1997,
+   1999,
+   1997
+  ],
+  [
+   "R145",
+   "Seaside Wildlife Nature Park",
+   1999,
+   2006,
+   1999
+  ],
+  [
+   "R146",
+   "Joe Holzka Community Garden",
+   1999,
+   null,
+   1999
+  ],
+  [
+   "R147",
+   "South Beach Wetlands",
+   1999,
+   null,
+   1999
+  ],
+  [
+   "R148",
+   "Last Chance Pond Park",
+   1999,
+   2007,
+   1999
+  ],
+  [
+   "R149",
+   "Ocean Breeze Park",
+   2000,
+   2007,
+   2000
+  ],
+  [
+   "R150",
+   "Graniteville Quarry Park",
+   2000,
+   2007,
+   2000
+  ],
+  [
+   "R151",
+   "Isle Of Meadows",
+   2001,
+   null,
+   2001
+  ],
+  [
+   "R152",
+   "Carlton Park",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "R153",
+   "Fairview Park",
+   2003,
+   null,
+   2003
+  ],
+  [
+   "R154",
+   "Richmond Terrace Cemetery",
+   2003,
+   null,
+   2003
+  ],
+  [
+   "R155",
+   "South Clove Road Cemetery",
+   2003,
+   null,
+   2003
+  ],
+  [
+   "R156",
+   "Sylvan Grove Cemetery",
+   2003,
+   null,
+   2003
+  ],
+  [
+   "R157",
+   "Sleight Family Graveyard",
+   2003,
+   null,
+   2003
+  ],
+  [
+   "R158",
+   "Fort Hill Park",
+   2003,
+   null,
+   2003
+  ],
+  [
+   "R159",
+   "Old Place Creek Park",
+   2003,
+   null,
+   2003
+  ],
+  [
+   "R160",
+   "Heritage Park",
+   2004,
+   2021,
+   2004
+  ],
+  [
+   "R161",
+   "Laredo Avenue Parcel",
+   2006,
+   2009,
+   2006
+  ],
+  [
+   "R162",
+   "Olmsted-Beil House Park",
+   2006,
+   2022,
+   2006
+  ],
+  [
+   "R163",
+   "Meredith Woods",
+   2006,
+   null,
+   2006
+  ],
+  [
+   "R164",
+   "Targee Street Triangle",
+   2009,
+   null,
+   2009
+  ],
+  [
+   "R165",
+   "Blueberry Park",
+   2010,
+   2016,
+   2010
+  ],
+  [
+   "R166",
+   "Manor Park",
+   2010,
+   null,
+   2010
+  ],
+  [
+   "R167",
+   "Richmond Terrace Park",
+   2010,
+   null,
+   2010
+  ],
+  [
+   "R168",
+   "Park",
+   2011,
+   null,
+   2011
+  ],
+  [
+   "R169",
+   "Goodhue Park",
+   2012,
+   null,
+   2012
+  ],
+  [
+   "R170",
+   "Stapleton Esplanade",
+   2016,
+   2021,
+   2016
+  ],
+  [
+   "R171",
+   "Arlington Marsh Park",
+   2017,
+   null,
+   2017
+  ],
+  [
+   "R172",
+   "Brookfield Park",
+   2019,
+   null,
+   2019
+  ],
+  [
+   "R173",
+   "Snug Harbor Cemetery",
+   2024,
+   null,
+   2024
+  ],
+  [
+   "X001",
+   "Aqueduct Walk",
+   1930,
+   1999,
+   1930
+  ],
+  [
+   "X001A",
+   "Aqueduct Walk",
+   1930,
+   2007,
+   1930
+  ],
+  [
+   "X001B",
+   "Barnhill Square",
+   1966,
+   2000,
+   1966
+  ],
+  [
+   "X002",
+   "Bronx Park",
+   1888,
+   2020,
+   1888
+  ],
+  [
+   "X003",
+   "Pelham Parkway",
+   1888,
+   2020,
+   1888
+  ],
+  [
+   "X004",
+   "Bronx River Parkway",
+   1925,
+   null,
+   1925
+  ],
+  [
+   "X005",
+   "Bryan Park",
+   1933,
+   2001,
+   1933
+  ],
+  [
+   "X006",
+   "Bergen Triangle",
+   1932,
+   1999,
+   1932
+  ],
+  [
+   "X007",
+   "Castle Hill Park",
+   1931,
+   1999,
+   1931
+  ],
+  [
+   "X008",
+   "Claremont Park",
+   1888,
+   null,
+   1888
+  ],
+  [
+   "X009",
+   "Monsignor Raul Del Valle Square",
+   1915,
+   1999,
+   1915
+  ],
+  [
+   "X010",
+   "Crotona Park",
+   1888,
+   null,
+   1888
+  ],
+  [
+   "X010A",
+   "Walter Gladwin Park",
+   1888,
+   2003,
+   1888
+  ],
+  [
+   "X011",
+   "Crotona Parkway Malls",
+   1888,
+   null,
+   1888
+  ],
+  [
+   "X012",
+   "Church Triangle",
+   1919,
+   1999,
+   1919
+  ],
+  [
+   "X013",
+   "Devoe Park",
+   1904,
+   2013,
+   1904
+  ],
+  [
+   "X014",
+   "Horseshoe Playground",
+   1897,
+   1999,
+   1897
+  ],
+  [
+   "X015",
+   "Joseph Rodman Drake Park & Enslaved African Burial Ground",
+   1909,
+   2000,
+   1909
+  ],
+  [
+   "X016",
+   "Owen F. Dolen Park",
+   1909,
+   1999,
+   1909
+  ],
+  [
+   "X017",
+   "Richman (Echo) Park",
+   1897,
+   2019,
+   1897
+  ],
+  [
+   "X018",
+   "Echo Triangle",
+   1899,
+   1999,
+   1899
+  ],
+  [
+   "X019",
+   "Ewen Park",
+   1916,
+   2002,
+   1916
+  ],
+  [
+   "X020",
+   "Fort Independence Playground",
+   1915,
+   2000,
+   1915
+  ],
+  [
+   "X021",
+   "Drew Playground",
+   1864,
+   1999,
+   1864
+  ],
+  [
+   "X022",
+   "Benjamin Gladstone Square",
+   1878,
+   1999,
+   1878
+  ],
+  [
+   "X023",
+   "Graham Triangle",
+   1897,
+   1999,
+   1897
+  ],
+  [
+   "X025",
+   "Hugh J. Grant Circle",
+   1904,
+   2000,
+   1904
+  ],
+  [
+   "X026",
+   "Hines Park",
+   1864,
+   1999,
+   1864
+  ],
+  [
+   "X028",
+   "Joyce Kilmer Park",
+   1924,
+   2000,
+   1924
+  ],
+  [
+   "X029",
+   "Lyons Square Playground",
+   1925,
+   1999,
+   1925
+  ],
+  [
+   "X030",
+   "Macombs Dam Park",
+   1897,
+   2003,
+   1897
+  ],
+  [
+   "X031",
+   "McKinley Square",
+   1882,
+   1999,
+   1882
+  ],
+  [
+   "X032",
+   "Railroad Park",
+   1896,
+   2000,
+   1896
+  ],
+  [
+   "X033",
+   "Mosholu Parkway",
+   1888,
+   null,
+   1888
+  ],
+  [
+   "X034",
+   "Rev. T. Wendell Foster Park and Recreation Center",
+   1924,
+   2002,
+   1924
+  ],
+  [
+   "X035",
+   "Muller Triangle",
+   1929,
+   1999,
+   1929
+  ],
+  [
+   "X036",
+   "Murphy Triangle",
+   1913,
+   1999,
+   1913
+  ],
+  [
+   "X037",
+   "O'Brien Oval",
+   1896,
+   1999,
+   1896
+  ],
+  [
+   "X038",
+   "Washington's Walk",
+   1913,
+   2008,
+   1913
+  ],
+  [
+   "X039",
+   "Pelham Bay Park",
+   1888,
+   2019,
+   1888
+  ],
+  [
+   "X040",
+   "Poe Park",
+   1896,
+   1999,
+   1896
+  ],
+  [
+   "X041",
+   "Pulaski Park",
+   1911,
+   1999,
+   1911
+  ],
+  [
+   "X042",
+   "Rose Hill Park",
+   1896,
+   2000,
+   1896
+  ],
+  [
+   "X043",
+   "Ryan Triangle",
+   1900,
+   1999,
+   1900
+  ],
+  [
+   "X044",
+   "St. James Park",
+   1897,
+   2000,
+   1897
+  ],
+  [
+   "X045",
+   "St. Mary's Park",
+   1888,
+   null,
+   1888
+  ],
+  [
+   "X046",
+   "Seton Falls Park",
+   1930,
+   2000,
+   1930
+  ],
+  [
+   "X047",
+   "Franz Sigel Park",
+   1885,
+   2002,
+   1885
+  ],
+  [
+   "X049",
+   "Schneider Sampson Square",
+   1929,
+   2000,
+   1929
+  ],
+  [
+   "X050",
+   "Throgs Neck Park",
+   1844,
+   2007,
+   1844
+  ],
+  [
+   "X051",
+   "University Woods",
+   1899,
+   1999,
+   1899
+  ],
+  [
+   "X052",
+   "Triangle",
+   1864,
+   1999,
+   1864
+  ],
+  [
+   "X053",
+   "O'Neill Triangle",
+   1898,
+   1999,
+   1898
+  ],
+  [
+   "X055",
+   "Brust Park",
+   1882,
+   1999,
+   1882
+  ],
+  [
+   "X056",
+   "Park",
+   1864,
+   1999,
+   1864
+  ],
+  [
+   "X057",
+   "Michel Triangle",
+   1940,
+   1999,
+   1940
+  ],
+  [
+   "X058",
+   "Keltch Park",
+   1899,
+   1999,
+   1899
+  ],
+  [
+   "X059",
+   "Sergeant Johnson Triangle",
+   1909,
+   1999,
+   1909
+  ],
+  [
+   "X060",
+   "Sheridan Triangle",
+   1911,
+   1999,
+   1911
+  ],
+  [
+   "X061",
+   "Flood Triangle",
+   1849,
+   1999,
+   1849
+  ],
+  [
+   "X062",
+   "Beatty Plaza",
+   1890,
+   1999,
+   1890
+  ],
+  [
+   "X063",
+   "Martin Luther King Triangle",
+   1906,
+   1999,
+   1906
+  ],
+  [
+   "X064",
+   "Bryant Triangle",
+   1893,
+   1999,
+   1893
+  ],
+  [
+   "X065",
+   "Woodrow Wilson Triangle",
+   1927,
+   1999,
+   1927
+  ],
+  [
+   "X067",
+   "Martin Luther King Triangle",
+   1913,
+   1999,
+   1913
+  ],
+  [
+   "X068",
+   "D'Auria-Murphy Triangle",
+   1931,
+   1999,
+   1931
+  ],
+  [
+   "X069",
+   "Hutton Triangle",
+   1897,
+   1999,
+   1897
+  ],
+  [
+   "X070",
+   "Heath Triangle",
+   1903,
+   1999,
+   1903
+  ],
+  [
+   "X071",
+   "Whalen Grove",
+   1913,
+   2000,
+   1913
+  ],
+  [
+   "X073",
+   "Young Park",
+   1922,
+   2000,
+   1922
+  ],
+  [
+   "X077",
+   "Featherbed Triangle",
+   1917,
+   1999,
+   1917
+  ],
+  [
+   "X078",
+   "Franklin Triangle",
+   1864,
+   2000,
+   1864
+  ],
+  [
+   "X079",
+   "Major General John R Brown Triangle",
+   1881,
+   1999,
+   1881
+  ],
+  [
+   "X080",
+   "Henry Hudson Park",
+   1935,
+   2001,
+   1935
+  ],
+  [
+   "X081",
+   "Mount Eden Malls",
+   1926,
+   1999,
+   1926
+  ],
+  [
+   "X082",
+   "University Malls",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "X084",
+   "D'Onofrio Square",
+   1926,
+   1999,
+   1926
+  ],
+  [
+   "X085",
+   "Slattery Playground",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "X086",
+   "Charlton-Thompson Garden",
+   1916,
+   1999,
+   1916
+  ],
+  [
+   "X087",
+   "Zimmerman Playground",
+   1931,
+   1999,
+   1931
+  ],
+  [
+   "X088",
+   "Pugsley Creek Park",
+   1906,
+   2006,
+   1906
+  ],
+  [
+   "X088A",
+   "Waterfront Garden",
+   1989,
+   null,
+   1989
+  ],
+  [
+   "X088B",
+   "Clason Point Park",
+   1906,
+   null,
+   1906
+  ],
+  [
+   "X090",
+   "Spuyten Duyvil Shorefront Park",
+   1882,
+   2001,
+   1882
+  ],
+  [
+   "X091",
+   "Park",
+   1882,
+   2000,
+   1882
+  ],
+  [
+   "X092",
+   "Van Cortlandt Park",
+   1888,
+   null,
+   1888
+  ],
+  [
+   "X093",
+   "Van Nest Park",
+   1922,
+   1999,
+   1922
+  ],
+  [
+   "X094",
+   "Bridge Park",
+   1895,
+   2007,
+   1895
+  ],
+  [
+   "X095",
+   "Marcus Garvey Square",
+   1926,
+   2000,
+   1926
+  ],
+  [
+   "X096",
+   "Rita Ley Triangle",
+   1924,
+   1999,
+   1924
+  ],
+  [
+   "X101",
+   "Hutchinson River Parkway",
+   1960,
+   2019,
+   1960
+  ],
+  [
+   "X101A",
+   "Samuel H. Young Park",
+   1969,
+   2007,
+   1969
+  ],
+  [
+   "X102",
+   "Ciccarone Park",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "X103",
+   "People's Park",
+   1930,
+   1999,
+   1930
+  ],
+  [
+   "X104",
+   "Williamsbridge Oval",
+   1934,
+   2000,
+   1934
+  ],
+  [
+   "X105",
+   "Jerome Slope",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "X106",
+   "Evelina Antonetty Playground",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "X107",
+   "Hawkins Park",
+   1933,
+   1999,
+   1933
+  ],
+  [
+   "X108",
+   "Belmont Playground",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "X110",
+   "Henry Hudson Parkway",
+   1935,
+   null,
+   1935
+  ],
+  [
+   "X110A",
+   "Hackett Park",
+   1937,
+   1999,
+   1937
+  ],
+  [
+   "X110B",
+   "Phyllis Post Goodman Park",
+   1935,
+   1999,
+   1935
+  ],
+  [
+   "X110C",
+   "Park",
+   1935,
+   1999,
+   1935
+  ],
+  [
+   "X110D",
+   "Bell Tower Park",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "X111",
+   "Cedar Playground",
+   1934,
+   1999,
+   1934
+  ],
+  [
+   "X112",
+   "Hilton White Playground",
+   1930,
+   1999,
+   1930
+  ],
+  [
+   "X113",
+   "Hunts Point Playground",
+   1935,
+   1999,
+   1935
+  ],
+  [
+   "X114",
+   "Goble Playground",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "X115",
+   "Mott Playground",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "X116",
+   "Rev J Polite Playground",
+   1936,
+   1999,
+   1936
+  ],
+  [
+   "X118",
+   "Soundview Park",
+   1937,
+   null,
+   1937
+  ],
+  [
+   "X118A",
+   "Harding Park Beautification Project",
+   2001,
+   null,
+   2001
+  ],
+  [
+   "X119",
+   "Alexander's Alley",
+   1937,
+   2007,
+   1937
+  ],
+  [
+   "X120",
+   "Highbridge Park",
+   1937,
+   1999,
+   1937
+  ],
+  [
+   "X121",
+   "Bufano Park",
+   1938,
+   2000,
+   1938
+  ],
+  [
+   "X122",
+   "Colucci Playground",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "X123",
+   "Noble Playground",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "X124",
+   "Watson Gleason Playground",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "X126",
+   "Ferry Point Park",
+   1937,
+   null,
+   1937
+  ],
+  [
+   "X129",
+   "Devanney Triangle",
+   1888,
+   1999,
+   1888
+  ],
+  [
+   "X130",
+   "Barry Plaza",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "X131",
+   "Lozada Playground",
+   1963,
+   2000,
+   1963
+  ],
+  [
+   "X133",
+   "Derosa O'Boyle Triangle",
+   1938,
+   2000,
+   1938
+  ],
+  [
+   "X134",
+   "Freeman Triangle",
+   1938,
+   2000,
+   1938
+  ],
+  [
+   "X136",
+   "Harris Park",
+   1940,
+   2000,
+   1940
+  ],
+  [
+   "X137",
+   "Jerome Park",
+   1940,
+   1999,
+   1940
+  ],
+  [
+   "X138",
+   "Playground One Thirty Four CXXXIV",
+   1943,
+   1999,
+   1943
+  ],
+  [
+   "X139",
+   "Gouverneur Morris Triangle",
+   1938,
+   1999,
+   1938
+  ],
+  [
+   "X141",
+   "Rienzi Playground",
+   1941,
+   1999,
+   1941
+  ],
+  [
+   "X142",
+   "Riverdale Park",
+   1942,
+   null,
+   1942
+  ],
+  [
+   "X145",
+   "La Finca del Sur Community Garden",
+   1944,
+   null,
+   1944
+  ],
+  [
+   "X146",
+   "Flynn Playground",
+   1945,
+   1999,
+   1945
+  ],
+  [
+   "X147A",
+   "Starlight Park",
+   1945,
+   2000,
+   1945
+  ],
+  [
+   "X147B",
+   "Daniel Boone Playground",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "X148A",
+   "Park",
+   1957,
+   null,
+   1957
+  ],
+  [
+   "X148A1",
+   "Park",
+   1957,
+   2007,
+   1957
+  ],
+  [
+   "X148A2",
+   "Plimpton Playground",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "X148A3",
+   "Bridge Playground",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "X148A4",
+   "Park",
+   1957,
+   null,
+   1957
+  ],
+  [
+   "X148B",
+   "Park",
+   1957,
+   null,
+   1957
+  ],
+  [
+   "X148B1",
+   "Park",
+   1957,
+   null,
+   1957
+  ],
+  [
+   "X148B2",
+   "Park",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "X148C",
+   "Park",
+   1957,
+   null,
+   1957
+  ],
+  [
+   "X148C1",
+   "Featherbenches",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "X148C3",
+   "Inwood Park",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "X148C4",
+   "Townsend Walk",
+   1948,
+   null,
+   1948
+  ],
+  [
+   "X148C5",
+   "Jennie Jerome Playground",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "X148C6",
+   "Walton Walk",
+   1948,
+   null,
+   1948
+  ],
+  [
+   "X148C7",
+   "Jerome Playground South",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "X148D",
+   "Walton Slope",
+   1957,
+   2007,
+   1957
+  ],
+  [
+   "X148D1",
+   "Morris Mesa",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "X148E",
+   "Peace Park",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "X148E1",
+   "Park",
+   1957,
+   null,
+   1957
+  ],
+  [
+   "X148F1",
+   "Park",
+   1959,
+   null,
+   1959
+  ],
+  [
+   "X148F2",
+   "Park",
+   1959,
+   null,
+   1959
+  ],
+  [
+   "X148F3",
+   "Park",
+   1959,
+   null,
+   1959
+  ],
+  [
+   "X148F4",
+   "Park",
+   1959,
+   null,
+   1959
+  ],
+  [
+   "X148F5",
+   "Park",
+   1957,
+   2007,
+   1957
+  ],
+  [
+   "X148G",
+   "Park",
+   1961,
+   null,
+   1961
+  ],
+  [
+   "X148G1",
+   "Park",
+   1961,
+   null,
+   1961
+  ],
+  [
+   "X148G2",
+   "Park",
+   1961,
+   null,
+   1961
+  ],
+  [
+   "X148H",
+   "Admiral Farragut Playground",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "X148H1",
+   "Prospect Playground",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "X148H2",
+   "Fairmount Playground",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "X148H3",
+   "Park",
+   1953,
+   null,
+   1953
+  ],
+  [
+   "X148I",
+   "Park",
+   1953,
+   null,
+   1953
+  ],
+  [
+   "X148I2",
+   "Park",
+   1953,
+   null,
+   1953
+  ],
+  [
+   "X148I3",
+   "Park",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "X148J",
+   "Park",
+   1946,
+   null,
+   1946
+  ],
+  [
+   "X148J2",
+   "Boone Slope",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "X148K1",
+   "Park",
+   1966,
+   1999,
+   1966
+  ],
+  [
+   "X148K2",
+   "St. Lawrence Triangle",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "X148K3",
+   "Wood Park",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "X148K4",
+   "Park",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "X148L",
+   "Virginia Playground",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "X148L1",
+   "Virginia Park",
+   1946,
+   2000,
+   1946
+  ],
+  [
+   "X148M",
+   "Chief Dennis L. Devlin Park",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "X148M1",
+   "Havemeyer Playground",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "X149",
+   "Miele Park",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "X150D",
+   "Gasoline Alley",
+   1950,
+   null,
+   1950
+  ],
+  [
+   "X150E",
+   "Fordham Landing Playground",
+   1950,
+   1999,
+   1950
+  ],
+  [
+   "X150G",
+   "Siren Slope",
+   1950,
+   2014,
+   1950
+  ],
+  [
+   "X150H",
+   "Crescent Park",
+   1950,
+   1999,
+   1950
+  ],
+  [
+   "X150I",
+   "Cooney Grauer Field",
+   1950,
+   2007,
+   1950
+  ],
+  [
+   "X150J",
+   "Bailey Playground",
+   1950,
+   null,
+   1950
+  ],
+  [
+   "X150K",
+   "Park",
+   1950,
+   null,
+   1950
+  ],
+  [
+   "X150L",
+   "Van Cortlandt's Tail",
+   1950,
+   1999,
+   1950
+  ],
+  [
+   "X150M",
+   "Park",
+   1961,
+   2019,
+   1961
+  ],
+  [
+   "X151",
+   "P.O. Serrano Playground",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "X152",
+   "Vinmont Veteran Park",
+   1945,
+   1999,
+   1945
+  ],
+  [
+   "X153",
+   "Merriam Playground",
+   1945,
+   null,
+   1945
+  ],
+  [
+   "X154",
+   "Melrose Playground",
+   1951,
+   1999,
+   1951
+  ],
+  [
+   "X155",
+   "Patterson Playground",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "X156",
+   "Eastchester Playground",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "X157",
+   "Mazzei Playground",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "X158",
+   "Sedgwick Playground",
+   1949,
+   1999,
+   1949
+  ],
+  [
+   "X159",
+   "Captain William Harry Thompson Playground",
+   1950,
+   1999,
+   1950
+  ],
+  [
+   "X160",
+   "Caserta Playground",
+   1946,
+   1999,
+   1946
+  ],
+  [
+   "X161",
+   "Gun Hill Playground",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "X162",
+   "Parkside Playground",
+   1948,
+   1999,
+   1948
+  ],
+  [
+   "X163",
+   "Loreto Playground",
+   1949,
+   1999,
+   1949
+  ],
+  [
+   "X164",
+   "Dawson Playground",
+   1950,
+   1999,
+   1950
+  ],
+  [
+   "X164A",
+   "Wishing Well Garden",
+   1997,
+   null,
+   1997
+  ],
+  [
+   "X165",
+   "Edenwald Playground",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "X166",
+   "Behagen Playground",
+   1951,
+   1999,
+   1951
+  ],
+  [
+   "X168",
+   "Nelson Playground",
+   1951,
+   2000,
+   1951
+  ],
+  [
+   "X169",
+   "Agnes Haywood Playground",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "X170",
+   "The Pearly Gates",
+   1951,
+   1999,
+   1951
+  ],
+  [
+   "X171",
+   "Spuyten Duyvil Playground",
+   1950,
+   1999,
+   1950
+  ],
+  [
+   "X172",
+   "Allerton Playground",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "X174",
+   "Webster Playground",
+   1952,
+   1999,
+   1952
+  ],
+  [
+   "X175",
+   "Riverbend Playground",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "X176",
+   "Taylor Playground",
+   1949,
+   1999,
+   1949
+  ],
+  [
+   "X177",
+   "Castle Hill Playground",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "X178",
+   "Matthews Muliner Playground",
+   1954,
+   1999,
+   1954
+  ],
+  [
+   "X179",
+   "Al Qui\u00f1ones Playground",
+   1958,
+   1999,
+   1958
+  ],
+  [
+   "X180",
+   "Whalen Playground",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "X182",
+   "Millbrook Playground",
+   1959,
+   1999,
+   1959
+  ],
+  [
+   "X183",
+   "Bruckner Playground",
+   1958,
+   1999,
+   1958
+  ],
+  [
+   "X185",
+   "Dunbar Playground",
+   1953,
+   1999,
+   1953
+  ],
+  [
+   "X186",
+   "Riverdale Playground",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "X187",
+   "Givan Square",
+   1955,
+   null,
+   1955
+  ],
+  [
+   "X188",
+   "Wakefield Playground",
+   1955,
+   1999,
+   1955
+  ],
+  [
+   "X190",
+   "Tiffany Playground",
+   1957,
+   1999,
+   1957
+  ],
+  [
+   "X191A",
+   "Bicentennial Veterans Memorial Park",
+   1957,
+   2000,
+   1957
+  ],
+  [
+   "X191D",
+   "Park",
+   1957,
+   2007,
+   1957
+  ],
+  [
+   "X193",
+   "Stars & Stripes Playground",
+   1961,
+   1999,
+   1961
+  ],
+  [
+   "X194",
+   "Captain Rivera Playground",
+   1958,
+   1999,
+   1958
+  ],
+  [
+   "X195A",
+   "Colgate Close",
+   1958,
+   2002,
+   1958
+  ],
+  [
+   "X195B",
+   "Park",
+   1966,
+   2007,
+   1966
+  ],
+  [
+   "X195C",
+   "Park",
+   1966,
+   null,
+   1966
+  ],
+  [
+   "X195D",
+   "Park",
+   1966,
+   null,
+   1966
+  ],
+  [
+   "X195E",
+   "Park",
+   1969,
+   null,
+   1969
+  ],
+  [
+   "X195F",
+   "Park",
+   1968,
+   null,
+   1968
+  ],
+  [
+   "X196",
+   "Haffen Park",
+   1958,
+   2002,
+   1958
+  ],
+  [
+   "X197",
+   "Mosholu Playground",
+   1962,
+   1999,
+   1962
+  ],
+  [
+   "X200",
+   "Clark Playground",
+   1961,
+   1999,
+   1961
+  ],
+  [
+   "X201",
+   "Seton Park",
+   1959,
+   2001,
+   1959
+  ],
+  [
+   "X202",
+   "Marble Hill Playground",
+   1850,
+   1999,
+   1850
+  ],
+  [
+   "X203",
+   "Randall Playground",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "X204",
+   "Story Playground",
+   1958,
+   1999,
+   1958
+  ],
+  [
+   "X205",
+   "FDNY-EMT Yadira Arroyo Playground",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "X206",
+   "Morgan Playground",
+   1962,
+   1999,
+   1962
+  ],
+  [
+   "X207",
+   "Pontiac Playground",
+   1962,
+   1999,
+   1962
+  ],
+  [
+   "X208",
+   "Haviland Playground",
+   1962,
+   1999,
+   1962
+  ],
+  [
+   "X209",
+   "Wave Hill",
+   1966,
+   2007,
+   1966
+  ],
+  [
+   "X211",
+   "Stebbins Playground",
+   1960,
+   1999,
+   1960
+  ],
+  [
+   "X214",
+   "Magenta Playground",
+   1966,
+   1999,
+   1966
+  ],
+  [
+   "X215",
+   "Valentine Varian House",
+   1964,
+   2007,
+   1964
+  ],
+  [
+   "X216",
+   "Abigail Playground",
+   1964,
+   1999,
+   1964
+  ],
+  [
+   "X217",
+   "Willis Playground",
+   1937,
+   1999,
+   1937
+  ],
+  [
+   "X219",
+   "Arcilla Playground",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "X221",
+   "Space Time Playground",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "X222",
+   "Gouverneur Playground",
+   0,
+   1999,
+   1999
+  ],
+  [
+   "X224",
+   "MacLaughlin Playground",
+   1968,
+   1999,
+   1968
+  ],
+  [
+   "X225",
+   "Park",
+   1967,
+   2007,
+   1967
+  ],
+  [
+   "X226",
+   "Park",
+   1967,
+   null,
+   1967
+  ],
+  [
+   "X228",
+   "I-Am-Park",
+   1971,
+   1999,
+   1971
+  ],
+  [
+   "X232",
+   "Burns Playground",
+   1975,
+   1999,
+   1975
+  ],
+  [
+   "X233",
+   "Fountain Of Youth Playground",
+   1965,
+   1999,
+   1965
+  ],
+  [
+   "X233A",
+   "El Flamboyan Garden",
+   1995,
+   null,
+   1995
+  ],
+  [
+   "X235",
+   "Grove Hill Playground",
+   1963,
+   1999,
+   1963
+  ],
+  [
+   "X236",
+   "Mapes Pool",
+   1968,
+   null,
+   1968
+  ],
+  [
+   "X237",
+   "Yankee Stadium Garages/Lots",
+   1972,
+   null,
+   1972
+  ],
+  [
+   "X238",
+   "Saw Mill Playground",
+   1973,
+   1999,
+   1973
+  ],
+  [
+   "X239",
+   "Castle Hill Little League Field",
+   1976,
+   2007,
+   1976
+  ],
+  [
+   "X241",
+   "Hoe Garden",
+   1979,
+   null,
+   1979
+  ],
+  [
+   "X242",
+   "Youth Village",
+   1979,
+   2007,
+   1979
+  ],
+  [
+   "X243",
+   "Estella Diggs Park",
+   1979,
+   1999,
+   1979
+  ],
+  [
+   "X243A",
+   "Garden",
+   1979,
+   null,
+   1979
+  ],
+  [
+   "X244",
+   "Grand Playground",
+   1979,
+   2007,
+   1979
+  ],
+  [
+   "X245",
+   "River Garden",
+   1979,
+   2007,
+   1979
+  ],
+  [
+   "X246",
+   "Brook Park",
+   1979,
+   1999,
+   1979
+  ],
+  [
+   "X247",
+   "Fox Park",
+   1979,
+   1999,
+   1979
+  ],
+  [
+   "X248",
+   "Barretto Park",
+   1979,
+   2007,
+   1979
+  ],
+  [
+   "X250",
+   "Kingsbridge Heights Community Center",
+   1979,
+   null,
+   1979
+  ],
+  [
+   "X251",
+   "Co-op City Field",
+   1979,
+   2006,
+   1979
+  ],
+  [
+   "X252",
+   "Bathgate Playground",
+   1980,
+   2007,
+   1980
+  ],
+  [
+   "X253",
+   "Ambrosini Field",
+   1981,
+   1999,
+   1981
+  ],
+  [
+   "X254",
+   "Lot",
+   1983,
+   null,
+   1983
+  ],
+  [
+   "X255",
+   "Bill Rainey Park",
+   1984,
+   2000,
+   1984
+  ],
+  [
+   "X256",
+   "Pelham Bay Little League",
+   1988,
+   2007,
+   1988
+  ],
+  [
+   "X257",
+   "Mount Hope Playground",
+   1989,
+   1999,
+   1989
+  ],
+  [
+   "X258",
+   "Cleopatra Playground",
+   1989,
+   1999,
+   1989
+  ],
+  [
+   "X259",
+   "Raoul Wallenberg Forest",
+   1990,
+   2002,
+   1990
+  ],
+  [
+   "X260",
+   "Julio Carballo Fields",
+   1993,
+   2007,
+   1993
+  ],
+  [
+   "X261",
+   "Kwame Ture Recreation Center",
+   1993,
+   2007,
+   1993
+  ],
+  [
+   "X262",
+   "Harding Park",
+   1993,
+   1999,
+   1993
+  ],
+  [
+   "X263",
+   "Quarry Ballfields",
+   1993,
+   2006,
+   1993
+  ],
+  [
+   "X264",
+   "Field Of Dreams Court",
+   1993,
+   2006,
+   1993
+  ],
+  [
+   "X265",
+   "Galileo Playground",
+   1993,
+   1999,
+   1993
+  ],
+  [
+   "X266",
+   "Vidalia Park",
+   1993,
+   2002,
+   1993
+  ],
+  [
+   "X267",
+   "Eae J Mitchell Park",
+   1993,
+   2007,
+   1993
+  ],
+  [
+   "X268",
+   "Givans Creek Woods",
+   1995,
+   2002,
+   1995
+  ],
+  [
+   "X269",
+   "Cpl Fischer Park",
+   1995,
+   2003,
+   1995
+  ],
+  [
+   "X270",
+   "Freeman Garden",
+   1995,
+   1999,
+   1995
+  ],
+  [
+   "X271",
+   "Grant Park",
+   1995,
+   2003,
+   1995
+  ],
+  [
+   "X272",
+   "Ranaqua Playground",
+   1995,
+   2002,
+   1995
+  ],
+  [
+   "X273",
+   "Rock Garden Park",
+   1996,
+   2002,
+   1996
+  ],
+  [
+   "X274",
+   "Mount Hope Garden",
+   1996,
+   1999,
+   1996
+  ],
+  [
+   "X275",
+   "Mosaic Success Garden",
+   1996,
+   null,
+   1996
+  ],
+  [
+   "X276",
+   "Granja Farm OTF",
+   1996,
+   2002,
+   1996
+  ],
+  [
+   "X277",
+   "St. Luke's Park",
+   1996,
+   null,
+   1996
+  ],
+  [
+   "X277A",
+   "United We Stand Garden",
+   1996,
+   null,
+   1996
+  ],
+  [
+   "X278",
+   "Boston Garden",
+   1997,
+   2002,
+   1997
+  ],
+  [
+   "X279",
+   "City Island Wetlands",
+   1997,
+   2007,
+   1997
+  ],
+  [
+   "X280",
+   "Washington Park",
+   1997,
+   2001,
+   1997
+  ],
+  [
+   "X281",
+   "Stop & Go Playground",
+   1997,
+   2002,
+   1997
+  ],
+  [
+   "X282",
+   "Seabury Playground",
+   1997,
+   1999,
+   1997
+  ],
+  [
+   "X283",
+   "Beanstalk Playground",
+   1997,
+   2002,
+   1997
+  ],
+  [
+   "X284",
+   "Printers Park",
+   1997,
+   2010,
+   1997
+  ],
+  [
+   "X285",
+   "Padre Plaza",
+   1997,
+   1999,
+   1997
+  ],
+  [
+   "X286",
+   "Rev Lena Irons Unity Park",
+   1997,
+   2003,
+   1997
+  ],
+  [
+   "X287",
+   "Ogden Plimpton Playground",
+   1997,
+   2007,
+   1997
+  ],
+  [
+   "X288",
+   "West Farms Rapids",
+   1997,
+   2001,
+   1997
+  ],
+  [
+   "X289",
+   "Mapes Park",
+   1997,
+   2007,
+   1997
+  ],
+  [
+   "X290",
+   "Longfellow Playground",
+   1997,
+   2019,
+   1997
+  ],
+  [
+   "X291",
+   "Walton Park",
+   1997,
+   1999,
+   1997
+  ],
+  [
+   "X292",
+   "Mabel Hampton Playground",
+   1997,
+   2002,
+   1997
+  ],
+  [
+   "X293",
+   "Garden Of Happiness",
+   1998,
+   null,
+   1998
+  ],
+  [
+   "X294",
+   "Palmer Inlet",
+   1999,
+   2007,
+   1999
+  ],
+  [
+   "X295",
+   "Half-Nelson Playground",
+   1999,
+   2007,
+   1999
+  ],
+  [
+   "X296",
+   "Taqwa Community Farm",
+   1998,
+   2007,
+   1998
+  ],
+  [
+   "X297",
+   "Garden Of Eden",
+   1998,
+   2007,
+   1998
+  ],
+  [
+   "X298",
+   "Garden Of Life",
+   1998,
+   2007,
+   1998
+  ],
+  [
+   "X299",
+   "Little Claremont Playground",
+   1999,
+   2002,
+   1999
+  ],
+  [
+   "X300",
+   "Davidson Playground",
+   1999,
+   2007,
+   1999
+  ],
+  [
+   "X301",
+   "Park",
+   1999,
+   null,
+   1999
+  ],
+  [
+   "X302",
+   "Thorpe Family Playground",
+   1999,
+   2007,
+   1999
+  ],
+  [
+   "X303",
+   "Sweetgum Community Garden",
+   1999,
+   2007,
+   1999
+  ],
+  [
+   "X304",
+   "Tiffany Street Pier",
+   2000,
+   null,
+   2000
+  ],
+  [
+   "X305",
+   "Concrete Plant Park",
+   2000,
+   2013,
+   2000
+  ],
+  [
+   "X306",
+   "Garrison Park",
+   2000,
+   2023,
+   2000
+  ],
+  [
+   "X307",
+   "Barretto Point Park",
+   2001,
+   2007,
+   2001
+  ],
+  [
+   "X308",
+   "North Brother Island",
+   2001,
+   null,
+   2001
+  ],
+  [
+   "X309",
+   "South Brother Island",
+   2001,
+   null,
+   2001
+  ],
+  [
+   "X310",
+   "Locust Point Marina",
+   2003,
+   null,
+   2003
+  ],
+  [
+   "X311",
+   "West Farms Soldiers Cemetery",
+   2003,
+   null,
+   2003
+  ],
+  [
+   "X312",
+   "Ferris Family Burial Plot",
+   2003,
+   null,
+   2003
+  ],
+  [
+   "X313",
+   "El Batey Borincano Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X314",
+   "Isla Verde Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X315",
+   "Bryant Hill Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X316",
+   "Genesis Community Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X317",
+   "Rainbow Garden",
+   2003,
+   null,
+   2003
+  ],
+  [
+   "X318",
+   "Franklin Memorial Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X319",
+   "Jackson Forest Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X320",
+   "Jardin De La Familia",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X321",
+   "Claremont Neighborhood Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X322",
+   "Jardin De Las Rosas",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X323",
+   "El Batey de Do\u00f1a Provi Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X324",
+   "176th Street Community Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X325",
+   "Taylor-Soundview Block Assoc. Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X326",
+   "Daly Ave Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X327",
+   "La Isla Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X328",
+   "Las Casitas Community Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X329",
+   "Miracle Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X330",
+   "P.S. 186 Day Treatment Program",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X331",
+   "Townsend Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X332",
+   "Schomberg Academy Garden",
+   2006,
+   null,
+   2006
+  ],
+  [
+   "X333",
+   "Woodycrest Community Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X334",
+   "Mohegan Triangle",
+   2002,
+   2015,
+   2002
+  ],
+  [
+   "X335",
+   "Risse Street Park",
+   2002,
+   2022,
+   2002
+  ],
+  [
+   "X336",
+   "Hunts Point Riverside Park",
+   2004,
+   2009,
+   2004
+  ],
+  [
+   "X337",
+   "Latinos Unidos Garden",
+   2004,
+   null,
+   2004
+  ],
+  [
+   "X338",
+   "Courtlandt Avenue Association Garden",
+   2004,
+   null,
+   2004
+  ],
+  [
+   "X339",
+   "Angie Lee Gonzales Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X340",
+   "CS 134 Community Improvement Garden",
+   2006,
+   null,
+   2006
+  ],
+  [
+   "X341",
+   "Edith Garden",
+   2005,
+   null,
+   2005
+  ],
+  [
+   "X342",
+   "Model T Senior Citizen's Garden",
+   2005,
+   null,
+   2005
+  ],
+  [
+   "X343",
+   "Davidson Ave. Community Gardeners Group",
+   2006,
+   null,
+   2006
+  ],
+  [
+   "X344",
+   "Mill Pond Park",
+   2006,
+   2013,
+   2006
+  ],
+  [
+   "X345",
+   "St. Ann's Block Association Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X346",
+   "Volky Garden & Flowers",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X347",
+   "Vogue Garden",
+   2006,
+   null,
+   2006
+  ],
+  [
+   "X348",
+   "River Avenue Parks",
+   1973,
+   null,
+   1973
+  ],
+  [
+   "X349",
+   "Jardin de la Roca",
+   2008,
+   null,
+   2008
+  ],
+  [
+   "X350",
+   "Melrose Commons Park",
+   2010,
+   2023,
+   2010
+  ],
+  [
+   "X351",
+   "811 Family and Friends Garden",
+   2010,
+   null,
+   2010
+  ],
+  [
+   "X352",
+   "Family Group Garden",
+   2004,
+   null,
+   2004
+  ],
+  [
+   "X353",
+   "Yolanda Garc\u00eda Park",
+   2014,
+   2019,
+   2014
+  ],
+  [
+   "X354",
+   "P.S. 29 Ballfield",
+   2008,
+   null,
+   2008
+  ],
+  [
+   "X355",
+   "Leave it Better Kids' Garden",
+   2011,
+   null,
+   2011
+  ],
+  [
+   "X356",
+   "Little Green Garden",
+   2012,
+   null,
+   2012
+  ],
+  [
+   "X357",
+   "Rainbow Garden of Life and Health",
+   2013,
+   null,
+   2013
+  ],
+  [
+   "X358",
+   "College Avenue Garden",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X360",
+   "Citywide Services Shops and Storehouse",
+   2015,
+   null,
+   2015
+  ],
+  [
+   "X361",
+   "Synergi Urban Garden UCFP",
+   1995,
+   null,
+   1995
+  ],
+  [
+   "X362",
+   "Catherine Scott Promenade",
+   2020,
+   2021,
+   2020
+  ],
+  [
+   "X363",
+   "Centro Cultural Rincon Criollo",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "X364",
+   "Havemeyer Garden Association",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "X365",
+   "Black Joy Farm",
+   2016,
+   null,
+   2016
+  ],
+  [
+   "X366",
+   "United Gardens",
+   2002,
+   null,
+   2002
+  ],
+  [
+   "X367",
+   "Dr. Thomasina Bushby Park",
+   2018,
+   2024,
+   2018
+  ],
+  [
+   "X368",
+   "Park",
+   2018,
+   null,
+   2018
+  ],
+  [
+   "X369",
+   "Watson Houses Playground",
+   0,
+   2026,
+   2024
+  ],
+  [
+   "X370",
+   "Hart Island",
+   2021,
+   null,
+   2021
+  ],
+  [
+   "X371",
+   "Park",
+   2024,
+   null,
+   2024
+  ],
+  [
+   "X372",
+   "Garden of Youth",
+   2026,
+   null,
+   2026
+  ],
+  [
+   "X373",
+   "Justice Sotomayor Houses Playground",
+   2024,
+   2026,
+   2024
+  ]
+ ]
+}

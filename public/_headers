@@ -1,0 +1,32 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'self'; img-src 'self' data: https://tiles.arcgis.com; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/plates/*
+  Cache-Control: no-cache
+/originals/*
+  Cache-Control: public, max-age=86400, must-revalidate
+/atlas-sheets.json
+  Cache-Control: no-cache
+/reference/*
+  Cache-Control: no-cache
+/sources.json
+  Cache-Control: no-cache
+/region/*
+  Cache-Control: public, max-age=86400, must-revalidate
+/evidence/*
+  Cache-Control: public, max-age=3600, must-revalidate
+/mosaic/*
+  Cache-Control: no-cache
+/continuous/tiles/*.webp
+  Cache-Control: public, max-age=31536000, immutable
+/continuous/tiles/*.json
+  Cache-Control: no-cache
+
+/
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate, no-transform

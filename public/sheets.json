@@ -1,0 +1,426 @@
+{
+  "1898": [
+    {
+      "key": 254,
+      "title": "USGS 1:62500-scale Quadrangle for Brooklyn, NY 1898",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_139309_1898_62500_geo.tif",
+      "bounds": [
+        -74.0,
+        40.5,
+        -73.75,
+        40.75
+      ]
+    },
+    {
+      "key": 271,
+      "title": "USGS 1:62500-scale Quadrangle for Harlem, NY 1898",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Harlem_139657_1898_62500_geo.tif",
+      "bounds": [
+        -74.0,
+        40.75,
+        -73.75,
+        41.0
+      ]
+    },
+    {
+      "key": 289,
+      "title": "USGS 1:62500-scale Quadrangle for Hempstead, NY 1898",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Hempstead_139676_1898_62500_geo.tif",
+      "bounds": [
+        -73.75,
+        40.5,
+        -73.5,
+        40.75
+      ]
+    },
+    {
+      "key": 320,
+      "title": "USGS 1:62500-scale Quadrangle for Oyster Bay, NY 1898",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Oyster%20Bay_148121_1898_62500_geo.tif",
+      "bounds": [
+        -73.75,
+        40.75,
+        -73.5,
+        41.0
+      ]
+    },
+    {
+      "key": 338,
+      "title": "USGS 1:62500-scale Quadrangle for Paterson, NJ 1898",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NJ/NJ_Paterson_255300_1898_62500_geo.tif",
+      "bounds": [
+        -74.25,
+        40.75,
+        -74.0,
+        41.0
+      ]
+    },
+    {
+      "key": 370,
+      "title": "USGS 1:62500-scale Quadrangle for Staten Island, NJ 1898",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NJ_Staten%20Island_255388_1898_62500_geo.tif",
+      "bounds": [
+        -74.25,
+        40.5,
+        -74.0,
+        40.75
+      ]
+    }
+  ],
+  "1947": [
+    {
+      "key": 16,
+      "title": "USGS 1:24000-scale Quadrangle for Arthur Kill, NY 1947",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Arthur%20Kill_136694_1947_24000_geo.tif",
+      "bounds": [
+        -74.25,
+        40.5,
+        -74.125,
+        40.625
+      ]
+    },
+    {
+      "key": 23,
+      "title": "USGS 1:24000-scale Quadrangle for Brooklyn, NY 1947",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_123124_1947_24000_geo.tif",
+      "bounds": [
+        -74.0,
+        40.625,
+        -73.875,
+        40.75
+      ]
+    },
+    {
+      "key": 39,
+      "title": "USGS 1:24000-scale Quadrangle for Central Park, NY 1947",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Central%20Park_122894_1947_24000_geo.tif",
+      "bounds": [
+        -74.0,
+        40.75,
+        -73.875,
+        40.875
+      ]
+    },
+    {
+      "key": 47,
+      "title": "USGS 1:24000-scale Quadrangle for Coney Island, NY 1947",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Coney%20Island_137694_1947_24000_geo.tif",
+      "bounds": [
+        -74.0,
+        40.5,
+        -73.875,
+        40.625
+      ]
+    },
+    {
+      "key": 54,
+      "title": "USGS 1:24000-scale Quadrangle for Elizabeth, NJ 1947",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NJ/NJ_Elizabeth_254344_1947_24000_geo.tif",
+      "bounds": [
+        -74.25,
+        40.625,
+        -74.125,
+        40.75
+      ]
+    },
+    {
+      "key": 62,
+      "title": "USGS 1:24000-scale Quadrangle for Far Rockaway, NY 1947",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Far%20Rockaway_138136_1947_24000_geo.tif",
+      "bounds": [
+        -73.875,
+        40.5,
+        -73.75,
+        40.625
+      ]
+    },
+    {
+      "key": 66,
+      "title": "USGS 1:24000-scale Quadrangle for Flushing, NY 1947",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Flushing_138247_1947_24000_geo.tif",
+      "bounds": [
+        -73.875,
+        40.75,
+        -73.75,
+        40.875
+      ]
+    },
+    {
+      "key": 82,
+      "title": "USGS 1:24000-scale Quadrangle for Jamaica, NY 1947",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Jamaica_129963_1947_24000_geo.tif",
+      "bounds": [
+        -73.875,
+        40.625,
+        -73.75,
+        40.75
+      ]
+    },
+    {
+      "key": 88,
+      "title": "USGS 1:24000-scale Quadrangle for Jersey City, NJ 1947",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NJ/NJ_Jersey%20City_254499_1947_24000_geo.tif",
+      "bounds": [
+        -74.125,
+        40.625,
+        -74.0,
+        40.75
+      ]
+    },
+    {
+      "key": 100,
+      "title": "USGS 1:24000-scale Quadrangle for Lawrence, NY 1947",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Lawrence_130229_1947_24000_geo.tif",
+      "bounds": [
+        -73.75,
+        40.5,
+        -73.625,
+        40.625
+      ]
+    },
+    {
+      "key": 105,
+      "title": "USGS 1:24000-scale Quadrangle for Lynbrook, NY 1947",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Lynbrook_130380_1947_24000_geo.tif",
+      "bounds": [
+        -73.75,
+        40.625,
+        -73.625,
+        40.75
+      ]
+    },
+    {
+      "key": 122,
+      "title": "USGS 1:24000-scale Quadrangle for Mt Vernon, NY 1947",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Mt%20Vernon_130724_1947_24000_geo.tif",
+      "bounds": [
+        -73.875,
+        40.875,
+        -73.75,
+        41.0
+      ]
+    },
+    {
+      "key": 171,
+      "title": "USGS 1:24000-scale Quadrangle for Sea Cliff, NY 1947",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Sea%20Cliff_136120_1947_24000_geo.tif",
+      "bounds": [
+        -73.75,
+        40.75,
+        -73.625,
+        40.875
+      ]
+    },
+    {
+      "key": 183,
+      "title": "USGS 1:24000-scale Quadrangle for The Narrows, NY 1947",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_The%20Narrows_139982_1947_24000_geo.tif",
+      "bounds": [
+        -74.125,
+        40.5,
+        -74.0,
+        40.625
+      ]
+    },
+    {
+      "key": 199,
+      "title": "USGS 1:24000-scale Quadrangle for Yonkers, NJ 1947",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NJ_Yonkers_255024_1947_24000_geo.tif",
+      "bounds": [
+        -74.0,
+        40.875,
+        -73.875,
+        41.0
+      ]
+    },
+    {
+      "key": 192,
+      "title": "USGS 1:24000-scale Quadrangle for Weehawken, NJ 1935",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NJ/NJ_Weehawken_254971_1935_24000_geo.tif",
+      "bounds": [
+        -74.125,
+        40.75,
+        -74.0,
+        40.875
+      ]
+    }
+  ],
+  "1967": [
+    {
+      "key": 19,
+      "title": "USGS 1:24000-scale Quadrangle for Arthur Kill, NY 1966",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Arthur%20Kill_136698_1966_24000_geo.tif",
+      "bounds": [
+        -74.25,
+        40.5,
+        -74.125,
+        40.625
+      ]
+    },
+    {
+      "key": 26,
+      "title": "USGS 1:24000-scale Quadrangle for Brooklyn, NY 1967",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Brooklyn_123129_1967_24000_geo.tif",
+      "bounds": [
+        -74.0,
+        40.625,
+        -73.875,
+        40.75
+      ]
+    },
+    {
+      "key": 42,
+      "title": "USGS 1:24000-scale Quadrangle for Central Park, NY 1966",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Central%20Park_122897_1966_24000_geo.tif",
+      "bounds": [
+        -74.0,
+        40.75,
+        -73.875,
+        40.875
+      ]
+    },
+    {
+      "key": 49,
+      "title": "USGS 1:24000-scale Quadrangle for Coney Island, NY 1966",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Coney%20Island_137696_1966_24000_geo.tif",
+      "bounds": [
+        -74.0,
+        40.5,
+        -73.875,
+        40.625
+      ]
+    },
+    {
+      "key": 58,
+      "title": "USGS 1:24000-scale Quadrangle for Elizabeth, NJ 1967",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NJ/NJ_Elizabeth_254350_1967_24000_geo.tif",
+      "bounds": [
+        -74.25,
+        40.625,
+        -74.125,
+        40.75
+      ]
+    },
+    {
+      "key": 64,
+      "title": "USGS 1:24000-scale Quadrangle for Far Rockaway, NY 1969",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Far%20Rockaway_138139_1969_24000_geo.tif",
+      "bounds": [
+        -73.875,
+        40.5,
+        -73.75,
+        40.625
+      ]
+    },
+    {
+      "key": 70,
+      "title": "USGS 1:24000-scale Quadrangle for Flushing, NY 1966",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Flushing_137330_1966_24000_geo.tif",
+      "bounds": [
+        -73.875,
+        40.75,
+        -73.75,
+        40.875
+      ]
+    },
+    {
+      "key": 84,
+      "title": "USGS 1:24000-scale Quadrangle for Jamaica, NY 1966",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Jamaica_137279_1966_24000_geo.tif",
+      "bounds": [
+        -73.875,
+        40.625,
+        -73.75,
+        40.75
+      ]
+    },
+    {
+      "key": 92,
+      "title": "USGS 1:24000-scale Quadrangle for Jersey City, NJ 1967",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NJ/NJ_Jersey%20City_254502_1967_24000_geo.tif",
+      "bounds": [
+        -74.125,
+        40.625,
+        -74.0,
+        40.75
+      ]
+    },
+    {
+      "key": 102,
+      "title": "USGS 1:24000-scale Quadrangle for Lawrence, NY 1966",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Lawrence_130231_1966_24000_geo.tif",
+      "bounds": [
+        -73.75,
+        40.5,
+        -73.625,
+        40.625
+      ]
+    },
+    {
+      "key": 108,
+      "title": "USGS 1:24000-scale Quadrangle for Lynbrook, NY 1969",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Lynbrook_191791_1969_24000_geo.tif",
+      "bounds": [
+        -73.75,
+        40.625,
+        -73.625,
+        40.75
+      ]
+    },
+    {
+      "key": 117,
+      "title": "USGS 1:24000-scale Quadrangle for Mount Vernon, NY 1966",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Mount%20Vernon_130720_1966_24000_geo.tif",
+      "bounds": [
+        -73.875,
+        40.875,
+        -73.75,
+        41.0
+      ]
+    },
+    {
+      "key": 174,
+      "title": "USGS 1:24000-scale Quadrangle for Sea Cliff, NY 1968",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_Sea%20Cliff_136117_1968_24000_geo.tif",
+      "bounds": [
+        -73.75,
+        40.75,
+        -73.625,
+        40.875
+      ]
+    },
+    {
+      "key": 187,
+      "title": "USGS 1:24000-scale Quadrangle for The Narrows, NY 1966",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NY_The%20Narrows_139987_1966_24000_geo.tif",
+      "bounds": [
+        -74.125,
+        40.5,
+        -74.0,
+        40.625
+      ]
+    },
+    {
+      "key": 203,
+      "title": "USGS 1:24000-scale Quadrangle for Yonkers, NJ 1966",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NY/NJ_Yonkers_255027_1966_24000_geo.tif",
+      "bounds": [
+        -74.0,
+        40.875,
+        -73.875,
+        41.0
+      ]
+    },
+    {
+      "key": 195,
+      "title": "USGS 1:24000-scale Quadrangle for Weehawken, NJ 1967",
+      "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/GeoTIFF/NJ/NJ_Weehawken_254973_1967_24000_geo.tif",
+      "bounds": [
+        -74.125,
+        40.75,
+        -74.0,
+        40.875
+      ]
+    }
+  ]
+}
